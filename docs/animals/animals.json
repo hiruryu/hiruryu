@@ -122,12 +122,12 @@
    "habitat": "A大陸・チェルスノー首都圏北部の雪原と低木地帯。ユキシダの群生地の雪の下にトンネル状の巣を作る。",
    "id": "A005",
    "image": "images/A005.jpg",
-   "image_status": "placeholder",
+   "image_status": "generated",
    "images": [
     {
      "caption": "",
      "src": "images/A005.jpg",
-     "status": "placeholder"
+     "status": "generated"
     }
    ],
    "name_chelsno": "marúlũ",
