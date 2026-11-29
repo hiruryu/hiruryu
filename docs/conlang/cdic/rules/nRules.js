@@ -1170,10 +1170,10 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
       in_anpC: anpCo.slice(0, -1) + in_fx,
     }
 
-    // 数詞 6 の変則型（ija）：mía。単数形は stem から j を落とした mí＋a 型接辞。複数形は stem2 から j を落とした mi＋ára。
+    // 数詞 6 の変則型（ija）：mía。stem は j なし（mí）。単数形は stem＋a 型接辞。複数形は stem2（mi）＋ára。（2026-11-29：stem 末尾の j は屈折形で使われないため除去。コードの slice(0,-1) も同時に除去）
   } else if (["ija"].includes(ruletype)) {
-    const sg = (stem ?? "").slice(0, -1);
-    const pl = (stem2 ?? "").slice(0, -1) + "ára";
+    const sg = stem ?? "";
+    const pl = (stem2 ?? "") + "ára";
     const gPl = pl.slice(0, -1) + "y";
     return {
       // 単数形
@@ -1198,10 +1198,10 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
       in_anpC: gPl + "ta",
     }
 
-    // 数詞 2 の変則型（ijo）：sío。単数形は stem から j を落とした sí＋o 型接辞。複数形は stem2 から j を落とした si＋óra。
+    // 数詞 2 の変則型（ijo）：sío。stem は j なし（sí）。単数形は stem＋o 型接辞。複数形は stem2（si）＋óra。（2026-11-29：stem 末尾の j は屈折形で使われないため除去。コードの slice(0,-1) も同時に除去）
   } else if (["ijo"].includes(ruletype)) {
-    const sg = (stem ?? "").slice(0, -1);
-    const pl = (stem2 ?? "").slice(0, -1) + "óra";
+    const sg = stem ?? "";
+    const pl = (stem2 ?? "") + "óra";
     const gPl = pl.slice(0, -1) + "y";
     return {
       // 単数形

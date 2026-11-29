@@ -33118,8 +33118,8 @@
       "HL"
     ],
     "word": "sío",
-    "stem": "síj",
-    "stem2": "sij",
+    "stem": "sí",
+    "stem2": "si",
     "fix": "si-",
     "tag": [
       "数詞",
@@ -33294,8 +33294,8 @@
       "HL"
     ],
     "word": "mía",
-    "stem": "míj",
-    "stem2": "mij",
+    "stem": "mí",
+    "stem2": "mi",
     "fix": "mi-",
     "tag": [
       "数詞",
@@ -49331,8 +49331,8 @@
       "HL"
     ],
     "word": "sía",
-    "stem": "síj",
-    "stem2": "sij",
+    "stem": "sí",
+    "stem2": "si",
     "fix": "si-",
     "tag": [
       "方角",
@@ -60832,8 +60832,8 @@
       "HLL"
     ],
     "word": "sjátio",
-    "stem": "sjátij",
-    "stem2": "sjatij",
+    "stem": "sjáti",
+    "stem2": "sjati",
     "fix": "sjatio-",
     "tag": [
       "ー"
@@ -60867,8 +60867,8 @@
       "LHLL"
     ],
     "word": "sjatkúlio",
-    "stem": "sjatkúlij",
-    "stem2": "sjatkulij",
+    "stem": "sjatkúli",
+    "stem2": "sjatkuli",
     "fix": "sjatkalio-",
     "tag": [
       "ー"
@@ -60902,8 +60902,8 @@
       "HLL"
     ],
     "word": "pkáchio",
-    "stem": "pkáchij",
-    "stem2": "pkachij",
+    "stem": "pkáchi",
+    "stem2": "pkachi",
     "fix": "pkachio-",
     "tag": [
       "ー"
@@ -60938,8 +60938,8 @@
       "HLL"
     ],
     "word": "shnépio",
-    "stem": "shnépij",
-    "stem2": "shnepij",
+    "stem": "shnépi",
+    "stem2": "shnepi",
     "fix": "shnepio-",
     "tag": [
       "ー"
