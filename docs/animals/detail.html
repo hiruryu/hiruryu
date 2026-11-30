@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プルフカ動物図鑑（詳細）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F9F8F4;--ink:#665550;--head:#806060;--line:#E5DED5;--card:#FFFFFF;--accent:#806060;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito Sans","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.6}
+main{max-width:680px;margin:0 auto;padding:32px 20px 48px}
+h1{color:var(--head);font-size:28px;margin:0}
+.chelsno{font-style:italic;font-size:14px;margin:0 0 8px}
+.genus{font-size:12px;color:#9a8a80;margin:0 0 8px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+th{width:110px;color:var(--head);font-weight:700}
+img{width:100%;max-height:420px;object-fit:cover;display:block}
+.img-ph{width:100%;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#EFEAE3;color:#9a8a80;font-size:14px}
+.modal-caption{font-size:13px;color:#9a8a80;margin:6px 0 0}
+.thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.thumb{border:2px solid var(--line);border-radius:8px;padding:0;background:#fff;cursor:pointer;width:96px;text-align:left;font:inherit;color:inherit;overflow:hidden}
+.thumb.active{border-color:var(--accent)}
+.thumb img{width:100%;height:72px;object-fit:cover;display:block}
+.thumb span{display:block;font-size:11px;padding:4px 6px;line-height:1.4}
+footer{max-width:680px;margin:0 auto;padding:0 20px 32px;font-size:12px;color:#9a8a80}
+</style>
+</head>
+<body>
+<main id="detail"></main>
+<footer>プルフカ動物図鑑（詳細）</footer>
+<script type="application/json" id="embedded-data">{
+ "entries": [
+  {
+   "category": "哺乳類",
+   "continent": "A大陸",
+   "description": "全身が白く長い毛で覆われた小型の哺乳類。ユナの近縁種で、耳は毛の中に埋もれて目立たず、目は黒く大きい。足裏には幅広い毛が生え、深い雪の上でも沈みにくい。体温を保つため、毛は二層構造になっており、外側の長い毛が雪を弾き、内側の密な毛が空気をためる。",
+   "diet": "草食。雪解け期の若芽や地中の根茎、冬は雪の下に貯えた種子を食べる。",
+   "ecology": "群れで暮らし、1つの群れは5〜12頭。雪の下に巣穴を掘り、冬のあいだは巣の中で集まって体温を分け合う。繁殖期は雪解けの直後で、1度に2〜3頭の子を産む。人を恐れず、集落の近くにも現れる。冬のあいだの食料貯蔵の習慣があり、巣の横に種子や根茎をため込む。",
+   "edible": "可食",
+   "genus": "ユナ属",
+   "habitat": "A大陸・チェルスノー首都圏北部の雪原と低木地帯。雪の下にトンネル状の巣を作る。",
+   "id": "A001",
+   "image": "images/A001.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "雪原に立つ成体",
+     "src": "images/A001.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "sezjúna",
+   "name_ja": "シロユナ",
+   "origin": "在来種",
+   "pest": false,
+   "size": "体長40〜60cm、体重2〜4kg",
+   "taste": "ユナに比べて肉は淡白で癖がなく、脂は少ない。煮込みにすると身がほぐれやすく、だしがよく出る。皮は厚く、毛皮として利用される。",
+   "temperament": "友好種",
+   "toxicity": "無毒"
+  },
+  {
+   "category": "鳥類",
+   "continent": "A大陸",
+   "description": "嘴が氷柱のように細長く透明に近い青白色をした大型の鳥。翼は灰青色で、先端が白い。羽毛の表面には細かい粉が付いており、これに触れると皮膚がかぶれる。鳴き声は甲高く、夜明け前に群れで鳴く。飛ぶときは翼をあまり羽ばたかせず、風に乗って滑空する。",
+   "diet": "雑食。魚や小動物のほか、集落の貯蔵食料を荒らす。嘴は氷柱のように細長く、凍った餌を砕くのに使う。",
+   "ecology": "群れで行動し、崖に集団で巣を作る。繁殖期は年に1度で、1度に1〜2個の卵を産む。貯蔵庫の戸を開けるほどの知能があり、集落では害鳥として扱われる。もとの生息地であるB大陸では天敵が多く数が抑えられていたが、A大陸では天敵が少なく増えている。",
+   "edible": "不可食",
+   "genus": "ツララドリ属",
+   "habitat": "A大陸東部・沿岸の崖地と集落周辺。もとはB大陸（太縫国）の寒冷な海岸に生息し、近年、船に付いて渡ってきた。",
+   "id": "A002",
+   "image": "images/A002.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "沿岸の崖に立つ成体",
+     "src": "images/A002.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "tsuráqũ",
+   "name_ja": "ツララドリ",
+   "origin": "外来種",
+   "pest": true,
+   "size": "翼開長110〜130cm、体重1.5〜2.5kg",
+   "temperament": "敵対種",
+   "toxicity": "有毒"
+  },
+  {
+   "category": "魚類",
+   "continent": "C大陸",
+   "description": "腹側に青白く光る発光器官を一列に持つ魚。体は細長く、背は濃い青緑色、腹は銀白色。光は仲間同士の合図に使われ、群れで泳ぐときは一斉に明滅する。発光はルシフェリン・ルシフェラーゼ反応によるもので、神経が酸素の供給を調節して明滅する。発光器官はレンズ状の小さな器官が一列に並んだもので、内部にグアニンの反射層がある。死ぬと数分で光らなくなる。目は大きく、暗い海中でも餌を見つけられる。鱗は小さく、触るとぬるぬるとする。",
+   "diet": "プランクトン食。口を開けて泳ぎ、水中の小さな浮遊生物をこし取る。",
+   "ecology": "数百匹の大きな群れで浅瀬を回遊する。繁殖期は夏で、浅瀬の岩場に卵を産み付ける。発光は求愛と群れの維持に使われ、光のパターンで群れの位置を知らせる。C大陸の沿岸では重要な漁獲対象で、干物として交易品にもなる。",
+   "edible": "可食",
+   "genus": "ヒカリウオ属",
+   "habitat": "C大陸沿岸の冷たい浅瀬。チェルスノー国外にのみ生息する。海水温は年間を通じて0〜5℃。",
+   "id": "A003",
+   "image": "images/A003-side.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "横にして置いたもの",
+     "src": "images/A003-side.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "hikarílũ",
+   "name_ja": "ヒカリウオ",
+   "origin": "外国種",
+   "pest": false,
+   "size": "体長30〜50cm、体重0.5〜1.2kg",
+   "taste": "白身で脂がのっており、身はやわらかい。焼くと皮がぱりっとして香ばしく、身はほろほろとほどける。干物にすると旨みが増す。発光器官は腹の皮膚の中に埋まっており、三枚におろして皮を引くと一緒に取れる。毒はなく、食べても害はないが、通常は食べない。皮つきで焼く場合は発光器官も一緒に焼ける。",
+   "temperament": "友好種",
+   "toxicity": "無毒"
+  },
+  {
+   "category": "哺乳類",
+   "continent": "A大陸",
+   "description": "全身が茶色から灰色の長い毛で覆われた中型の哺乳類。雪原ではなく森や草原に住む。耳は小さく毛の中に半分埋もれ、目は黒く大きい。足裏には幅広い毛が生え、苔むした地面でも滑りにくい。毛は二層構造で、外側の長い毛が雨を弾き、内側の密な毛が空気をためて体温を保つ。毛色は季節で変わり、夏は茶色が濃く、冬は灰色がかる。名前の júna は「貯める・貯蔵する」を意味する ýna- に由来する。古くは y が [y] の音を表し、[∅ʲu] と交替したため、ýna が júna に変化して定着した。",
+   "diet": "雑食。森の木の実やキノコ、草原の若芽や根茎を食べる。秋には木の実を集めて巣の横に貯える。",
+   "ecology": "単独か2〜3頭の小さい群れで暮らす。夜行性に近く、明け方と夕方に活動する。繁殖期は春で、1度に2〜4頭の子を産む。人を恐れず、集落の近くにも現れる。冬は巣の中で集まって体温を分け合う。",
+   "edible": "可食",
+   "genus": "ユナ属",
+   "habitat": "A大陸・チェルスノー首都圏南部の森と草原。苔むした倒木や岩陰に巣を作る。",
+   "id": "A004",
+   "image": "images/A004.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "森の苔の上で立つ成体",
+     "src": "images/A004.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "júna",
+   "name_ja": "ユナ",
+   "origin": "在来種",
+   "pest": false,
+   "size": "体長50〜70cm、体重3〜5kg",
+   "taste": "肉は脂がのっており、やわらかい。煮込みにすると身がほぐれやすく、だしがよく出る。秋の個体は木の実を多く食べるため、ほのかに甘い香りがする。皮は厚く、毛皮として利用される。",
+   "temperament": "友好種",
+   "toxicity": "無毒"
+  },
+  {
+   "category": "虫類",
+   "continent": "A大陸",
+   "description": "飛べない丸い体型の甲虫に近い虫。手足や触角は短く、体は白い細かい毛で覆われ、毛の下の皮膚は黒く、日光の熱を吸収する。体液にグリセリンを多く含み、-20℃でも凍らず、雪の下で冬を越す。寒さに強い植物の硬い葉を食べるため、発酵槽のような大きな中腸と専用の腸内細菌を持ち、葉の苦味成分を分解する大きな肝臓にあたる器官と解毒酵素も備える。冬は雪の下でほとんど動かず、春の雪解けとともに活動する。",
+   "diet": "草食。ユキシダなどの硬い葉や、雪の下に貯えた種子を食べる。葉の繊維は中腸の発酵で分解し、苦味成分は解毒酵素で無毒化する。",
+   "ecology": "雪の下のトンネルで数十匹の群れで暮らす。繁殖期は雪解け直後で、土の中に卵を産む。シロユナ（A001）の餌にもなり、雪原の食物連鎖の下支えになっている。人を恐れず、集落の貯蔵庫の周りにも現れるが、食料を荒らすことはほとんどない。",
+   "edible": "可食",
+   "genus": "ユキマルムシ属",
+   "habitat": "A大陸・チェルスノー首都圏北部の雪原と低木地帯。ユキシダの群生地の雪の下にトンネル状の巣を作る。",
+   "id": "A005",
+   "image": "images/A005.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "",
+     "src": "images/A005.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "marúlũ",
+   "name_ja": "ユキマルムシ",
+   "origin": "在来種",
+   "pest": false,
+   "size": "体長8〜12cm、体重30〜50g",
+   "taste": "加熱すると脂がのって香ばしく、ナッツのような風味がある。脚と殻は硬いため、茹でて殻をむいて食べる。",
+   "temperament": "友好種",
+   "toxicity": "無毒"
+  }
+ ],
+ "note": "A001・A004 のチェルスノー語名は正式名（sezjúna／júna、2026-11-29に改名）。その他のチェルスノー語名はすべて仮名。既存辞書（Cdic.json 1,582語）と照合し、2026-11-28時点で衝突がないことを確認済み。ただしスプレッドシート側の最新辞書との再照合はまだなので、みゅらが正式名を決めたら書き換えること。",
+ "title": "プルフカ動物図鑑",
+ "updated": "2026-11-28"
+}</script>
+<script>
+const JSON_FILE = "animals.json";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function getImages(e){
+  if(Array.isArray(e.images) && e.images.length) return e.images.map(im=>({src:im.src,caption:im.caption||"",status:im.status||"placeholder"}));
+  if(e.image) return [{src:e.image,caption:"",status:e.image_status||"placeholder"}];
+  return [];
+}
+function imgHtml(src, alt){
+  return '<img src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy" onerror="this.outerHTML=\'<div class=&quot;img-ph&quot;>画像準備中<br><small>placeholder</small></div>\'">';
+}
+function galleryHtml(e){
+  const imgs = getImages(e);
+  if(!imgs.length) return '<div class="img-ph">画像準備中<br><small>placeholder</small></div>';
+  let html = '<div class="gallery"><div id="main-img-wrap">' + imgHtml(imgs[0].src, e.name_ja) + '</div>' +
+    '<p class="modal-caption" id="main-caption">' + esc(imgs[0].caption) + '</p>';
+  if(imgs.length > 1){
+    html += '<div class="thumbs">' + imgs.map((im,i)=>
+      '<button type="button" class="thumb' + (i===0?' active':'') + '" data-idx="'+i+'">' +
+      '<img src="'+esc(im.src)+'" alt="'+esc(im.caption||e.name_ja)+'" loading="lazy" onerror="this.parentElement.style.display=\'none\'">' +
+      (im.caption ? '<span>'+esc(im.caption)+'</span>' : '') + '</button>'
+    ).join("") + '</div>';
+  }
+  return html + '</div>';
+}
+function wireThumbs(e){
+  const imgs = getImages(e);
+  document.querySelectorAll(".thumb").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      const im = imgs[Number(btn.dataset.idx)]; if(!im) return;
+      document.getElementById("main-img-wrap").innerHTML = imgHtml(im.src, e.name_ja);
+      document.getElementById("main-caption").textContent = im.caption || "";
+      document.querySelectorAll(".thumb").forEach(b=>b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+  });
+}
+function renderDetail(e){
+  const rows = [
+    ["分類",e.category],["属",e.genus],["チェルスノー語名",e.name_chelsno+"（仮名）"],["生息地",e.habitat],
+    ["生息大陸",e.continent],["大きさ",e.size],["食性",e.diet],["可食",e.edible],
+    ["毒性",e.toxicity],["性質",e.temperament],["害獣",e.pest?"はい":"いいえ"],["由来",e.origin]
+  ];
+  if(e.taste) rows.push(["味",e.taste]);
+  $("detail").innerHTML =
+    galleryHtml(e) +
+    '<h1>'+esc(e.name_ja)+'</h1><p class="chelsno">'+esc(e.name_chelsno)+'（仮名）</p>' +
+    (e.genus?'<p class="genus">'+esc(e.genus)+'</p>':'') +
+    '<table>'+rows.map(r=>'<tr><th>'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>').join("")+'</table>' +
+    '<p>'+esc(e.description)+'</p><p>'+esc(e.ecology)+'</p>';
+  document.title = e.name_ja + ' — プルフカ動物図鑑';
+  wireThumbs(e);
+}
+async function load(){
+  let DATA;
+  try{
+    const res = await fetch(JSON_FILE);
+    if(!res.ok) throw new Error("HTTP "+res.status);
+    DATA = await res.json();
+  }catch(err){
+    DATA = JSON.parse(document.getElementById("embedded-data").textContent);
+  }
+  const id = new URLSearchParams(location.search).get("id");
+  const e = DATA.entries.find(x=>x.id===id);
+  if(!e){ $("detail").innerHTML = '<p>見つかりませんでした。</p>'; return; }
+  renderDetail(e);
+}
+load();
+</script>
+</body>
+</html>

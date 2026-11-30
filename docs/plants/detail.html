@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プルフカ植物図鑑（詳細）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F9F8F4;--ink:#665550;--head:#806060;--line:#E5DED5;--card:#FFFFFF;--accent:#806060;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Nunito Sans","Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.6}
+main{max-width:680px;margin:0 auto;padding:32px 20px 48px}
+h1{color:var(--head);font-size:28px;margin:0}
+.chelsno{font-style:italic;font-size:14px;margin:0 0 8px}
+.genus{font-size:12px;color:#9a8a80;margin:0 0 8px}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+th{width:110px;color:var(--head);font-weight:700}
+img{width:100%;max-height:420px;object-fit:cover;display:block}
+.img-ph{width:100%;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#EFEAE3;color:#9a8a80;font-size:14px}
+.modal-caption{font-size:13px;color:#9a8a80;margin:6px 0 0}
+.thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.thumb{border:2px solid var(--line);border-radius:8px;padding:0;background:#fff;cursor:pointer;width:96px;text-align:left;font:inherit;color:inherit;overflow:hidden}
+.thumb.active{border-color:var(--accent)}
+.thumb img{width:100%;height:72px;object-fit:cover;display:block}
+.thumb span{display:block;font-size:11px;padding:4px 6px;line-height:1.4}
+footer{max-width:680px;margin:0 auto;padding:0 20px 32px;font-size:12px;color:#9a8a80}
+</style>
+</head>
+<body>
+<main id="detail"></main>
+<footer>プルフカ植物図鑑（詳細）</footer>
+<script type="application/json" id="embedded-data">{
+ "entries": [
+  {
+   "category": "草",
+   "continent": "A大陸",
+   "description": "雪解け直後に芽吹く多年草。葉は細長く、表面に白い産毛が生えており、霜から芽を守る。茎は地表を這い、節から根を出して広がる。花は小さく白い星形で、雪解けから約2週間で咲く。根は地中深くまで伸び、冬のあいだは栄養をためる。",
+   "edible": "可食",
+   "genus": "ユキシダ属",
+   "habitat": "A大陸・チェルスノー首都圏北部の雪原の縁と川沿いの湿地。雪解け水のたまる場所に群生する。",
+   "id": "P001",
+   "image": "images/P001.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "群生（雪解け期）",
+     "src": "images/P001.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "shíkrũ",
+   "name_ja": "ユキシダ",
+   "origin": "在来種",
+   "season": "春〜夏（雪解け期）。若芽は雪解け直後の2〜3週間が食べごろ。",
+   "size": "高さ20〜40cm。群生すると一面を覆う。",
+   "taste": "若芽はシャキシャキとした歯ごたえで、ほのかな甘みがある。苦みは少なく、生でも食べられる。茹でるとぬめりが出る。",
+   "toxicity": "無毒",
+   "use": "若芽は食用。葉は乾燥させて保存食にする。根は粉にして焼き菓子の材料にされる。"
+  },
+  {
+   "category": "樹木",
+   "continent": "C大陸",
+   "description": "常緑の針葉樹。幹は灰白色で、樹皮は薄く剥がれやすい。葉は青緑色の針状で、表面に蝋の層があり、寒さと乾燥から身を守る。枝から出る樹液は乳白色で、皮膚に触れるとかぶれる。樹高は寒冷乾燥地の樹木としては高く、遠くからでも目立つ。",
+   "edible": "不可食",
+   "genus": "コオリマツ属",
+   "habitat": "C大陸内陸の寒冷乾燥地。川沿いの緑地帯に点在する。チェルスノー国外にのみ自生する。",
+   "id": "P002",
+   "image": "images/P002.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "全体",
+     "src": "images/P002.jpg",
+     "status": "generated"
+    },
+    {
+     "caption": "木材",
+     "src": "images/P002-wood.jpg",
+     "status": "generated"
+    },
+    {
+     "caption": "樹液が出ているところ",
+     "src": "images/P002-sap.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "kórilmũ",
+   "name_ja": "コオリマツ",
+   "origin": "外国種",
+   "season": "通年常緑。樹液は夏に最も多く出る。",
+   "size": "高さ10〜15m、幹の直径40〜70cm",
+   "toxicity": "有毒",
+   "use": "木材は軽くて丈夫で、建材や家具に使われる。樹液は有毒のため、伐採時は手袋が必要。樹液を除いた材は無害。"
+  },
+  {
+   "category": "果物",
+   "continent": "A大陸",
+   "description": "低木になる青い果実。果実は直径3〜4cmの丸い形で、熟すと濃い青色になる。皮は薄く、果肉は半透明の青白色で果汁が多い。種は小さく、果肉の中に3〜5個入る。花は淡い紫色で、夏の初めに咲く。",
+   "edible": "可食",
+   "genus": "アオミ属",
+   "habitat": "A大陸南部の丘陵地で栽培される。もとはB大陸（太縫国）の山地に自生し、交易で種が持ち込まれた。",
+   "id": "P003",
+   "image": "images/P003-flower.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "花（夏の初め）",
+     "src": "images/P003-flower.jpg",
+     "status": "generated"
+    },
+    {
+     "caption": "果実（夏の終わり）",
+     "src": "images/P003-fruit.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "áomílũ",
+   "name_ja": "アオミ",
+   "origin": "外来種",
+   "season": "夏〜秋。収穫期は夏の終わりから秋の初め。",
+   "size": "低木で高さ1〜2m。果実は直径3〜4cm。",
+   "taste": "甘酸っぱく、皮は薄くてそのまま食べられる。果汁が多く、口に入れるとさわやかな酸味が広がる。完熟すると甘みが強くなる。",
+   "toxicity": "無毒",
+   "use": "生食のほか、果実酒やジャムにされる。乾燥させると甘みが凝縮し、保存食になる。"
+  },
+  {
+   "category": "草",
+   "continent": "A大陸",
+   "description": "背の高い多年草。高さは約1.7m。茎はまっすぐ立つ緑色の草本の茎で、上に行くほどやや細くなる。節は竹のような強い輪ではなく、節の部分でわずかに膨らむ程度。葉は細長い披針形で先がとがり、茎に互生して外側へ反り返る。実は釣鐘型・提灯型で、茎の上半分の葉腋に3〜4個まとまって付き、曲がった柄で下向きに垂れ下がる。実の中には固い種が1個入っている。",
+   "edible": "不可食",
+   "genus": "ツリガネフシ属",
+   "habitat": "A大陸の川沿いの草地",
+   "id": "P004",
+   "image": "images/P004.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "全体",
+     "src": "images/P004.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "未定",
+   "name_ja": "ツリガネフシ",
+   "origin": "在来種",
+   "season": "未定",
+   "size": "高さ約1.7m",
+   "toxicity": "無毒",
+   "use": "乾燥させた提灯型の実や硬い種を飾りにする。茎の繊維を利用する。"
+  },
+  {
+   "category": "野菜",
+   "continent": "A大陸",
+   "description": "雪の下で越冬する根菜。葉は地球のものより少し濃い緑で、表面に蝋の層があり、寒さと乾燥から身を守る。葉と根の外皮には苦味成分があり、食べるとしびれや腹痛を起こす。根の中心部はでんぷんを多くため、皮をむいて加熱すると苦味成分が抜けて食用になる。花は赤みがかったオレンジ色で、赤寄りの薄い光の中でも目立つ。収穫は花が咲く前に行い、花を咲かせるのは種取り用に残した株だけである。",
+   "edible": "可食",
+   "genus": "ユキネ属",
+   "habitat": "A大陸・チェルスノー首都圏北部の畑と川沿いの湿地。雪解け水のたまる場所で栽培される。",
+   "id": "P005",
+   "image": "images/P005-leaf.jpg",
+   "image_status": "generated",
+   "images": [
+    {
+     "caption": "葉（夏）",
+     "src": "images/P005-leaf.jpg",
+     "status": "generated"
+    },
+    {
+     "caption": "花（夏）",
+     "src": "images/P005-flower.jpg",
+     "status": "generated"
+    },
+    {
+     "caption": "収穫した根",
+     "src": "images/P005-root.jpg",
+     "status": "generated"
+    }
+   ],
+   "name_chelsno": "yukínũ",
+   "name_ja": "ユキネ",
+   "origin": "在来種",
+   "season": "夏に収穫。根は雪の下で越冬し、春の雪解けとともに芽吹く。",
+   "size": "根は直径8〜12cm、長さ15〜25cm。葉は長さ30〜50cm。",
+   "taste": "加熱した根はホクホクとしてほのかな甘みがあり、栗に近い風味がある。生では苦くて食べられない。",
+   "toxicity": "有毒",
+   "use": "首都圏の主食作物の一つ。根は皮をむいて茹でるか焼いて食べる。乾燥させて粉にし、保存食にする。葉は有毒のため食用にしないが、乾燥させて虫よけに使う。"
+  }
+ ],
+ "note": "チェルスノー語名はすべて仮名。既存辞書（Cdic.json 1,582語）と照合し、2026-11-28時点で衝突がないことを確認済み。ただしスプレッドシート側の最新辞書との再照合はまだなので、みゅらが正式名を決めたら書き換えること。",
+ "title": "プルフカ植物図鑑",
+ "updated": "2026-11-28"
+}</script>
+<script>
+const JSON_FILE = "plants.json";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function getImages(e){
+  if(Array.isArray(e.images) && e.images.length) return e.images.map(im=>({src:im.src,caption:im.caption||"",status:im.status||"placeholder"}));
+  if(e.image) return [{src:e.image,caption:"",status:e.image_status||"placeholder"}];
+  return [];
+}
+function imgHtml(src, alt){
+  return '<img src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy" onerror="this.outerHTML=\'<div class=&quot;img-ph&quot;>画像準備中<br><small>placeholder</small></div>\'">';
+}
+function galleryHtml(e){
+  const imgs = getImages(e);
+  if(!imgs.length) return '<div class="img-ph">画像準備中<br><small>placeholder</small></div>';
+  let html = '<div class="gallery"><div id="main-img-wrap">' + imgHtml(imgs[0].src, e.name_ja) + '</div>' +
+    '<p class="modal-caption" id="main-caption">' + esc(imgs[0].caption) + '</p>';
+  if(imgs.length > 1){
+    html += '<div class="thumbs">' + imgs.map((im,i)=>
+      '<button type="button" class="thumb' + (i===0?' active':'') + '" data-idx="'+i+'">' +
+      '<img src="'+esc(im.src)+'" alt="'+esc(im.caption||e.name_ja)+'" loading="lazy" onerror="this.parentElement.style.display=\'none\'">' +
+      (im.caption ? '<span>'+esc(im.caption)+'</span>' : '') + '</button>'
+    ).join("") + '</div>';
+  }
+  return html + '</div>';
+}
+function wireThumbs(e){
+  const imgs = getImages(e);
+  document.querySelectorAll(".thumb").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      const im = imgs[Number(btn.dataset.idx)]; if(!im) return;
+      document.getElementById("main-img-wrap").innerHTML = imgHtml(im.src, e.name_ja);
+      document.getElementById("main-caption").textContent = im.caption || "";
+      document.querySelectorAll(".thumb").forEach(b=>b.classList.remove("active"));
+      btn.classList.add("active");
+    });
+  });
+}
+function renderDetail(e){
+  const rows = [
+    ["分類",e.category],["属",e.genus],["チェルスノー語名",e.name_chelsno+"（仮名）"],["生息地",e.habitat],
+    ["生息大陸",e.continent],["大きさ",e.size],["時期",e.season],["可食",e.edible],
+    ["毒性",e.toxicity],["由来",e.origin]
+  ];
+  if(e.taste) rows.push(["味",e.taste]);
+  if(e.use) rows.push(["用途",e.use]);
+  $("detail").innerHTML =
+    galleryHtml(e) +
+    '<h1>'+esc(e.name_ja)+'</h1><p class="chelsno">'+esc(e.name_chelsno)+'（仮名）</p>' +
+    (e.genus?'<p class="genus">'+esc(e.genus)+'</p>':'') +
+    '<table>'+rows.map(r=>'<tr><th>'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>').join("")+'</table>' +
+    '<p>'+esc(e.description)+'</p>';
+  document.title = e.name_ja + ' — プルフカ植物図鑑';
+  wireThumbs(e);
+}
+async function load(){
+  let DATA;
+  try{
+    const res = await fetch(JSON_FILE);
+    if(!res.ok) throw new Error("HTTP "+res.status);
+    DATA = await res.json();
+  }catch(err){
+    DATA = JSON.parse(document.getElementById("embedded-data").textContent);
+  }
+  const id = new URLSearchParams(location.search).get("id");
+  const e = DATA.entries.find(x=>x.id===id);
+  if(!e){ $("detail").innerHTML = '<p>見つかりませんでした。</p>'; return; }
+  renderDetail(e);
+}
+load();
+</script>
+</body>
+</html>
