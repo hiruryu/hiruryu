@@ -48,6 +48,11 @@ button.reset{padding:6px 14px;border:1px solid var(--line);border-radius:6px;bac
 .modal-body th{width:110px;color:var(--head);font-weight:700}
 .close{float:right;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:4px 12px;cursor:pointer;font-size:14px;color:var(--ink)}
 .genus-link{color:var(--accent);text-decoration:underline;cursor:pointer;background:none;border:none;padding:0;font:inherit}
+.copy-link{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:4px 12px;cursor:pointer;font-size:14px;color:var(--ink)}
+.copy-msg{font-size:13px;color:var(--head);margin-left:8px}
+.back-link{margin:0 0 12px;font-size:14px}
+.back-link a{color:var(--accent)}
+body.detail-view main{display:none}
 footer{max-width:1080px;margin:0 auto;padding:0 20px 32px;font-size:12px;color:#9a8a80}
 
 .gallery .modal-caption{font-size:13px;color:#9a8a80;margin:6px 0 0}
@@ -293,6 +298,7 @@ function applyFilters(){
     if(f.genus && e.genus!==f.genus) return false;
     return true;
   });
+  shown.sort((a,b)=>a.name_ja.localeCompare(b.name_ja,"ja"));
   render(shown);
 }
 function render(list){
@@ -307,12 +313,15 @@ function render(list){
     '<p class="habitat">'+esc(e.habitat)+'</p></div></article>'
   ).join("");
   grid.querySelectorAll(".card").forEach(card=>{
-    card.addEventListener("click",()=>openModal(card.dataset.id));
-    card.addEventListener("keydown",ev=>{if(ev.key==="Enter") openModal(card.dataset.id);});
+    card.addEventListener("click",()=>openModal(card.dataset.id, {push:true}));
+    card.addEventListener("keydown",ev=>{if(ev.key==="Enter") openModal(card.dataset.id, {push:true});});
   });
 }
-function openModal(id){
+function openModal(id, opts){
   const e = DATA.entries.find(x=>x.id===id); if(!e) return;
+  const params0 = new URLSearchParams(location.search);
+  const detailOnly = params0.has("id") && params0.get("view")!=="side";
+  document.body.classList.toggle("detail-view", detailOnly);
   const rows = [
     ["分類",e.category],["属",e.genus],["チェルスノー語名",e.name_chelsno+"（仮名）"],["生息地",e.habitat],
     ["生息大陸",e.continent],["大きさ",e.size],["時期",e.season],["可食",e.edible],
@@ -321,12 +330,25 @@ function openModal(id){
   if(e.taste) rows.push(["味",e.taste]);
   if(e.use) rows.push(["用途",e.use]);
   $("modal-body").innerHTML =
-    '<button class="close" id="close" type="button">閉じる ×</button>' + galleryHtml(e) +
-    '<h2>'+esc(e.name_ja)+'</h2><p class="chelsno">'+esc(e.name_chelsno)+'（仮名）・ '+esc(e.id)+'</p>' +
+    '<button class="close" id="close" type="button">閉じる ×</button>' +
+    (detailOnly ? '<p class="back-link"><a href="'+esc(location.pathname)+'">← 植物図鑑一覧へ戻る</a></p>' : '') + galleryHtml(e) +
+    '<h2>'+esc(e.name_ja)+'</h2><p class="chelsno">'+esc(e.name_chelsno)+'（仮名）</p>' +
     '<table>'+rows.map(r=> r[0]==="属" ? '<tr><th>属</th><td><button type="button" class="genus-link" id="genus-link">'+esc(r[1])+'</button></td></tr>' : '<tr><th>'+esc(r[0])+'</th><td>'+esc(r[1])+'</td></tr>').join("")+'</table>' +
-    '<p>'+esc(e.description)+'</p>';
+    '<p>'+esc(e.description)+'</p>' +
+    '<p><button class="copy-link" id="copy-link" type="button">詳細へのリンクをコピー</button><span class="copy-msg" id="copy-msg"></span></p>';
   $("modal").classList.add("open");
+  if(opts && opts.push){
+    const params = new URLSearchParams(location.search);
+    params.set("id", e.id);
+    if(!params.has("view")) params.set("view","side");
+    history.pushState(null,"", location.pathname + "?" + params.toString());
+  }
   $("close").addEventListener("click",closeModal);
+  $("copy-link").addEventListener("click", async ()=>{
+    const url = location.href.split("?")[0] + "?id=" + encodeURIComponent(e.id);
+    try{ await navigator.clipboard.writeText(url); $("copy-msg").textContent = "コピーしました"; }
+    catch(err){ $("copy-msg").textContent = url; }
+  });
   const gl = $("genus-link");
   if(gl) gl.addEventListener("click",()=>{ closeModal(); $("f-genus").value = e.genus || ""; applyFilters(); window.scrollTo({top:0}); });
   wireThumbs(e);
@@ -359,11 +381,24 @@ function wireThumbs(e){
 }
 function buildGenusOptions(){
   const sel = $("f-genus"); const cur = sel.value;
-  const genera = [...new Set(DATA.entries.map(e=>e.genus).filter(Boolean))];
+  const genera = [...new Set(DATA.entries.map(e=>e.genus).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ja"));
   sel.innerHTML = '<option value="">すべて</option>' + genera.map(g=>'<option>'+esc(g)+'</option>').join("");
   if(genera.includes(cur)) sel.value = cur;
 }
-function closeModal(){ $("modal").classList.remove("open"); }
+function closeModal(){
+  $("modal").classList.remove("open");
+  document.body.classList.remove("detail-view");
+  const params = new URLSearchParams(location.search);
+  if(params.has("id")) history.pushState(null,"", location.pathname);
+}
+function syncModalWithURL(){
+  if(!DATA) return;
+  const params = new URLSearchParams(location.search);
+  const id = params.get("id");
+  if(id && DATA.entries.some(x=>x.id===id)) openModal(id);
+  else closeModal();
+}
+window.addEventListener("popstate", syncModalWithURL);
 $("modal").addEventListener("click",ev=>{if(ev.target.id==="modal") closeModal();});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape") closeModal();});
 ["q","f-category","f-edible","f-toxicity","f-origin","f-genus"].forEach(id=>{
@@ -387,6 +422,7 @@ async function load(){
   $("source").textContent = "データ: " + DATA_SOURCE + " ｜ 更新: " + (DATA.updated||"");
   buildGenusOptions();
   applyFilters();
+  syncModalWithURL();
 }
 load();
 </script>
