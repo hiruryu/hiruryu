@@ -1,0 +1,78 @@
+{
+ "genera": [
+  {
+   "category": "哺乳類",
+   "dictionary_id": 216,
+   "distribution": "世界各地",
+   "earth_analogue": "犬",
+   "name_chelsno": "báfsa",
+   "name_ja": "バフサ属",
+   "notes": "バフサは総称で、個の種ではない。",
+   "origin": "本来はC大陸の固有種で、後に持ち込まれた",
+   "temperament": "友好種"
+  },
+  {
+   "category": "哺乳類",
+   "dictionary_id": 105,
+   "distribution": "世界各地",
+   "earth_analogue": "猫",
+   "name_chelsno": "njáfa",
+   "name_ja": "ニャファ属",
+   "notes": "ニャファは総称で、個の種ではない。チェルスノーの在来種は「?」である。",
+   "temperament": "友好種"
+  },
+  {
+   "category": "哺乳類",
+   "dictionary_id": 1736,
+   "distribution": "世界各地",
+   "earth_analogue": "熊",
+   "name_chelsno": "dúzsa",
+   "name_ja": "ドゥッサ属",
+   "notes": "ドゥッサは総称で、個の種ではない。力の象徴になるほど力が強い。一部地域では食べられることもある。チェルスノーの在来種は「?」である。",
+   "temperament": "敵対種"
+  },
+  {
+   "category": "哺乳類",
+   "dictionary_id": null,
+   "distribution": "世界各地",
+   "earth_analogue": "豚",
+   "name_chelsno": "pórpha",
+   "name_ja": "ポルファ属",
+   "notes": "ポルファは総称で、個の種ではない。世界各地で食用として食べられる。",
+   "temperament": "野生のものは敵対種、家畜にされているものは友好種"
+  },
+  {
+   "category": "哺乳類",
+   "dictionary_id": 130,
+   "earth_analogue": "兎",
+   "members": [
+    {
+     "dictionary_id": 130,
+     "name_chelsno": "pjótca",
+     "name_ja": "ピョスタ",
+     "notes": "耳が長く立っている。一部の種はC大陸の一部地域で食べられる。"
+    },
+    {
+     "dictionary_id": null,
+     "name_chelsno": "fkóma",
+     "name_ja": "フコーマ",
+     "notes": "耳が長く垂れ下がっている。元はA大陸の固有種で後に世界各地に持ち込まれた。食用にされることはない。ピョスタより毛が長く熱を閉じ込めるため、毛を目的に飼育されてきた。換毛期になると簡単に毛が抜けるため、それを編むことで毛糸を作る。それで作られた服は暖かいため、寒い冬に重宝された。"
+    }
+   ],
+   "name_chelsno": "pjótca",
+   "name_ja": "ピョスタ属",
+   "notes": "ピョスタとフコーマは同じ属。ピョスタ・フコーマともに総称で、個の種ではない。世界各地に見られる。"
+  },
+  {
+   "category": "両生類",
+   "dictionary_id": 1738,
+   "distribution": "世界各地",
+   "earth_analogue": "蛙",
+   "name_chelsno": "pjáksa",
+   "name_ja": "ピャクサ属",
+   "notes": "ピャクサは総称で、個の種ではない。多くの種が毒を持つが、一部の無毒な種はB大陸の一部地域で食べられる。",
+   "temperament": null
+  }
+ ],
+ "note": "これらは総称（属名）で、個の種ではない。個々の種は今後追加する。分類（哺乳類・両生類）は地球で最も似ている動物から推定したもの。"
+}
