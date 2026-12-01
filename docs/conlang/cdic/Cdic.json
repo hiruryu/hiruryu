@@ -1496,7 +1496,7 @@
     "lexemic": [
       "dí͜ufa"
     ],
-    "fix": "dtyfa-, dåti-, dyrf-, -rfa",
+    "fix": "dtyfa-, dåty-, dyrf-, -rfa",
     "tag": [
       "恋愛"
     ],
@@ -7697,7 +7697,7 @@
     ],
     "word": "xólas",
     "stem": "xó",
-    "stem2": "xa",
+    "stem2": "xo",
     "fix": [
       "xa-"
     ],
@@ -9807,8 +9807,8 @@
       "LHL"
     ],
     "word": "pitálas",
-    "stem": "pit",
-    "stem2": "pit",
+    "stem": "pitá",
+    "stem2": "pita",
     "fix": "pita-",
     "tag": [
       "ー"
@@ -11917,46 +11917,6 @@
       "そうぞうじょうの"
     ]
   },
-  "hóinlas": {
-    "id": 423,
-    "safe": true,
-    "seii": [
-      "HL"
-    ],
-    "word": "hóinlas",
-    "stem": "hóin",
-    "stem2": "hoin",
-    "fix": "hain-",
-    "type": "n 明音型",
-    "ruletype": "nj",
-    "tag": [
-      "ー"
-    ],
-    "parts": "名飾",
-    "meaning": [
-      "臭い、嫌な香りの。"
-    ],
-    "pronunciation": [
-      "/hónʲ.las/"
-    ],
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 420 」+「 143 」+「 81 」が組み合わさった語。"
-      ],
-      "changes": []
-    },
-    "variants2": [
-      "いやなにおいの",
-      "いやなかおりの",
-      "わるいかおりの",
-      "わるいにおいの",
-      "くさい",
-      "嫌なにおいの",
-      "嫌な匂いの",
-      "嫌な臭いの"
-    ]
-  },
   "stéiflas": {
     "id": 424,
     "safe": true,
@@ -13366,42 +13326,37 @@
     ]
   },
   "-éina": {
-    "id": 469,
+    "id": 480,
     "safe": true,
     "seii": [
-      "L"
+      "HL"
     ],
-    "word": "éina",
-    "vari": "-j",
+    "word": "-éina",
     "tag": [
       "派生接尾辞"
     ],
     "parts": "派生接辞",
     "meaning": [
-      "（ 完了飾形を作る ）〜して。"
+      "〜された状態にする。",
+      "〜すること。"
     ],
     "pronunciation": [
-      "/∅ʲé.nʲa/"
+      "/é.nʲa/"
     ],
     "etymology": {
       "intro": [
-        "変成体。",
+        "① 合成体。",
+        "「 149 」+「 143 」+「 102 」が組み合わさった語。",
+        "② 変成体。",
         "「 133 」が訛った語。"
       ],
       "changes": []
     },
-    "note3": [
-      "名象を作る時は -éy を用いる。"
-    ],
     "variants2": [
-      "飾形",
-      "しょっけい",
-      "eina",
-      "して",
-      "で",
-      "り",
-      "連用形",
-      "れんようけい"
+      "されるもの",
+      "されたもの",
+      "すること",
+      "eina"
     ]
   },
   "límhlas": {
@@ -15188,8 +15143,8 @@
       "HL"
     ],
     "word": "mantálas",
-    "stem": "mónt",
-    "stem2": "mont",
+    "stem": "mantá",
+    "stem2": "manta",
     "fix": "manta-",
     "type": "a 終了形",
     "ruletype": "a",
@@ -15420,131 +15375,6 @@
       "はもの",
       "ほうちょう",
       "かたな"
-    ]
-  },
-  "dóllas": {
-    "id": 550,
-    "safe": true,
-    "seii": [
-      "HL"
-    ],
-    "word": "dóllas",
-    "stem": "dól",
-    "stem2": "dol",
-    "fix": "dal-",
-    "type": "l 基本型",
-    "ruletype": "l",
-    "tag": [
-      "ー"
-    ],
-    "parts": "名飾",
-    "meaning": [
-      "溶けた、融解した。"
-    ],
-    "pronunciation": [
-      "/dól.las/"
-    ],
-    "etymology": {
-      "intro": [
-        "単純語。",
-        "音象徴「 溶けた 」から。"
-      ],
-      "changes": []
-    },
-    "kanji": {
-      "title": "溶",
-      "nui": [
-        "？"
-      ],
-      "chel": [
-        "dol"
-      ]
-    },
-    "variants2": [
-      "とけた",
-      "ゆうかいした",
-      "溶解した",
-      "ようかいした",
-      "融けた"
-    ]
-  },
-  "dannálva": {
-    "id": 551,
-    "safe": true,
-    "seii": [
-      "LHL"
-    ],
-    "word": "dannálva",
-    "stem": "dónn",
-    "stem2": "donn",
-    "fix": "danna-",
-    "type": "n 複子音型",
-    "ruletype": "na",
-    "tag": [
-      "ー"
-    ],
-    "parts": "動詞",
-    "meaning": [
-      "［ 基が ］溶ける、融解する。",
-      "［ 能が ］［ 基を ］溶かす。"
-    ],
-    "pronunciation": [
-      "/dan.nál.va/"
-    ],
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 550 」+「 102 」が組み合わさった語。"
-      ],
-      "changes": []
-    },
-    "variants2": [
-      "とける",
-      "ゆうかいする",
-      "溶解する",
-      "ようかいする",
-      "融ける",
-      "溶かす",
-      "とかす",
-      "解ける"
-    ]
-  },
-  "dócchavlas": {
-    "id": 552,
-    "safe": true,
-    "seii": [
-      "HLL"
-    ],
-    "word": "dócchavlas",
-    "stem": "dócchav",
-    "stem2": "docchav",
-    "fix": "dacchav-",
-    "type": "v 基本型",
-    "ruletype": "v",
-    "tag": [
-      "ー"
-    ],
-    "parts": "名飾",
-    "meaning": [
-      "溶ける、溶性の。"
-    ],
-    "pronunciation": [
-      "/dóʈ͡ʂ.ʈ͡ʂav.las/"
-    ],
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 550 」+「 553 」が組み合わさった語。"
-      ],
-      "changes": []
-    },
-    "variants2": [
-      "とける",
-      "溶けれる",
-      "ようせいの",
-      "可溶性の",
-      "融ける",
-      "かようせいの"
     ]
   },
   "-chav": {
@@ -21068,7 +20898,7 @@
       "［ 基を ］癒える"
     ],
     "pronunciation": [
-      "/ft͡se.fʲál.va/"
+      "/ft͡sʲe.fál.va/"
     ],
     "etymology": {
       "intro": [
@@ -21104,7 +20934,7 @@
       "診療所。"
     ],
     "pronunciation": [
-      "/fes.ná.ta/"
+      "/fʲes.ná.ta/"
     ],
     "etymology": {
       "intro": [
@@ -24641,48 +24471,6 @@
       "わんきょくする"
     ]
   },
-  "qiphálva": {
-    "id": 826,
-    "safe": true,
-    "seii": [
-      "LHL"
-    ],
-    "word": "qiphálva",
-    "stem": "qíp",
-    "stem2": "qip",
-    "fix": "qip-",
-    "type": "p 基本型",
-    "ruletype": "p",
-    "tag": [
-      "ー"
-    ],
-    "parts": "動詞",
-    "meaning": [
-      "［ 能が ］［ 基を ］こねる。"
-    ],
-    "pronunciation": [
-      "/ŋʲi.fʲál.va/"
-    ],
-    "etymology": {
-      "intro": [
-        "単純語。",
-        "音象徴「 こねる 」から。"
-      ],
-      "changes": []
-    },
-    "kanji": {
-      "title": "捏",
-      "nui": [
-        "？"
-      ],
-      "chel": [
-        "qíp"
-      ]
-    },
-    "variants2": [
-      "捏ねる"
-    ]
-  },
   "fuétáin": {
     "id": 827,
     "safe": true,
@@ -25871,8 +25659,8 @@
       "LHL"
     ],
     "word": "magnólas",
-    "stem": "magn",
-    "stem2": "magn",
+    "stem": "magnó",
+    "stem2": "magno",
     "fix": "magno-",
     "type": "o 終了型",
     "ruletype": "o",
@@ -32303,8 +32091,8 @@
       "LHL"
     ],
     "word": "cnykólas",
-    "stem": "cnýk",
-    "stem2": "cnyk",
+    "stem": "cnykó",
+    "stem2": "cnyko",
     "fix": "cnyko-",
     "type": "o 終了型",
     "ruletype": "o",
@@ -37606,7 +37394,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/tráihʲ.lʲas/"
+      "/tráhʲ.lʲas/"
     ],
     "ruletype": "hj",
     "safe": true,
@@ -37638,7 +37426,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/ŋáivʲ.lʲas/"
+      "/ŋávʲ.lʲas/"
     ],
     "ruletype": "mj",
     "safe": true,
@@ -37670,7 +37458,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/páilʲ.lʲas/"
+      "/pálʲ.lʲas/"
     ],
     "ruletype": "lj",
     "safe": true,
@@ -37734,7 +37522,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/ʈ͡ʂáivʲ.lʲas/"
+      "/ʈ͡ʂávʲ.lʲas/"
     ],
     "ruletype": "mj",
     "safe": true,
@@ -37766,7 +37554,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/tʲéiʐʲ.lʲas/"
+      "/tʲéʐʲ.lʲas/"
     ],
     "ruletype": "hj",
     "safe": true,
@@ -37798,7 +37586,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/záivʲ.lʲas/"
+      "/závʲ.lʲas/"
     ],
     "ruletype": "vj",
     "safe": true,
@@ -37830,7 +37618,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/lʲéivʲ.lʲas/"
+      "/lʲévʲ.lʲas/"
     ],
     "ruletype": "vj",
     "safe": true,
@@ -37846,38 +37634,6 @@
     "type": "v 明音型",
     "variants2": [],
     "word": "léivlas"
-  },
-  "táinlas": {
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 871 」+「 143 」+「 81 」が組み合わさった語。"
-      ],
-      "changes": []
-    },
-    "fix": "tain-",
-    "id": 1326,
-    "meaning": [
-      "12の。"
-    ],
-    "parts": "名飾",
-    "pronunciation": [
-      "/táinʲ.lʲas/"
-    ],
-    "ruletype": "nj",
-    "safe": true,
-    "seii": [
-      "HL"
-    ],
-    "stem": "táin",
-    "stem2": "tain",
-    "tag": [
-      "数詞",
-      "号数詞"
-    ],
-    "type": "n 明音型",
-    "variants2": [],
-    "word": "táinlas"
   },
   "*-klája": {
     "id": 884,
@@ -39484,7 +39240,7 @@
     ],
     "parts": "名飾",
     "pronunciation": [
-      "/gáifʲ.lʲas/"
+      "/gáfʲ.lʲas/"
     ],
     "ruletype": "pj",
     "safe": true,
@@ -39575,74 +39331,6 @@
       ]
     }
   },
-  "svadóllas": {
-    "id": 1350,
-    "safe": true,
-    "seii": [
-      "LHL"
-    ],
-    "word": "svadóllas",
-    "stem": "svadól",
-    "stem2": "svadol",
-    "fix": "svadal-",
-    "tag": [
-      "ー"
-    ],
-    "parts": "名飾",
-    "type": "l 基本型",
-    "meaning": [
-      "水に溶ける、水溶性の。"
-    ],
-    "pronunciation": [
-      "/sva.dól.las/"
-    ],
-    "variants2": [
-      "すいようせいの",
-      "水溶の",
-      "すいようの",
-      "溶ける",
-      "とける"
-    ],
-    "ruletype": "l",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 120 」+「 550 」から。"
-      ],
-      "changes": []
-    }
-  },
-  "svadallópo": {
-    "id": 1351,
-    "safe": true,
-    "seii": [
-      "LLHL"
-    ],
-    "word": "svadallópo",
-    "stem": "svadallóp",
-    "stem2": "svadallop",
-    "fix": "svadallapo-",
-    "tag": [
-      "ー"
-    ],
-    "parts": "名象",
-    "type": "po 基本型",
-    "meaning": [
-      "バスボム。"
-    ],
-    "pronunciation": [
-      "/sva.dal.ló.po/"
-    ],
-    "variants2": [],
-    "ruletype": "po",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 1350 」+「 1349 」から。"
-      ],
-      "changes": []
-    }
-  },
   "tychýta": {
     "id": 1353,
     "safe": true,
@@ -39698,7 +39386,9 @@
       "/gʲal.fá.ra/"
     ],
     "variants2": [
-      "ゆき"
+      "ゆき",
+      "雪花",
+      "スノー"
     ],
     "ruletype": "r",
     "etymology": {
@@ -40749,14 +40439,14 @@
       "HL"
     ],
     "word": "tsálas",
-    "stem": "tsál",
-    "stem2": "tsal",
+    "stem": "tsá",
+    "stem2": "tsa",
     "fix": "tsa-",
     "tag": [
       "ー"
     ],
     "parts": "名飾",
-    "type": "l 基本型",
+    "type": "a 終了型",
     "meaning": [
       "小さい。"
     ],
@@ -41649,39 +41339,6 @@
       "changes": []
     }
   },
-  "jýqfa": {
-    "id": 1421,
-    "safe": true,
-    "seii": [
-      "HL"
-    ],
-    "word": "jýqfa",
-    "stem": "jýqf",
-    "stem2": "jyqf",
-    "fix": "jyqfa-",
-    "tag": [
-      "感情"
-    ],
-    "parts": "名象",
-    "type": "f 基本型",
-    "meaning": [
-      "恐れ。"
-    ],
-    "pronunciation": [
-      "/∅ʲím.fa/"
-    ],
-    "variants2": [
-      "おそれ"
-    ],
-    "ruletype": "f",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "縫語「 怕 」（中縫語 jiŋ）＋「 101 」が組み合わさった語。"
-      ],
-      "changes": []
-    }
-  },
   "gémhlas": {
     "id": 1426,
     "safe": true,
@@ -41757,19 +41414,19 @@
       "HL"
     ],
     "word": "zjálas",
-    "stem": "zjál",
-    "stem2": "zjal",
-    "fix": "zjal-",
+    "stem": "zjá",
+    "stem2": "zja",
+    "fix": "zja-",
     "tag": [
       "色名"
     ],
     "parts": "名飾",
-    "type": "l 基本型",
+    "type": "a 終了型",
     "meaning": [
       "灰色の。"
     ],
     "pronunciation": [
-      "/zʲál.las/"
+      "/zʲá.las/"
     ],
     "variants2": [
       "はいいろの",
@@ -47854,6 +47511,7 @@
     ],
     "variants2": [
       "おかね",
+      "金",
       "かね",
       "金銭",
       "きんせん"
@@ -48638,13 +48296,20 @@
     "parts": "名象",
     "type": "mũ 基本型",
     "meaning": [
-      "金、ゴールド。"
+      "金、ゴールド。",
+      "お金、金銭。"
     ],
     "pronunciation": [
       "/t͡sʲé.mN/"
     ],
     "variants2": [
-      "きん"
+      "きん",
+      "ゴールド",
+      "おかね",
+      "金",
+      "かね",
+      "金銭",
+      "きんせん"
     ],
     "ruletype": "mũ",
     "etymology": {
@@ -49620,36 +49285,6 @@
       ],
       "changes": []
     }
-  },
-  "éina": {
-    "id": 480,
-    "safe": true,
-    "seii": [
-      "LL"
-    ],
-    "word": "éina",
-    "tag": [
-      "派生接尾辞"
-    ],
-    "parts": "派生接辞",
-    "meaning": [
-      "〜された状態にする。"
-    ],
-    "pronunciation": [
-      "/é.nʲa/"
-    ],
-    "etymology": {
-      "intro": [
-        "合成体。",
-        "「 149 」+「 143 」+「 102 」が組み合わさった語。"
-      ],
-      "changes": []
-    },
-    "variants2": [
-      "されるもの",
-      "されたもの",
-      "eina"
-    ]
   },
   "gancuára": {
     "id": 1640,
@@ -51838,39 +51473,6 @@
       "changes": []
     }
   },
-  "dågjalfára": {
-    "id": 1690,
-    "safe": true,
-    "seii": [
-      "LLHL"
-    ],
-    "word": "dågjalfára",
-    "stem": "dågjalfár",
-    "stem2": "dågjalfar",
-    "fix": "dågjalfara-",
-    "tag": [
-      "天気"
-    ],
-    "parts": "名象",
-    "type": "r 基本型",
-    "meaning": [
-      "吹雪。"
-    ],
-    "pronunciation": [
-      "/da.gʲal.fá.ra/"
-    ],
-    "variants2": [
-      "ふぶき"
-    ],
-    "ruletype": "r",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 496 」+「 1354 」が組み合わさった語。"
-      ],
-      "changes": []
-    }
-  },
   "tagnája": {
     "id": 1691,
     "safe": true,
@@ -52706,39 +52308,6 @@
       "chel": []
     }
   },
-  "dragjalfára": {
-    "id": 1714,
-    "safe": true,
-    "seii": [
-      "LLHL"
-    ],
-    "word": "dragjalfára",
-    "stem": "dragjalfár",
-    "stem2": "dragjalfar",
-    "fix": "dragjalfara-",
-    "tag": [
-      "天気"
-    ],
-    "parts": "名象",
-    "type": "r 基本型",
-    "meaning": [
-      "大雪。"
-    ],
-    "pronunciation": [
-      "/dra.gʲal.fá.ra/"
-    ],
-    "variants2": [
-      "おおゆき"
-    ],
-    "ruletype": "r",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 568 」+「 1354 」が組み合わさった語。"
-      ],
-      "changes": []
-    }
-  },
   "néfa": {
     "id": 1114,
     "safe": true,
@@ -53329,37 +52898,6 @@
       "changes": []
     }
   },
-  "gjalfarmálva": {
-    "id": 1851,
-    "safe": true,
-    "seii": [
-      "LLHL"
-    ],
-    "word": "gjalfarmálva",
-    "stem": "gjalfárm",
-    "stem2": "gjalfarm",
-    "fix": "gjalfarma-",
-    "tag": [
-      "天気"
-    ],
-    "parts": "動詞",
-    "type": "m 複子音型",
-    "meaning": [
-      "［ 処に ］雪が降る。"
-    ],
-    "pronunciation": [
-      "/gʲal.far.mál.va/"
-    ],
-    "variants2": [],
-    "ruletype": "ma",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 1354 」+「 102 」が組み合わさった語。"
-      ],
-      "changes": []
-    }
-  },
   "lasfáikhlas": {
     "id": 1887,
     "safe": true,
@@ -53501,39 +53039,6 @@
       "chel": [
         "cáka"
       ]
-    }
-  },
-  "gjalfáillas": {
-    "id": 2230,
-    "safe": true,
-    "seii": [
-      "LHL"
-    ],
-    "word": "gjalfáillas",
-    "stem": "gjalfáir",
-    "stem2": "gjalfair",
-    "fix": "gjalfair-",
-    "tag": [
-      "ー"
-    ],
-    "parts": "名飾",
-    "type": "r 明音型",
-    "meaning": [
-      "雪の。"
-    ],
-    "pronunciation": [
-      "/gʲal.fálʲ.lʲas/"
-    ],
-    "variants2": [
-      "ゆきの"
-    ],
-    "ruletype": "rj",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 1354 」+「 143 」+「 81 」が組み合わさった語。"
-      ],
-      "changes": []
     }
   },
   "xóka": {
@@ -60681,45 +60186,6 @@
       ]
     }
   },
-  "lagajmaksálva": {
-    "id": 2389,
-    "safe": true,
-    "seii": [
-      "LLLHL"
-    ],
-    "word": "lagajmaksálva",
-    "stem": "lagajmóks",
-    "stem2": "lagajmoks",
-    "fix": "lagajmaks-",
-    "tag": [
-      "ー"
-    ],
-    "parts": "動詞",
-    "type": "s 基本型",
-    "meaning": [
-      "［ 能が ］［ 基を ］儲ける。"
-    ],
-    "pronunciation": [
-      "/la.ga∅ʲ.mak.sál.va/"
-    ],
-    "variants2": [
-      "もうける"
-    ],
-    "ruletype": "s",
-    "etymology": {
-      "intro": [
-        "合成語。",
-        "「 1519 」+「 328 」が組み合わさった語。"
-      ],
-      "changes": []
-    },
-    "kanji": {
-      "title": "儲",
-      "chel": [
-        "lagajmóks"
-      ]
-    }
-  },
   "mýnfa": {
     "id": 2390,
     "safe": true,
@@ -61624,6 +61090,3434 @@
     "variants2": [
       "つづく",
       "つづける"
+    ]
+  },
+  "hóinnas": {
+    "id": 423,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "hóinnas",
+    "stem": "hóin",
+    "stem2": "hoin",
+    "fix": "hain-",
+    "type": "n 明音型",
+    "ruletype": "nj",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "meaning": [
+      "臭い、嫌な香りの。"
+    ],
+    "pronunciation": [
+      "/hónʲ.nʲas/"
+    ],
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 420 」+「 143 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "variants2": [
+      "いやなにおいの",
+      "いやなかおりの",
+      "わるいかおりの",
+      "わるいにおいの",
+      "くさい",
+      "嫌なにおいの",
+      "嫌な匂いの",
+      "嫌な臭いの"
+    ]
+  },
+  "djóllas": {
+    "id": 550,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "djóllas",
+    "stem": "djól",
+    "stem2": "djol",
+    "fix": "djal-",
+    "type": "l 基本型",
+    "ruletype": "l",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "meaning": [
+      "溶けた、融解した。"
+    ],
+    "pronunciation": [
+      "/dʲól.las/"
+    ],
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 溶けた 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "溶",
+      "nui": [
+        "？"
+      ],
+      "chel": [
+        "dol"
+      ]
+    },
+    "variants2": [
+      "とけた",
+      "ゆうかいした",
+      "溶解した",
+      "ようかいした",
+      "融けた"
+    ]
+  },
+  "djalmálva": {
+    "id": 551,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "djalmálva",
+    "stem": "djólm",
+    "stem2": "djolm",
+    "fix": "djalma-",
+    "type": "m 複子音型",
+    "ruletype": "na",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "meaning": [
+      "［ 基が ］溶ける、融解する。",
+      "［ 能が ］［ 基を ］溶かす。"
+    ],
+    "pronunciation": [
+      "/dʲal.mál.va/"
+    ],
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 550 」+「 102 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "variants2": [
+      "とける",
+      "ゆうかいする",
+      "溶解する",
+      "ようかいする",
+      "融ける",
+      "溶かす",
+      "とかす",
+      "解ける"
+    ]
+  },
+  "djócchavlas": {
+    "id": 552,
+    "safe": true,
+    "seii": [
+      "HLL"
+    ],
+    "word": "djócchavlas",
+    "stem": "djócchav",
+    "stem2": "djocchav",
+    "fix": "djacchav-",
+    "type": "v 基本型",
+    "ruletype": "v",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "meaning": [
+      "溶ける、溶性の。"
+    ],
+    "pronunciation": [
+      "/dʲóʈ͡ʂ.ʈ͡ʂav.las/"
+    ],
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 550 」+「 553 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "variants2": [
+      "とける",
+      "溶けれる",
+      "ようせいの",
+      "可溶性の",
+      "融ける",
+      "かようせいの"
+    ]
+  },
+  "qyphálva": {
+    "id": 826,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "qyphálva",
+    "stem": "qýp",
+    "stem2": "qyp",
+    "fix": "qyp-",
+    "type": "p 基本型",
+    "ruletype": "p",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "meaning": [
+      "［ 能が ］［ 基を ］こねる、練る。"
+    ],
+    "pronunciation": [
+      "/ŋʲi.fál.va/"
+    ],
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 こねる 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "捏",
+      "nui": [
+        "？"
+      ],
+      "chel": [
+        "qíp"
+      ]
+    },
+    "variants2": [
+      "捏ねる",
+      "ねる"
+    ]
+  },
+  "táinnas": {
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 871 」+「 143 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "fix": "tain-",
+    "id": 1326,
+    "meaning": [
+      "12の。"
+    ],
+    "parts": "名飾",
+    "pronunciation": [
+      "/tánʲ.nʲas/"
+    ],
+    "ruletype": "nj",
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "stem": "táin",
+    "stem2": "tain",
+    "tag": [
+      "数詞",
+      "号数詞"
+    ],
+    "type": "n 明音型",
+    "variants2": [],
+    "word": "táinnas"
+  },
+  "svadjóllas": {
+    "id": 1350,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "svadjóllas",
+    "stem": "svadjól",
+    "stem2": "svadjol",
+    "fix": "svadjal-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "type": "l 基本型",
+    "meaning": [
+      "水に溶ける、水溶性の。"
+    ],
+    "pronunciation": [
+      "/sva.dʲól.las/"
+    ],
+    "variants2": [
+      "すいようせいの",
+      "水溶の",
+      "すいようの",
+      "溶ける",
+      "とける"
+    ],
+    "ruletype": "l",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 120 」+「 550 」から。"
+      ],
+      "changes": []
+    }
+  },
+  "svadjallópo": {
+    "id": 1351,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "svadjallópo",
+    "stem": "svadjallóp",
+    "stem2": "svadjallop",
+    "fix": "svadjallapo-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "po 基本型",
+    "meaning": [
+      "バスボム。"
+    ],
+    "pronunciation": [
+      "/sva.dal.ló.po/"
+    ],
+    "variants2": [],
+    "ruletype": "po",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1350 」+「 1349 」から。"
+      ],
+      "changes": []
+    }
+  },
+  "ýqfa": {
+    "id": 1421,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "ýqfa",
+    "stem": "ýqf",
+    "stem2": "yqf",
+    "fix": "yqfa-",
+    "tag": [
+      "感情"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "恐れ。"
+    ],
+    "pronunciation": [
+      "/∅ʲím.fa/"
+    ],
+    "variants2": [
+      "おそれ"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "縫語「 怕 」（中縫語 jiŋ）＋「 101 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "dåsáistha": {
+    "id": 1690,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "dåsáistha",
+    "stem": "dåsáisth",
+    "stem2": "dåsaisth",
+    "fix": "dåsaistha-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "sh 明音型",
+    "meaning": [
+      "吹雪。"
+    ],
+    "pronunciation": [
+      "/da.sáʂʲ.ʂʲa/"
+    ],
+    "variants2": [
+      "ふぶき"
+    ],
+    "ruletype": "r",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 496 」+「 2464 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "drasáistha": {
+    "id": 1714,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "drasáistha",
+    "stem": "drasáisth",
+    "stem2": "drasaisth",
+    "fix": "drasaistha-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "sh 明音型",
+    "meaning": [
+      "大雪。"
+    ],
+    "pronunciation": [
+      "/dra.sáʂʲ.ʂʲa/"
+    ],
+    "variants2": [
+      "おおゆき"
+    ],
+    "ruletype": "r",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 568 」+「 2464 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "pacnýplo": {
+    "id": 1767,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "pacnýplo",
+    "stem": "pacnýpl",
+    "stem2": "pacnypl",
+    "fix": "pacnyplo-",
+    "tag": [
+      "菓子"
+    ],
+    "parts": "名象",
+    "type": "lo 基本型",
+    "meaning": [
+      "ジャム。"
+    ],
+    "pronunciation": [
+      "/pas.nʲíp.lo/"
+    ],
+    "variants2": [
+      "果酱",
+      "果醤"
+    ],
+    "ruletype": "lo",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 192 」+「 2437 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "ũdón": {
+    "id": 1774,
+    "safe": true,
+    "seii": [
+      "LH"
+    ],
+    "word": "ũdón",
+    "stem": "ũdón",
+    "stem2": "ũdon",
+    "fix": "ũdan-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "n 終了型",
+    "meaning": [
+      "うどん。"
+    ],
+    "pronunciation": [
+      "/N.dón/"
+    ],
+    "variants2": [
+      "饂飩"
+    ],
+    "ruletype": "ni",
+    "etymology": {
+      "intro": [
+        "借用語。",
+        "日本語「 うどん 」から。"
+      ],
+      "changes": []
+    }
+  },
+  "saisthnálva": {
+    "id": 1851,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "saisthnálva",
+    "stem": "sáisthn",
+    "stem2": "saisthn",
+    "fix": "saisthna-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "動詞",
+    "type": "nj 複子音型",
+    "meaning": [
+      "［ 処に ］雪が降る。"
+    ],
+    "pronunciation": [
+      "/sáʂʲ.ʂʲnʲál.va/"
+    ],
+    "variants2": [
+      "ゆきがふる"
+    ],
+    "ruletype": "ma",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2464 」+「 102 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "sáisthlas": {
+    "id": 2230,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "sáisthlas",
+    "stem": "sáisth",
+    "stem2": "saisth",
+    "fix": "saisth-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "type": "sh 明音型",
+    "meaning": [
+      "雪の。"
+    ],
+    "pronunciation": [
+      "/sáʂʲ.ʂʲlʲas/"
+    ],
+    "variants2": [
+      "ゆきの"
+    ],
+    "ruletype": "rj",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2464 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "cemmaksálva": {
+    "id": 2389,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "cemmaksálva",
+    "stem": "cemmóks",
+    "stem2": "cemmoks",
+    "fix": "cemmaks-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "s 基本型",
+    "meaning": [
+      "［ 能が ］［ 基を ］儲ける。"
+    ],
+    "pronunciation": [
+      "/t͡sʲem.mak.sál.va/"
+    ],
+    "variants2": [
+      "もうける"
+    ],
+    "ruletype": "s",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1616 」+「 328 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "儲",
+      "chel": [
+        "lagajmóks"
+      ]
+    }
+  },
+  "fylálva": {
+    "id": 2413,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "fylálva",
+    "stem": "fýl",
+    "stem2": "fyl",
+    "fix": "fyl-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "l 基本型",
+    "meaning": [
+      "［ 基が ］消える、なくなる、消滅する、消失する。",
+      "［ 能が ］［ 基を ］消す、削除する、消去する、抹消する。",
+      "［ 能が ］［ 基を ］（ 火を ）消す、消火する、鎮火する。",
+      "［ 能が ］［ 基を ］（ 明かりを ）消す、消灯する。"
+    ],
+    "pronunciation": [
+      "/fʲi.lál.va/"
+    ],
+    "variants2": [
+      "きえる",
+      "無くなる",
+      "しょうめつする",
+      "しょうしつする",
+      "さくじょする",
+      "しょうきょする",
+      "まっしょうする",
+      "けす",
+      "ふきけす"
+    ],
+    "ruletype": "l",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 薄い 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "消",
+      "chel": [
+        "fýl"
+      ]
+    }
+  },
+  "kashálva": {
+    "id": 2414,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "kashálva",
+    "stem": "kósh",
+    "stem2": "kosh",
+    "fix": "kash-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "sh 基本型",
+    "meaning": [
+      "［ 能が ］［ 基を ］擦る、こする、摩擦する。",
+      "［ 基が ］擦れる。",
+      "［ 能が ］［ 基を ］（ 消しゴムなどで ）消す、拭き消す。",
+      "［ 基が ］掠れる。",
+      "［ 基が ］摩擦音がする。"
+    ],
+    "pronunciation": [
+      "/ka.ʂál.va/"
+    ],
+    "variants2": [
+      "まさつする",
+      "する",
+      "すれる",
+      "かすれる",
+      "けす",
+      "ふきけす"
+    ],
+    "ruletype": "sh",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 擦る 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "擦",
+      "chel": [
+        "kósh"
+      ]
+    }
+  },
+  "kádũ": {
+    "id": 2415,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "kádũ",
+    "stem": "kád",
+    "stem2": "kad",
+    "fix": "kadũ-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "ũ 基本型",
+    "meaning": [
+      "壁。",
+      "堀。"
+    ],
+    "pronunciation": [
+      "/ká.dN/"
+    ],
+    "variants2": [
+      "かべ"
+    ],
+    "ruletype": "ũ",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 固い壁 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "壁",
+      "chel": [
+        "kádũ"
+      ]
+    }
+  },
+  "kaxnálva": {
+    "id": 2417,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "kaxnálva",
+    "stem": "káxn",
+    "stem2": "kaxn",
+    "fix": "kaxna-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "n 複子音型",
+    "meaning": [
+      "［ 能が ］［ 基を ］（ 壁で ）防ぐ、防御する。"
+    ],
+    "pronunciation": [
+      "/kaz.nál.va/"
+    ],
+    "variants2": [
+      "ふせぐ、ぼうぎょする"
+    ],
+    "ruletype": "na",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2415 」+「 102 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "zuérfa": {
+    "id": 2418,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "zuérfa",
+    "stem": "zuérf",
+    "stem2": "zuerf",
+    "fix": "zuerfa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "守り、防御、防衛、守ること。"
+    ],
+    "pronunciation": [
+      "/zér.fa/"
+    ],
+    "variants2": [
+      "ぼうぎょ",
+      "ぼうえい",
+      "まもり",
+      "まもること",
+      "ガード。"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2419 」+「 101 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "zuerálva": {
+    "id": 2419,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "zuerálva",
+    "stem": "zuér",
+    "stem2": "zuer",
+    "fix": "zuer-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "r 基本型",
+    "meaning": [
+      "［ 能が ］［ 基を ］［ 奪から ］守る、防御する。",
+      "［ 能が ］［ 奪を ］防ぐ、ガードする。",
+      "［ 能が ］［ 基を ］［ 奪から ］助ける、救う。"
+    ],
+    "pronunciation": [
+      "/ze.rál.va/"
+    ],
+    "variants2": [
+      "まもる",
+      "ふせぐ",
+      "ぼうぎょする",
+      "たすける",
+      "すくう"
+    ],
+    "ruletype": "r",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "形成の根拠は不明。"
+      ],
+      "changes": []
+    }
+  },
+  "flakálva": {
+    "id": 2420,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "flakálva",
+    "stem": "flák",
+    "stem2": "flak",
+    "fix": "flak-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "k 基本型",
+    "meaning": [
+      "［ 基が ］飛ぶ、飛行する。"
+    ],
+    "pronunciation": [
+      "/fla.kál.va/"
+    ],
+    "variants2": [
+      "とぶ",
+      "ひこうする"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 はばたく 」から。"
+      ],
+      "changes": []
+    }
+  },
+  "ynálva": {
+    "id": 2423,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "ynálva",
+    "stem": "ýn",
+    "stem2": "yn",
+    "fix": "yna-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "n 基本型",
+    "meaning": [
+      "［ 能が ］［ 基を ］保つ、保持する、維持する。",
+      "保存する、保管する、取っておく。",
+      "［ 能が ］［ 基を ］［ 与に ］ 予約する。",
+      "［ 基が ］持続する。",
+      "［ 能が ］［ 基を ］持続させる、〜しっぱなしにする。",
+      "［ 能が ］［ 基を ］貯める、蓄える、貯蔵する。"
+    ],
+    "pronunciation": [
+      "/∅ʲi.nál.va/"
+    ],
+    "variants2": [
+      "ためる、たくわえる",
+      "たもつ",
+      "もつ",
+      "ほじする",
+      "いじする",
+      "守る",
+      "まもる",
+      "ほぞんする",
+      "ほかんする",
+      "とっておく",
+      "よやくする",
+      "じぞくする",
+      "じぞくさせる",
+      "しっぱなしにする",
+      "ちょぞうする"
+    ],
+    "ruletype": "n",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "形成の根拠は不明。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "貯",
+      "chel": [
+        "ýna"
+      ]
+    }
+  },
+  "cemmynálva": {
+    "id": 2424,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "cemmynálva",
+    "stem": "cemýn",
+    "stem2": "cemyn",
+    "fix": "cemyna-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "n 基本型",
+    "meaning": [
+      "［ 能が ］［ 基を ］貯金する。"
+    ],
+    "pronunciation": [
+      "/t͡sʲe.mʲi.nál.va/"
+    ],
+    "variants2": [
+      "ちょきんする"
+    ],
+    "ruletype": "n",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1616 」+「 2423 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "ũinág": {
+    "id": 2433,
+    "safe": true,
+    "seii": [
+      "LH"
+    ],
+    "word": "ũinág",
+    "stem": "ũinág",
+    "stem2": "ũinag",
+    "fix": "ũinag-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 終了型",
+    "meaning": [
+      "ナメクジ、蛞蝓。"
+    ],
+    "pronunciation": [
+      "/N.nʲák/"
+    ],
+    "variants2": [
+      "なめくじ"
+    ],
+    "ruletype": "ki",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 ヌメヌメした 」から。"
+      ],
+      "changes": []
+    }
+  },
+  "djúlo": {
+    "id": 2434,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "djúlo",
+    "stem": "djúl",
+    "stem2": "djul",
+    "fix": "djalo-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "lo 基本型",
+    "meaning": [
+      "蜜。"
+    ],
+    "pronunciation": [
+      "/dʲú.lo/"
+    ],
+    "variants2": [
+      "みつ"
+    ],
+    "ruletype": "lo",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 ドロドロした 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "蜜",
+      "chel": []
+    }
+  },
+  "nyphálva": {
+    "id": 2435,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "nyphálva",
+    "stem": "nýp",
+    "stem2": "nyp",
+    "fix": "nyp-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "p 基本型",
+    "meaning": [
+      "［ 基が ］粘る。ネバネバする。"
+    ],
+    "pronunciation": [
+      "/nʲi.fál.va/"
+    ],
+    "variants2": [
+      "ねばる"
+    ],
+    "ruletype": "p",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 ネバネバした 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "粘",
+      "chel": []
+    }
+  },
+  "nýiphlas": {
+    "id": 2436,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "nýiphlas",
+    "stem": "nýip",
+    "stem2": "nyip",
+    "fix": "nyip-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "type": "p 明音型",
+    "meaning": [
+      "粘った。ネバネバした。"
+    ],
+    "pronunciation": [
+      "/nʲífʲ.lʲas/"
+    ],
+    "variants2": [
+      "ねばる"
+    ],
+    "ruletype": "pj",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2435 」+「 143 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "nýplo": {
+    "id": 2437,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "nýplo",
+    "stem": "nýpl",
+    "stem2": "nypl",
+    "fix": "nyplo-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "lo 基本型",
+    "meaning": [
+      "糊、ペースト。"
+    ],
+    "pronunciation": [
+      "/nʲíp.lo/"
+    ],
+    "variants2": [
+      "ねばる"
+    ],
+    "ruletype": "lo",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 ネバネバした 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "糊",
+      "chel": []
+    }
+  },
+  "qýiphlas": {
+    "id": 2438,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "qýiphlas",
+    "stem": "qýip",
+    "stem2": "qyip",
+    "fix": "qyip-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "type": "p 終了型",
+    "meaning": [
+      "どろどろした、ねっとりした、練り状の、練った状態の、ペースト状の、クリーム状の、ピューレ状の。"
+    ],
+    "pronunciation": [
+      "/ŋʲifʲ.lʲas/"
+    ],
+    "variants2": [
+      "ねりじょうの",
+      "ねったじょうたいの",
+      "ペーストじょうの",
+      "クリームじょうの",
+      "ピューレじょうの"
+    ],
+    "ruletype": "p",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 826 」+「 143 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "kýfa": {
+    "id": 2439,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "kýfa",
+    "stem": "kýf",
+    "stem2": "kyf",
+    "fix": "kyfa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "鉤、フック。"
+    ],
+    "pronunciation": [
+      "/kʲí.fa/"
+    ],
+    "variants2": [
+      "かぎ"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 曲がった 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "鉤",
+      "chel": []
+    }
+  },
+  "kýiflas": {
+    "id": 2440,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "kýiflas",
+    "stem": "kýif",
+    "stem2": "kyif",
+    "fix": "kyif-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "type": "f 終了型",
+    "meaning": [
+      "鉤状の、曲がった。"
+    ],
+    "pronunciation": [
+      "/kʲifʲ.lʲas/"
+    ],
+    "variants2": [
+      "こうじょうの",
+      "かぎじょうの",
+      "フック状の",
+      "フックじょうの"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2439 」+「 143 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "júna": {
+    "id": 2441,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "júna",
+    "stem": "jún",
+    "stem2": "jun",
+    "fix": "jana-",
+    "tag": [
+      "プルフカの動物"
+    ],
+    "parts": "名象",
+    "type": "n 基本型",
+    "meaning": [
+      "ユナ。"
+    ],
+    "pronunciation": [
+      "/∅ʲú.na/"
+    ],
+    "variants2": [],
+    "ruletype": "n",
+    "etymology": {
+      "intro": [
+        "変成語。",
+        "「 2423 」が訛った語。"
+      ],
+      "changes": []
+    }
+  },
+  "sezjúna": {
+    "id": 2442,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "sezjúna",
+    "stem": "sezjún",
+    "stem2": "sezjun",
+    "fix": "sezjana-",
+    "tag": [
+      "プルフカの動物"
+    ],
+    "parts": "名象",
+    "type": "n 基本型",
+    "meaning": [
+      "シロユナ。"
+    ],
+    "pronunciation": [
+      "/sʲe.zʲú.na/"
+    ],
+    "variants2": [],
+    "ruletype": "n",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 439 」+「 2441 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fcaméka": {
+    "id": 2443,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "fcaméka",
+    "stem": "fcamék",
+    "stem2": "fcamek",
+    "fix": "fcameka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "電池。"
+    ],
+    "pronunciation": [
+      "/ft͡sa.mʲé.ka/"
+    ],
+    "variants2": [
+      "でんち"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 179 」+「 251 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "pagnapájka": {
+    "id": 2444,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "pagnapájka",
+    "stem": "pagnapájk",
+    "stem2": "pagnapajk",
+    "fix": "pagnapajka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "望遠鏡。"
+    ],
+    "pronunciation": [
+      "/pag.na.pá∅ʲ.ka/"
+    ],
+    "variants2": [
+      "ぼうえんきょう"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 711 」+「 1403 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "svafafmynája": {
+    "id": 2445,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "svafafmynája",
+    "stem": "svafafmynáj",
+    "stem2": "svafafmynaj",
+    "fix": "svafafmynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "蒸気機関。"
+    ],
+    "pronunciation": [
+      "/sva.faf.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "じょうききかん"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1673 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "citaxhméka": {
+    "id": 2446,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "citaxhméka",
+    "stem": "citaxhmék",
+    "stem2": "citaxhmek",
+    "fix": "citaxhmeka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "冷蔵庫。"
+    ],
+    "pronunciation": [
+      "/t͡sʲi.tʲaʐ.mʲé.ka/"
+    ],
+    "variants2": [
+      "れいぞうこ"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2379 」+「 251 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "laqihmynája": {
+    "id": 2447,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "laqihmynája",
+    "stem": "laqihmynáj",
+    "stem2": "laqihmynaj",
+    "fix": "laqihmynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "洗濯機。"
+    ],
+    "pronunciation": [
+      "/la.ŋʲihʲ.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "せんたっき"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1453 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fynamynája": {
+    "id": 2448,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "fynamynája",
+    "stem": "fynamynáj",
+    "stem2": "fynamynaj",
+    "fix": "fynamynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "ラジオ、受信機。"
+    ],
+    "pronunciation": [
+      "/fʲi.na.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "じゅしんき"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 712 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "pagnamynája": {
+    "id": 2449,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "pagnamynája",
+    "stem": "pagnamynáj",
+    "stem2": "pagnamynaj",
+    "fix": "pagnamynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "テレビ、受像機。"
+    ],
+    "pronunciation": [
+      "/pag.na.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "じゅぞうき"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 711 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "céqkio": {
+    "id": 2450,
+    "safe": true,
+    "seii": [
+      "HLL"
+    ],
+    "word": "céqkio",
+    "stem": "céqki",
+    "stem2": "ceqki",
+    "fix": "ceqkio-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "ijo 基本型",
+    "meaning": [
+      "眼鏡、めがね。"
+    ],
+    "pronunciation": [
+      "/t͡sʲéŋ.kʲi.∅ʲo/"
+    ],
+    "variants2": [
+      "めがね",
+      "がんきょう"
+    ],
+    "ruletype": "ijo",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1365 」+「 2369 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "sykájio": {
+    "id": 2451,
+    "safe": true,
+    "seii": [
+      "LHLL"
+    ],
+    "word": "sykájio",
+    "stem": "sykáji",
+    "stem2": "sykaji",
+    "fix": "sykajio-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "ijo 基本型",
+    "meaning": [
+      "はさみ、鋏。"
+    ],
+    "pronunciation": [
+      "/sʲi.ká.∅ʲi.∅ʲo/"
+    ],
+    "variants2": [
+      "はさみ"
+    ],
+    "ruletype": "ijo",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 361 」+「 2369 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "鋏",
+      "chel": []
+    }
+  },
+  "gvefméka": {
+    "id": 2452,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "gvefméka",
+    "stem": "gvefmék",
+    "stem2": "gvefmek",
+    "fix": "gvefmeka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "オーブン。"
+    ],
+    "pronunciation": [
+      "/gvef.mʲé.ka/"
+    ],
+    "variants2": [
+      "オーブン"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 751 」+「 251 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "paftfekójo": {
+    "id": 2453,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "paftfekójo",
+    "stem": "paftfekój",
+    "stem2": "paftfekoj",
+    "fix": "paftfekajo-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "o 基本型",
+    "meaning": [
+      "靴、ブーツ。"
+    ],
+    "pronunciation": [
+      "/paft.fe.kó.∅ʲo/"
+    ],
+    "variants2": [
+      "くつ"
+    ],
+    "ruletype": "o",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 739 」+「 353 」+「 2369 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "靴",
+      "chel": []
+    }
+  },
+  "syktýska": {
+    "id": 2454,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "syktýska",
+    "stem": "syktýsk",
+    "stem2": "syktysk",
+    "fix": "syktyska-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "まな板、切り台。"
+    ],
+    "pronunciation": [
+      "/sʲik.tʲís.ka/"
+    ],
+    "variants2": [
+      "まないた",
+      "きりだい"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 360 」+「 356 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "俎",
+      "chel": []
+    }
+  },
+  "fuekkrashája": {
+    "id": 2455,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "fuekkrashája",
+    "stem": "fuekkrasháj",
+    "stem2": "fuekkrashaj",
+    "fix": "fuekkrashaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "目覚まし時計。"
+    ],
+    "pronunciation": [
+      "/fek.kra.ʂá.∅ʲa/"
+    ],
+    "variants2": [
+      "めざましどけい"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 158 」+「 1699 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fcamynája": {
+    "id": 2456,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "fcamynája",
+    "stem": "fcamynáj",
+    "stem2": "fcamynaj",
+    "fix": "fcamynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "モーター。"
+    ],
+    "pronunciation": [
+      "/ft͡sa.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 179 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "citaxhmynája": {
+    "id": 2457,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "citaxhmynája",
+    "stem": "citaxhmynáj",
+    "stem2": "citaxhmynaj",
+    "fix": "citaxhmynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "エアコン、冷房機。"
+    ],
+    "pronunciation": [
+      "/t͡sʲi.tʲaʐ.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "れいぼうき"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2379 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "kjatféto": {
+    "id": 2458,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "kjatféto",
+    "stem": "kjatfét",
+    "stem2": "kjatfet",
+    "fix": "kjatfeto-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "to 基本型",
+    "meaning": [
+      "タオル、手拭い。"
+    ],
+    "pronunciation": [
+      "/kʲat.fʲé.to/"
+    ],
+    "variants2": [
+      "てぬぐい"
+    ],
+    "ruletype": "to",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1800 」+「 716 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "zýlo": {
+    "id": 2459,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "zýlo",
+    "stem": "zýl",
+    "stem2": "zyl",
+    "fix": "zylo-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "lo 基本型",
+    "meaning": [
+      "糸。"
+    ],
+    "pronunciation": [
+      "/zʲi.lo/"
+    ],
+    "variants2": [
+      "いと"
+    ],
+    "ruletype": "lo",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴「 細い糸 」から。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "糸",
+      "chel": []
+    }
+  },
+  "gvanaphálva": {
+    "id": 2460,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "gvanaphálva",
+    "stem": "gvanúp",
+    "stem2": "gvanup",
+    "fix": "gvanaph-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "f 基本型",
+    "meaning": [
+      "［ 能が ］［ 処に ］点火する、火をつける。"
+    ],
+    "pronunciation": [
+      "/gva.na.fál.va/"
+    ],
+    "variants2": [
+      "てんかする",
+      "ひをつける"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 750 」+「 103 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fcanaphálva": {
+    "id": 2461,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "fcanaphálva",
+    "stem": "fcanúp",
+    "stem2": "fcanup",
+    "fix": "fcanaph-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "f 基本型",
+    "meaning": [
+      "［ 能が ］［ 基を ］充電する。"
+    ],
+    "pronunciation": [
+      "/ft͡sa.na.fál.va/"
+    ],
+    "variants2": [
+      "じゅうでんする"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 179 」+「 103 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "annálva": {
+    "id": 2462,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "annálva",
+    "stem": "ánn",
+    "stem2": "ann",
+    "fix": "anna-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "動詞",
+    "type": "n 複子音型",
+    "meaning": [
+      "［ 能が ］［ 基を ］温める、暖める。"
+    ],
+    "pronunciation": [
+      "/an.nál.va/"
+    ],
+    "variants2": [
+      "あたためる"
+    ],
+    "ruletype": "na",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1455 」+「 102 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "pagnapájkio": {
+    "id": 2463,
+    "safe": true,
+    "seii": [
+      "LLHLL"
+    ],
+    "word": "pagnapájkio",
+    "stem": "pagnapájki",
+    "stem2": "pagnapajki",
+    "fix": "pagnapajkio-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "ijo 基本型",
+    "meaning": [
+      "双眼鏡。"
+    ],
+    "pronunciation": [
+      "/pag.na.pá∅ʲ.kʲi.∅ʲo/"
+    ],
+    "variants2": [
+      "そうがんきょう"
+    ],
+    "ruletype": "ijo",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2444 」+「 2369 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "sáistha": {
+    "id": 2464,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "sáistha",
+    "stem": "sáisth",
+    "stem2": "saisth",
+    "fix": "saistha-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "sh 明音型",
+    "meaning": [
+      "雪。"
+    ],
+    "pronunciation": [
+      "/sáʂʲ.ʂʲa/"
+    ],
+    "variants2": [
+      "ゆき",
+      "スノー"
+    ],
+    "ruletype": "shj",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "音象徴 「 静かな 」から。"
+      ],
+      "changes": [
+        "⫽sastʲin⫽古形 → sástin ",
+        "⫽sasʲtʲin-⫽明音同化 ",
+        "⫽sasʲsʲin-⫽子音弱化 → sásthin ",
+        "⫽saʂʲʂʲin⫽子音後化 ",
+        "⫽saʂʲʂʲa⫽ 異分析 ",
+        "⫽saʂʲʂʲa⫽ 綴りの変更 → sáitha ",
+        "⫽saʂʲʂʲa-⫽現代 → sáistha"
+      ]
+    }
+  },
+  "bljakklúfa": {
+    "id": 2465,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "bljakklúfa",
+    "stem": "bljakklúf",
+    "stem2": "bljakkluf",
+    "fix": "bljakklafa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "誕生日。"
+    ],
+    "pronunciation": [
+      "/blʲak.klú.fa/"
+    ],
+    "variants2": [
+      "たんじょうび"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 670 」+「 529 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "gavlópua": {
+    "id": 2466,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "gavlópua",
+    "stem": "gavlóp",
+    "stem2": "gavlap",
+    "fix": "gavlapua-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "u 基本型",
+    "meaning": [
+      "熱波。"
+    ],
+    "pronunciation": [
+      "/gav.ló.pa/"
+    ],
+    "variants2": [
+      "ねっぱ"
+    ],
+    "ruletype": "w",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 752 」+「 1727 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "dåsválo": {
+    "id": 2467,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "dåsválo",
+    "stem": "dåsvál",
+    "stem2": "dåsval",
+    "fix": "dåsvalo-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "lo 基本型",
+    "meaning": [
+      "洪水。"
+    ],
+    "pronunciation": [
+      "/då.svá.lo/"
+    ],
+    "variants2": [
+      "こうずい"
+    ],
+    "ruletype": "lo",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 496 」+「 120 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "chjánfa": {
+    "id": 2468,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "chjánfa",
+    "stem": "chjánf",
+    "stem2": "chjanf",
+    "fix": "chjanfa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "夜明け、明け方。"
+    ],
+    "pronunciation": [
+      "/ʈ͡ʂʲám.fa/"
+    ],
+    "variants2": [
+      "よあけ、あけがた"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 400 」+「 101 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "chjanchýfa": {
+    "id": 2469,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "chjanchýfa",
+    "stem": "chjanchýf",
+    "stem2": "chjanchyf",
+    "fix": "chjanchyfa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "早朝。"
+    ],
+    "pronunciation": [
+      "/ʈ͡ʂʲan.ʈ͡ʂʲí.fa/"
+    ],
+    "variants2": [
+      "そうちょう"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 400 」+「 771 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fhanagvachýta": {
+    "id": 2471,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "fhanagvachýta",
+    "stem": "fhanagvachýt",
+    "stem2": "fhanagvachyt",
+    "fix": "fhanagvachyta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "朝日。"
+    ],
+    "pronunciation": [
+      "/fa.na.gva.ʈ͡ʂʲí.ta/"
+    ],
+    "variants2": [
+      "あさひ"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2370 」+「 1352 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "marmagvachýta": {
+    "id": 2472,
+    "safe": true,
+    "seii": [
+      "LLLHL"
+    ],
+    "word": "marmagvachýta",
+    "stem": "marmagvachýt",
+    "stem2": "marmagvachyt",
+    "fix": "marmagvachyta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "夕日。"
+    ],
+    "pronunciation": [
+      "/mar.ma.gva.ʈ͡ʂʲí.ta/"
+    ],
+    "variants2": [
+      "ゆうひ"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 643 」+「 1352 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fkafuekklúfa": {
+    "id": 2473,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "fkafuekklúfa",
+    "stem": "fkafuekklúf",
+    "stem2": "fkafuekkluf",
+    "fix": "fkafuekklafa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "明後日。"
+    ],
+    "pronunciation": [
+      "/fka.fek.klú.fa/"
+    ],
+    "variants2": [
+      "あさって"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 990 」+「 1535 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "klafmóka": {
+    "id": 2474,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "klafmóka",
+    "stem": "klafmók",
+    "stem2": "klafmok",
+    "fix": "klafmoka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "日付。",
+      "日数。"
+    ],
+    "pronunciation": [
+      "/klaf.mó.ka/"
+    ],
+    "variants2": [
+      "ひづけ"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 529 」+「 327 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "dannáfa": {
+    "id": 2475,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "dannáfa",
+    "stem": "dannáf",
+    "stem2": "dannaf",
+    "fix": "dannafa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "溶けること、融解。"
+    ],
+    "pronunciation": [
+      "/dan.ná.fa/"
+    ],
+    "variants2": [
+      "とけること、ゆうかい"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 551 」+「 101 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "pásfa": {
+    "id": 2477,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "pásfa",
+    "stem": "pásf",
+    "stem2": "pasf",
+    "fix": "pasfa-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "f 基本型",
+    "meaning": [
+      "落ちること、落下。"
+    ],
+    "pronunciation": [
+      "/pás.fa/"
+    ],
+    "variants2": [
+      "おちること、らっか"
+    ],
+    "ruletype": "f",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 387 」+「 101 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "zafkála": {
+    "id": 2479,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "zafkála",
+    "stem": "zafkál",
+    "stem2": "zafkal",
+    "fix": "zafkala-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "l 基本型",
+    "meaning": [
+      "雨季。"
+    ],
+    "pronunciation": [
+      "/zaf.ká.la/"
+    ],
+    "variants2": [
+      "うき"
+    ],
+    "ruletype": "l",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 344 」+「 1200 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "zafsáistha": {
+    "id": 2480,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "zafsáistha",
+    "stem": "záfsáisth",
+    "stem2": "zafsaisth",
+    "fix": "zafsaistha-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "sh 明音型",
+    "meaning": [
+      "霙、みぞれ。"
+    ],
+    "pronunciation": [
+      "/zaf.sáʂʲ.ʂʲa/"
+    ],
+    "variants2": [
+      "みぞれ"
+    ],
+    "ruletype": "shj",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 344 」+「 2464 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "霙",
+      "chel": []
+    }
+  },
+  "svanála": {
+    "id": 2481,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "svanála",
+    "stem": "svanál",
+    "stem2": "svanal",
+    "fix": "svanala-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "l 基本型",
+    "meaning": [
+      "干ばつ。"
+    ],
+    "pronunciation": [
+      "/sva.ná.la/"
+    ],
+    "variants2": [
+      "かんばつ"
+    ],
+    "ruletype": "l",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 120 」+「 911 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "citfjúlo": {
+    "id": 2482,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "citfjúlo",
+    "stem": "citfjúl",
+    "stem2": "citfjul",
+    "fix": "citfjalo-",
+    "tag": [
+      "天気"
+    ],
+    "parts": "名象",
+    "type": "lo 基本型",
+    "meaning": [
+      "寒波。"
+    ],
+    "pronunciation": [
+      "/t͡sʲitʲ.fʲú.lo/"
+    ],
+    "variants2": [
+      "かんぱ"
+    ],
+    "ruletype": "lo",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 718 」+「 206 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "gjallákka": {
+    "id": 2484,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "gjallákka",
+    "stem": "gjallákk",
+    "stem2": "gjallakk",
+    "fix": "gjallakka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "つらら、氷柱。"
+    ],
+    "pronunciation": [
+      "/gʲal.lák.ka/"
+    ],
+    "variants2": [
+      "つらら、ひょうちゅう"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 207 」+「 1432 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "gavmynája": {
+    "id": 2485,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "gavmynája",
+    "stem": "gavmynáj",
+    "stem2": "gavmynaj",
+    "fix": "gavmynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "暖房機。"
+    ],
+    "pronunciation": [
+      "/gav.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "だんぼうき"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 752 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "暖房機",
+      "chel": []
+    }
+  },
+  "kráchnaka": {
+    "id": 2486,
+    "safe": true,
+    "seii": [
+      "HLL"
+    ],
+    "word": "kráchnaka",
+    "stem": "kráchnak",
+    "stem2": "krachnak",
+    "fix": "krachnaka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "錠前。"
+    ],
+    "pronunciation": [
+      "/kráʂ.na.ka/"
+    ],
+    "variants2": [
+      "じょうまえ"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1225 」+「 99 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "錠前",
+      "chel": []
+    }
+  },
+  "staftátta": {
+    "id": 2487,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "staftátta",
+    "stem": "staftátt",
+    "stem2": "staftatt",
+    "fix": "staftatta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "物置。"
+    ],
+    "pronunciation": [
+      "/staf.tát.ta/"
+    ],
+    "variants2": [
+      "ものおき"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 484 」+「 777 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "物置",
+      "chel": []
+    }
+  },
+  "faktála": {
+    "id": 2488,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "faktála",
+    "stem": "faktál",
+    "stem2": "faktal",
+    "fix": "faktala-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "l 基本型",
+    "meaning": [
+      "納屋。"
+    ],
+    "pronunciation": [
+      "/fak.tá.la/"
+    ],
+    "variants2": [
+      "なや"
+    ],
+    "ruletype": "l",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 494 」+「 569 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "納屋",
+      "chel": []
+    }
+  },
+  "cicnaméka": {
+    "id": 2489,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "cicnaméka",
+    "stem": "cicnamék",
+    "stem2": "cicnamek",
+    "fix": "cicnameka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "冷凍庫。"
+    ],
+    "pronunciation": [
+      "/t͡sʲisʲ.nʲa.mʲé.ka/"
+    ],
+    "variants2": [
+      "れいとうこ"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1208 」+「 251 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "冷凍庫",
+      "chel": []
+    }
+  },
+  "fuezhtátta": {
+    "id": 2490,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "fuezhtátta",
+    "stem": "fuezhtátt",
+    "stem2": "fuezhtatt",
+    "fix": "fuezhtatta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "書斎。"
+    ],
+    "pronunciation": [
+      "/feʂ.tát.ta/"
+    ],
+    "variants2": [
+      "しょさい"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 364 」+「 777 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "書斎",
+      "chel": []
+    }
+  },
+  "mazhtátta": {
+    "id": 2491,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "mazhtátta",
+    "stem": "mazhtátt",
+    "stem2": "mazhtatt",
+    "fix": "mazhtatta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "食堂。"
+    ],
+    "pronunciation": [
+      "/maʂ.tát.ta/"
+    ],
+    "variants2": [
+      "しょくどう"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 285 」+「 777 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "食堂",
+      "chel": []
+    }
+  },
+  "fektátta": {
+    "id": 2492,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "fektátta",
+    "stem": "fektátt",
+    "stem2": "fektatt",
+    "fix": "fektatta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "クローゼット。"
+    ],
+    "pronunciation": [
+      "/fʲek.tát.ta/"
+    ],
+    "variants2": [
+      "クローゼット"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 353 」+「 777 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "lalfettátta": {
+    "id": 2493,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "lalfettátta",
+    "stem": "lalfettátt",
+    "stem2": "lalfettatt",
+    "fix": "lalfettatta-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "t 基本型",
+    "meaning": [
+      "押入れ。"
+    ],
+    "pronunciation": [
+      "/lal.fʲet.tát.ta/"
+    ],
+    "variants2": [
+      "おしいれ"
+    ],
+    "ruletype": "t",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1406 」+「 777 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "押入れ",
+      "chel": []
+    }
+  },
+  "bafstála": {
+    "id": 2494,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "bafstála",
+    "stem": "bafstál",
+    "stem2": "bafstal",
+    "fix": "bafstala-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "l 基本型",
+    "meaning": [
+      "犬小屋。"
+    ],
+    "pronunciation": [
+      "/baf.stá.la/"
+    ],
+    "variants2": [
+      "いぬごや"
+    ],
+    "ruletype": "l",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 216 」+「 569 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "犬小屋",
+      "chel": []
+    }
+  },
+  "nefnmynája": {
+    "id": 2495,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "nefnmynája",
+    "stem": "nefnmynáj",
+    "stem2": "nefnmynaj",
+    "fix": "nefnmynaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "加湿器。"
+    ],
+    "pronunciation": [
+      "/nʲefn.mʲi.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "かしつき"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 429 」+「 1697 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "加湿器",
+      "chel": []
+    }
+  },
+  "farméka": {
+    "id": 2496,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "farméka",
+    "stem": "farmék",
+    "stem2": "farmek",
+    "fix": "farmeka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "花瓶。"
+    ],
+    "pronunciation": [
+      "/far.mʲé.ka/"
+    ],
+    "variants2": [
+      "かびん"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 183 」+「 251 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "花瓶",
+      "chel": []
+    }
+  },
+  "fetfjanája": {
+    "id": 2497,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "fetfjanája",
+    "stem": "fetfjanáj",
+    "stem2": "fetfjanaj",
+    "fix": "fetfjanaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "敷物、マット。"
+    ],
+    "pronunciation": [
+      "/fʲet.fʲa.ná.∅ʲa/"
+    ],
+    "variants2": [
+      "しきもの"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2375 」+「 359 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "敷物",
+      "chel": []
+    }
+  },
+  "annaméka": {
+    "id": 2498,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "annaméka",
+    "stem": "annamék",
+    "stem2": "annamek",
+    "fix": "annameka-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "電子レンジ。"
+    ],
+    "pronunciation": [
+      "/an.na.mʲé.ka/"
+    ],
+    "variants2": [
+      "でんしレンジ"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2462 」+「 251 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "電子レンジ",
+      "chel": []
+    }
+  },
+  "lagajmúkũ": {
+    "id": 2499,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "lagajmúkũ",
+    "stem": "lagajmúk",
+    "stem2": "lagajmuk",
+    "fix": "lagajmakũ-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "qũ 基本型",
+    "meaning": [
+      "財布。"
+    ],
+    "pronunciation": [
+      "/la.ga∅ʲ.mú.kN/"
+    ],
+    "variants2": [
+      "さいふ"
+    ],
+    "ruletype": "qũ",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1519 」+「 544 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "財布",
+      "chel": []
+    }
+  },
+  "shnephféto": {
+    "id": 2500,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "shnephféto",
+    "stem": "shnephfét",
+    "stem2": "shnephfet",
+    "fix": "shnephfeto-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "to 基本型",
+    "meaning": [
+      "手袋。"
+    ],
+    "pronunciation": [
+      "/ʂnʲef.fʲé.to/"
+    ],
+    "variants2": [
+      "てぶくろ"
+    ],
+    "ruletype": "to",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 445 」+「 716 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "手袋",
+      "chel": []
+    }
+  },
+  "paftféko": {
+    "id": 2501,
+    "safe": true,
+    "seii": [
+      "LHL"
+    ],
+    "word": "paftféko",
+    "stem": "paftfék",
+    "stem2": "paftfek",
+    "fix": "paftfeko-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "ko 基本型",
+    "meaning": [
+      "靴下。"
+    ],
+    "pronunciation": [
+      "/paft.fʲé.ko/"
+    ],
+    "variants2": [
+      "くつした"
+    ],
+    "ruletype": "ko",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 739 」+「 353 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "靴下",
+      "chel": []
+    }
+  },
+  "cyksykája": {
+    "id": 2502,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "cyksykája",
+    "stem": "cyksykáj",
+    "stem2": "cyksykaj",
+    "fix": "cyksykaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "爪切り。"
+    ],
+    "pronunciation": [
+      "/t͡sʲik.sʲi.ká.∅ʲa/"
+    ],
+    "variants2": [
+      "つめきり"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 747 」+「 361 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "爪切り",
+      "chel": []
+    }
+  },
+  "spatajktýska": {
+    "id": 2503,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "spatajktýska",
+    "stem": "spatajktýsk",
+    "stem2": "spatajktysk",
+    "fix": "spatajktyska-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "k 基本型",
+    "meaning": [
+      "写真立て。"
+    ],
+    "pronunciation": [
+      "/spa.ta∅ʲk.tʲís.ka/"
+    ],
+    "variants2": [
+      "しゃしんたて"
+    ],
+    "ruletype": "k",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 1520 」+「 356 」が組み合わさった語。"
+      ],
+      "changes": []
+    },
+    "kanji": {
+      "title": "写真立て",
+      "chel": []
+    }
+  },
+  "gvanaphája": {
+    "id": 2504,
+    "safe": true,
+    "seii": [
+      "LLHL"
+    ],
+    "word": "gvanaphája",
+    "stem": "gvanapháj",
+    "stem2": "gvanaphaj",
+    "fix": "gvanaphaja-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "j 基本型",
+    "meaning": [
+      "火をつける道具、マッチ、ライター。"
+    ],
+    "pronunciation": [
+      "/gva.na.fá.∅ʲa/"
+    ],
+    "variants2": [
+      "マッチ、ライター"
+    ],
+    "ruletype": "j",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2460 」+「 359 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "fkóma": {
+    "id": 2505,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "fkóma",
+    "stem": "fkóm",
+    "stem2": "fkom",
+    "fix": "fkama-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名象",
+    "type": "m 基本型",
+    "meaning": [
+      "（ 耳が垂れている ）ウサギ。"
+    ],
+    "pronunciation": [
+      "/fkó.ma/"
+    ],
+    "variants2": [
+      "兎",
+      "うさぎ",
+      "フコーマ"
+    ],
+    "ruletype": "m",
+    "etymology": {
+      "intro": [
+        "単純語。",
+        "形成の根拠は不明。"
+      ],
+      "changes": []
+    }
+  },
+  "fkóimhlas": {
+    "id": 2506,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "fkóimhlas",
+    "stem": "fkóim",
+    "stem2": "fkoim",
+    "fix": "fkaim-",
+    "tag": [
+      "ー"
+    ],
+    "parts": "名飾",
+    "type": "m 基本型",
+    "meaning": [
+      "垂れ耳の、耳が垂れている。"
+    ],
+    "pronunciation": [
+      "/fkóvʲ.lʲas/"
+    ],
+    "variants2": [
+      "たれみみの",
+      "耳が垂れた",
+      "みみがたれた",
+      "ロップイヤーの"
+    ],
+    "ruletype": "m",
+    "etymology": {
+      "intro": [
+        "合成語。",
+        "「 2505 」+「 143 」+「 81 」が組み合わさった語。"
+      ],
+      "changes": []
+    }
+  },
+  "éina": {
+    "id": 469,
+    "safe": true,
+    "seii": [
+      "HL"
+    ],
+    "word": "éina",
+    "vari": "-j",
+    "tag": [
+      "屈折接辞",
+      "動詞屈折"
+    ],
+    "parts": "屈折接辞",
+    "meaning": [
+      "（ 完了飾形を作る ）〜して。"
+    ],
+    "pronunciation": [
+      "/∅ʲé.nʲa/"
+    ],
+    "etymology": {
+      "intro": [
+        "変成体。",
+        "「 133 」が訛った語。"
+      ],
+      "changes": []
+    },
+    "note3": [
+      "名象を作る時は -éy を用いる。"
+    ],
+    "variants2": [
+      "飾形",
+      "しょっけい",
+      "eina",
+      "して",
+      "で",
+      "り",
+      "連用形",
+      "れんようけい"
     ]
   }
 }
