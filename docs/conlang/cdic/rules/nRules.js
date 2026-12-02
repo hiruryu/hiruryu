@@ -1235,12 +1235,14 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
 // 辞書の語・stem に tl·dl を含むものはないため、生成形への置換で十分。
 // rl は禁止子音連続のため ll になる（辞書に rl は 0件、ll は 31件）。
 // ansC は辞書形そのものなので対象外。
+// mr·ml·qr·ql → mhr·mhl·qhr·qhl の h 挿入（2026-12-02、みゅら指示で追加）。
+// 語幹末の m/q と r/l で始まる接辞の境界で生じる（辞書の語・stem に mr·ml·qr·ql を含むものはない）。
 function getConjN(word, stem, long_stem, stem2, stem3, type, ruletype, baseOverrides) {
   const r = getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOverrides);
   if (r == null) return r;
   const out = {};
   for (const [k, v] of Object.entries(r)) {
-    out[k] = (k !== "ansC" && typeof v === "string") ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll") : v;
+    out[k] = (k !== "ansC" && typeof v === "string") ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll").replace(/mr/g, "mhr").replace(/ml/g, "mhl").replace(/qr/g, "qhr").replace(/ql/g, "qhl") : v;
   }
   return out;
 }

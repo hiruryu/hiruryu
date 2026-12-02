@@ -1689,12 +1689,13 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
 // tl·dl·lr·rl → ll の同化（2026-11-13、みゅら確認済；lr は 2026-11-17 追加；rl は 2026-11-22 追加）。nRules.js・aRules.js と同じ規則。
 // rl は禁止子音連続のため ll になる（辞書に rl は 0件、ll は 31件）。
+// mr·ml·qr·ql → mhr·mhl·qhr·qhl の h 挿入（2026-12-02、みゅら指示で追加）。nRules.js と同じ規則。
 function getConjV(_word, stem, long_stem, stem2, stem3, _type, ruletype, baseOverrides) {
   const r = getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, baseOverrides);
   if (r == null) return r;
   const out = {};
   for (const [k, v] of Object.entries(r)) {
-    out[k] = typeof v === "string" ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll") : v;
+    out[k] = typeof v === "string" ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll").replace(/mr/g, "mhr").replace(/ml/g, "mhl").replace(/qr/g, "qhr").replace(/ql/g, "qhl") : v;
   }
   return out;
 }

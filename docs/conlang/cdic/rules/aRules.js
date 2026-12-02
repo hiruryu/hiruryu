@@ -1291,12 +1291,13 @@ function getConjARaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 // 例：pitálas の h_s形 pit＋las → pillas、mantálas の h_s mónt＋las → mónllas。
 // 名飾詞の一致形（h_s など）で、語幹＋接辞 "las" の境界で tl·dl が生じることがある。
 // rl は禁止子音連続のため ll になる（辞書に rl は 0件、ll は 31件）。例：gjalfáirlas の h_s gjalfáir＋las → gjalfáillas。
+// mr·ml·qr·ql → mhr·mhl·qhr·qhl の h 挿入（2026-12-02、みゅら指示で追加）。nRules.js と同じ規則。
 function getConjA(_word, stem, long_stem, stem2, stem3, _type, ruletype, baseOverrides) {
   const r = getConjARaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, baseOverrides);
   if (r == null) return r;
   const out = {};
   for (const [k, v] of Object.entries(r)) {
-    out[k] = typeof v === "string" ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll") : v;
+    out[k] = typeof v === "string" ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll").replace(/mr/g, "mhr").replace(/ml/g, "mhl").replace(/qr/g, "qhr").replace(/ql/g, "qhl") : v;
   }
   // 副飾形（2026-11-14、みゅら指定）。stem2＋接辞。
   // p/b/t/d/k/g/m/q 型（明音型含む）は -ú と -hú の2形。母音終了型（a/e/i/o/u/ö/ë）は -vú。それ以外は -ú。
