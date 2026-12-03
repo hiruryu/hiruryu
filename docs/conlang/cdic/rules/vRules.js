@@ -13,6 +13,10 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   snfx = "ish"; snfxj = "ash"; snefx = "ishen"; snefxj = "shen";
   spfx = "ishal"; spfxj = "shal";
   sffx = "iship"; sffxj = "ship"; sfefx = "ishphen"; sfefxj = "shphen";
+  // sn の候補：通常は stemVi・stemui・stemoö の3つ。語幹が ói のようにアクセント母音＋i を含むと
+  // i挿入形が ii・íi になって除外フィルタに落ち、ö形だけが残って語幹そのままの形が出ない
+  // （例：laimhnálva は löimhnish だけになる）。その場合だけ語幹そのまま＋ish を候補に足す（2026-12-03、みゅら確認）。
+  // sp・sf は stemjui の候補が同じ役割を果たしているので変更なし。
 
   // 完了相
   dnfx = "na"; dnfxr = "ma"; dnefx = "áin";
@@ -127,7 +131,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -201,7 +205,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -276,7 +280,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -350,7 +354,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -425,7 +429,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -499,7 +503,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -574,7 +578,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -648,7 +652,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -723,7 +727,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -797,7 +801,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -872,7 +876,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -946,7 +950,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -1020,7 +1024,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -1094,7 +1098,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -1169,7 +1173,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfxj, stemui + spfxj, stemoö + spfxj).join("<br>"),
 
-      sn: uniqueForms(stemui + snfxj, stemoö + snfxj).join("<br>"),
+      sn: uniqueForms(/jí|ji|ii|íi|iúi|iui/.test(stemui + snfxj) ? stem + snfxj : null, stemui + snfxj, stemoö + snfxj).join("<br>"),
 
       sf: uniqueForms(stemjui + sffxj, stemui + sffxj, stemoö + sffxj).join("<br>"),
 
@@ -1244,7 +1248,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -1334,7 +1338,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -1423,7 +1427,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
@@ -1513,7 +1517,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       // 進行相
       sp: uniqueForms(stemjui + spfx, stemVi + spfx, stemui + spfx, stemoö + spfx).join("<br>"),
 
-      sn: uniqueForms(stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
+      sn: uniqueForms((/jí|ji|ii|íi|iúi|iui/.test(stemVi + snfx) && /jí|ji|ii|íi|iúi|iui/.test(stemui + snfx)) ? stem + snfx : null, stemVi + snfx, stemui + snfx, stemoö + snfx).join("<br>"),
 
       sf: uniqueForms(stemjui + sffx, stemVi + sffx, stemui + sffx, stemoö + sffx).join("<br>"),
 
