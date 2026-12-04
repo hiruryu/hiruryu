@@ -62864,13 +62864,27 @@
     "音象徴 「 静かな 」から。"
    ],
    "changes": [
-    "⫽sastʲin⫽古形 → sástin ",
-    "⫽sasʲtʲin-⫽明音同化 ",
-    "⫽sasʲsʲin-⫽子音弱化 → sásthin ",
-    "⫽saʂʲʂʲin⫽子音後化 ",
-    "⫽saʂʲʂʲa⫽ 異分析 ",
-    "⫽saʂʲʂʲa⫽ 綴りの変更 → sáitha ",
-    "⫽saʂʲʂʲa-⫽現代 → sáistha"
+    {
+     "form": "⫽sastʲin⫽古形 → sástin"
+    },
+    {
+     "form": "⫽sasʲtʲin-⫽明音同化"
+    },
+    {
+     "form": "⫽sasʲsʲin-⫽子音弱化 → sásthin"
+    },
+    {
+     "form": "⫽saʂʲʂʲin⫽子音後化"
+    },
+    {
+     "form": "⫽saʂʲʂʲa⫽ 異分析"
+    },
+    {
+     "form": "⫽saʂʲʂʲa⫽ 綴りの変更 → sáitha"
+    },
+    {
+     "form": "⫽saʂʲʂʲa-⫽現代 → sáistha"
+    }
    ]
   }
  },
@@ -64082,7 +64096,7 @@
   "word": "jakófva",
   "stem": "jakófv",
   "stem2": "jakofv",
-  "fix": "jakofva-",
+  "fix": "jakafva-",
   "tag": [
    "ー"
   ],
@@ -64116,7 +64130,7 @@
   "word": "fkófva",
   "stem": "fkófv",
   "stem2": "fkofv",
-  "fix": "fkofva-",
+  "fix": "fkafva-",
   "tag": [
    "ー"
   ],
@@ -64150,7 +64164,7 @@
   "word": "chjanópa",
   "stem": "chjanóp",
   "stem2": "chjanop",
-  "fix": "chjanopa-",
+  "fix": "chjanapa-",
   "tag": [
    "ー"
   ],
@@ -64745,7 +64759,7 @@
   "word": "svópa",
   "stem": "svóp",
   "stem2": "svop",
-  "fix": "svopa-",
+  "fix": "svapa-",
   "tag": [
    "ー"
   ],
@@ -64783,7 +64797,7 @@
   "word": "cemópa",
   "stem": "cemóp",
   "stem2": "cemop",
-  "fix": "cemopa-",
+  "fix": "cemapa-",
   "tag": [
    "ー"
   ],
@@ -64816,7 +64830,7 @@
   "word": "fcópa",
   "stem": "fcóp",
   "stem2": "fcop",
-  "fix": "fcopa-",
+  "fix": "fcapa-",
   "tag": [
    "ー"
   ],
@@ -64849,7 +64863,7 @@
   "word": "citaxhópa",
   "stem": "citaxhóp",
   "stem2": "citaxhop",
-  "fix": "citaxhopa-",
+  "fix": "citaxhapa-",
   "tag": [
    "ー"
   ],
@@ -64882,7 +64896,7 @@
   "word": "gvefópa",
   "stem": "gvefóp",
   "stem2": "gvefop",
-  "fix": "gvefopa-",
+  "fix": "gvefapa-",
   "tag": [
    "ー"
   ],
@@ -64915,7 +64929,7 @@
   "word": "bljakófva",
   "stem": "bljakófv",
   "stem2": "bljakofv",
-  "fix": "bljakofva-",
+  "fix": "bljakafva-",
   "tag": [
    "ー"
   ],
@@ -64948,7 +64962,7 @@
   "word": "fkafkófva",
   "stem": "fkafkófv",
   "stem2": "fkafkofv",
-  "fix": "fkafkofva-",
+  "fix": "fkafkafva-",
   "tag": [
    "ー"
   ],
@@ -64981,7 +64995,7 @@
   "word": "cicnópa",
   "stem": "cicnóp",
   "stem2": "cicnop",
-  "fix": "cicnopa-",
+  "fix": "cicnapa-",
   "tag": [
    "ー"
   ],
@@ -65018,7 +65032,7 @@
   "word": "farópa",
   "stem": "faróp",
   "stem2": "farop",
-  "fix": "faropa-",
+  "fix": "farapa-",
   "tag": [
    "ー"
   ],
@@ -65055,7 +65069,7 @@
   "word": "annópa",
   "stem": "annóp",
   "stem2": "annop",
-  "fix": "annopa-",
+  "fix": "annapa-",
   "tag": [
    "ー"
   ],
@@ -66540,7 +66554,7 @@
   "word": "fjalópa",
   "stem": "fjalóp",
   "stem2": "fjalop",
-  "fix": "fjalopa-",
+  "fix": "fjalapa-",
   "tag": [
    "ー"
   ],
