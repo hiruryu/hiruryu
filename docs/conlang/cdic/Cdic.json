@@ -32025,7 +32025,7 @@
   "word": "jáika",
   "stem": "jáik",
   "stem2": "jaik",
-  "fix": "jaaika-",
+  "fix": "jaika-",
   "type": "k 明音型",
   "ruletype": "k",
   "tag": [
@@ -62606,7 +62606,7 @@
   "parts": "名象",
   "type": "k 基本型",
   "meaning": [
-   "日付。",
+   "日付、日にち。",
    "日数。"
   ],
   "pronunciation": [
@@ -68814,6 +68814,38 @@
   "kanji": {
    "title": "老いる",
    "chel": []
+  }
+ },
+ "lóicho": {
+  "id": 1785,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "lóicho",
+  "stem": "lóich",
+  "stem2": "loich",
+  "fix": "laicho-",
+  "tag": [
+   "料理"
+  ],
+  "parts": "名象",
+  "type": "ch 明音型",
+  "meaning": [
+   "（ 穀物・根菜・肉などを長時間煮込んで作る粘り気のある煮込み料理 ）ロチョ。",
+   "カレー。"
+  ],
+  "pronunciation": [
+   "/ló.ʈ͡ʂʲo/"
+  ],
+  "variants2": [],
+  "ruletype": "chj",
+  "etymology": {
+   "intro": [
+    "変成語。",
+    "「 1231 」が訛った語。"
+   ],
+   "changes": []
   }
  }
 }
