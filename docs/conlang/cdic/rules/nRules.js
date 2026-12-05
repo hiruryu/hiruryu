@@ -29,7 +29,7 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
   f_fxo = "of";
   e_fxo = "ok";
   // 与格 -ös: stem末尾子音が口蓋化(明音型, péilo・lóiko)なら ös のまま、非口蓋化(基本型)なら uös
-  d_fxo = /[ií][^aeiouyöëũáéíóúýö́ë́åǻ]*$/.test(stem ?? "") ? "ös" : "uös";
+  d_fxo = /[ií][^aeiouyöaoũáéíóúýö́áoåǻ]*$/.test(stem ?? "") ? "ös" : "uös";
   l_fxo = "om";
   i_fxo = "osh";
   g_fxo = "u";
@@ -113,28 +113,28 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
     : null;
 
   // 母音の置き換え
-  stemVi = (stem ?? "").replace(/[áéóúö́ë́]/g, '$&i');
-  stem2Vi = (stem2 ?? "").replace(/(uö|[aeouöë])/g, '$&i');
+  stemVi = (stem ?? "").replace(/(áo|ao|[áéóúö́])/g, '$&i'); // 2026-12-05 ë→ao 改革：áo は uö と同様に二字一母音として i を後ろに付ける
+  stem2Vi = (stem2 ?? "").replace(/(uö|ao|[aeouö])/g, '$&i'); // 2026-12-05 ë→ao 改革：ao を uö と同様に単位として扱う
 
   // stem1
   stemui = (stem ?? "").replace(/[óú]/g, 'í');
   stemoö = (stem ?? "").replace('ó', 'ö́');
-  stemeë = (stem ?? "").replace('é', 'ë́');
+  stemeao = (stem ?? "").replace('é', 'áo');
 
   // stem2
-  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöëáéóúö́ë́])/g, 'a');
-  stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöëáéóúö́ë́])/g, 'i');
+  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'a');
+  stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'i');
   stem2oö = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])o/g, 'ö');
-  stem2eë = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ë');
+  stem2eao = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ao');
   // ö→e (2026-11-27変更: 旧 ö→ue)。uö は u が残り ö→e で ue になる。変数名 stem2öue は旧称のまま。
-  stem2öue = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
+  stem2öue = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   // o/u→a と ö→e の両方を適用した完全弱化形（呼格用）。uö は u が残り ö→e で ue になる。
-  stem2w = stem2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
+  stem2w = stem2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   stem2jui = (stem2 ?? "").replace(/j[ou]/, 'y');
   // 子音終了形の複数基底：語末子音の直前の母音に i を挿入する（口蓋化）。
-  // aC/eC/yC/oC/uC/öC/ëC → aiC/eiC/yiC/oiC/uiC/öiC/ëiC（アクセント付き母音も同様）。
+  // aC/eC/yC/oC/uC/öC/aoC → aiC/eiC/yiC/oiC/uiC/öiC/aoiC（アクセント付き母音も同様）。
   // i は含めない（iC は既に明音化しているため）。子音群の前でも母音の直後に挿入する。
-  const palatalizeCoda = (s) => (s ?? "").replace(/([aeouyöëũáéóúö́ë́])([^aeiouyöëũáéóúö́ë́í]+)$/, "$1i$2");
+  const palatalizeCoda = (s) => (s ?? "").replace(/([aeouyöaoũáéóúö́áo])([^aeiouyöaoũáéóúö́áoí]+)$/, "$1i$2");
   // p/b/d/g の有気音化（子音で始まる接辞の前：ph/bh/dh/gh）。
   const aspiratePlosive = (s) => (s ?? "").replace(/([pbdg])$/, (m) => ({ p: "ph", b: "bh", d: "dh", g: "gh" })[m]);
   // k → g（m の前）。
@@ -143,19 +143,20 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
   const kToCh = (s) => (s ?? "").replace(/k$/, "ch");
   stem2q = (stem2 ?? "").replace(/^[mnq][iu]/, 'ũ');
   // 呼格複数形用の弱化した複数基底（ó/ú → a）。接辞 ra/la/ga には o/u がないので全体の置換でよい。
-  anpC2ua = anpC2.replace(/[ou](?!ö)/g, 'a');
-  anpCl2ua = anpCl2.replace(/[ou](?!ö)/g, 'a');
-  anpCq2ua = anpCq2.replace(/[ou](?!ö)/g, 'a');
-  anpCo2ua = anpCo2.replace(/[ou](?!ö)/g, 'a');
-  anpC2öue = anpC2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
-  anpCl2öue = anpCl2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
-  anpCq2öue = anpCq2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
-  anpCo2öue = anpCo2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
+  // 2026-12-05 ë→ao 改革：ao は二字一母音なので o/u→a 弱化の対象にしない（uö と同じ保護）
+  anpC2ua = anpC2.replace(/ao|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "uö") ? m : "a");
+  anpCl2ua = anpCl2.replace(/ao|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "uö") ? m : "a");
+  anpCq2ua = anpCq2.replace(/ao|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "uö") ? m : "a");
+  anpCo2ua = anpCo2.replace(/ao|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "uö") ? m : "a");
+  anpC2öue = anpC2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
+  anpCl2öue = anpCl2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
+  anpCq2öue = anpCq2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
+  anpCo2öue = anpCo2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   // o/u→a と ö→e の両方を適用した完全弱化形（複数呼格用）。uö は u が残り ö→e で ue になる。
-  anpC2w = anpC2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
-  anpCl2w = anpCl2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
-  anpCq2w = anpCq2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
-  anpCo2w = anpCo2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
+  anpC2w = anpC2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
+  anpCl2w = anpCl2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
+  anpCq2w = anpCq2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
+  anpCo2w = anpCo2ua.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
 
   function uniqueForms(...forms) {
     const filtered = [...new Set(forms.filter(form => !/jí|ji|ii|íi|iúi|iui/.test(form)))];
@@ -599,7 +600,7 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
       v_anpC: "a " + P,
       in_anpC: P + "ete",
     };
-    // 口蓋化子音終了形（2026-11-19、みゅら提案）：iC・aiC/eiC/oiC/uiC/öiC/ëiC・Cj で終わる名象。
+    // 口蓋化子音終了形（2026-11-19、みゅら提案）：iC・aiC/eiC/oiC/uiC/öiC/aoiC・Cj で終わる名象。
     // 末尾子音は既に口蓋化しているため、複数は stem＋e を基底にする。stem の母音変換なし。
     // f/v/s/z/c/x/sh/zh/ch/xh/h 終了型（子音＋ji のどれでも同じ分岐）
   } else if (["fji", "vji", "sji", "zji", "cji", "xji", "shji", "zhji", "chji", "xhji", "hji"].includes(ruletype)) {

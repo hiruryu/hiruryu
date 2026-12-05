@@ -564,8 +564,7 @@
   "variants2": [
    "能格",
    "が",
-   "ak",
-   "ëk"
+   "ak"
   ]
  },
  "-es": {
@@ -3476,7 +3475,7 @@
    "［ 能が ］［ 基を ］撫でる、愛撫する。"
   ],
   "pronunciation": [
-   "/sa.fál.və/"
+   "/sa.fál.va/"
   ],
   "etymology": {
    "intro": [
@@ -4493,7 +4492,7 @@
    "［ 能が ］［ 基（ ある部分 ）を ］飛ばす、スキップする、省く。"
   ],
   "pronunciation": [
-   "/fə.pʲa.kál.va/"
+   "/fʌ.pʲa.kál.va/"
   ],
   "etymology": {
    "intro": [
@@ -5321,41 +5320,6 @@
    "林檎",
    "アップル",
    "りんご"
-  ]
- },
- "chë́ja": {
-  "id": 219,
-  "safe": true,
-  "seii": [
-   "HL"
-  ],
-  "word": "chë́ja",
-  "stem": "chë́j",
-  "stem2": "chëj",
-  "fix": "chëja-",
-  "tag": [
-   "異星語"
-  ],
-  "parts": "名象",
-  "type": "j 基本型",
-  "ruletype": "j",
-  "meaning": [
-   "（ 地球の ）木。"
-  ],
-  "pronunciation": [
-   "/ʈ͡ʂə́.∅ʲa/"
-  ],
-  "etymology": {
-   "intro": [
-    "借用語。",
-    "英語「 tree 」から。"
-   ],
-   "changes": []
-  },
-  "variants2": [
-   "き",
-   "樹木",
-   "じゅもく"
   ]
  },
  "grássa": {
@@ -7815,32 +7779,6 @@
    "すばらしい"
   ]
  },
- "lëg-": {
-  "id": 311,
-  "safe": true,
-  "seii": [
-   "L"
-  ],
-  "word": "lëg",
-  "tag": [
-   "派生接頭辞"
-  ],
-  "parts": "派生接辞",
-  "meaning": [
-   "御〜。",
-   "大〜、超〜。"
-  ],
-  "pronunciation": [
-   "/ləg/"
-  ],
-  "etymology": {
-   "intro": [
-    "変成体。",
-    "古智語「 e:5 」が訛った語。"
-   ],
-   "changes": []
-  }
- },
  "-álla": {
   "id": 312,
   "safe": true,
@@ -8031,55 +7969,6 @@
    "おくの",
    "向こうの",
    "むこうがわの"
-  ]
- },
- "fë-": {
-  "id": 317,
-  "safe": true,
-  "seii": [
-   "L"
-  ],
-  "word": "fë",
-  "tag": [
-   "派生接頭辞"
-  ],
-  "parts": "派生接辞",
-  "meaning": [
-   "奥〜、越えて〜。",
-   "反対〜、対面〜、向こう側〜。",
-   "もう一つの〜。"
-  ],
-  "pronunciation": [
-   "/fə/"
-  ],
-  "etymology": {
-   "intro": [
-    "変成体。",
-    "「 316 」が訛った語。"
-   ],
-   "changes": []
-  },
-  "note3": [
-   "奥に。奥へ。<br>",
-   "奥側。奥の。",
-   "〜を超えて。",
-   "隠れて。潜在的に。",
-   "反対に。〜に対する。",
-   "もう一つの。"
-  ],
-  "variants2": [
-   "こえて",
-   "超える",
-   "こえる",
-   "越える",
-   "おくの",
-   "向こうの",
-   "むこうがわの",
-   "たいめん",
-   "もうひとつの",
-   "はんたい",
-   "逆〜",
-   "ぎゃく〜"
   ]
  },
  "tkáto": {
@@ -10260,51 +10149,6 @@
    "ともだち",
    "ゆうじん",
    "friend"
-  ]
- },
- "ëleksálva": {
-  "id": 379,
-  "safe": true,
-  "seii": [
-   "LLHL"
-  ],
-  "word": "ëleksálva",
-  "stem": "ëleks",
-  "stem2": "ëleks",
-  "fix": "ëleks-",
-  "type": "s 基本型",
-  "ruletype": "s",
-  "tag": [
-   "ー"
-  ],
-  "parts": "動詞",
-  "meaning": [
-   "［ 基が ］［ 与に ］届く。",
-   "［ 基が ］［ 与に ］行き届く、行き渡る。",
-   "［ 基が ］［ 与に ］行き着く。",
-   "［ 能が ］［ 基を ］［ 与に ］届ける。"
-  ],
-  "pronunciation": [
-   "/fə.lʲek.sál.va/"
-  ],
-  "etymology": {
-   "intro": [
-    "合成語。",
-    "「 317 」+「 163 」が組み合わさった語。"
-   ],
-   "changes": []
-  },
-  "kanji": {
-   "title": "届",
-   "nui": [
-    "？"
-   ],
-   "chel": [
-    "fëleks"
-   ]
-  },
-  "variants2": [
-   "とどく"
   ]
  },
  "piználva": {
@@ -20447,49 +20291,6 @@
    "かきまぜる"
   ]
  },
- "kélas": {
-  "id": 697,
-  "safe": true,
-  "seii": [
-   "HL"
-  ],
-  "word": "kélas",
-  "stem": "ké",
-  "stem2": "ke",
-  "fix": "ke-",
-  "type": "e 基本型",
-  "ruletype": "e",
-  "tag": [
-   "ー"
-  ],
-  "parts": "名飾",
-  "meaning": [
-   "斜めの、傾いた。"
-  ],
-  "pronunciation": [
-   "/kʲé.las/"
-  ],
-  "etymology": {
-   "intro": [
-    "単純語。",
-    "音象徴「 斜めの 」から。"
-   ],
-   "changes": []
-  },
-  "kanji": {
-   "title": "斜",
-   "nui": [
-    "？"
-   ],
-   "chel": [
-    "ké"
-   ]
-  },
-  "variants2": [
-   "ななめの",
-   "かたむいた"
-  ]
- },
  "keisálva": {
   "id": 698,
   "safe": true,
@@ -22482,8 +22283,8 @@
   ],
   "parts": "動詞",
   "meaning": [
-   "［ 能が ］［ 基を ］焼く。",
-   "［ 基が ］焼ける。"
+   "［ 基が ］焼ける。",
+   "［ 能が ］［ 基を ］焼く。"
   ],
   "pronunciation": [
    "/gve.fál.va/"
@@ -23140,48 +22941,6 @@
   "variants2": [
    "ふるい",
    "ちゅうこの"
-  ]
- },
- "lë́las": {
-  "id": 774,
-  "safe": true,
-  "seii": [
-   "HL"
-  ],
-  "word": "lë́las",
-  "stem": "lë́",
-  "stem2": "lë",
-  "fix": "lë-",
-  "type": "ë 終了型",
-  "ruletype": "ë",
-  "tag": [
-   "ー"
-  ],
-  "parts": "名飾",
-  "meaning": [
-   "柔らかい、軟らかい、しなやかな。"
-  ],
-  "pronunciation": [
-   "/lə́.las/"
-  ],
-  "etymology": {
-   "intro": [
-    "単純語。",
-    "音象徴「 柔らかい 」から。"
-   ],
-   "changes": []
-  },
-  "kanji": {
-   "title": "柔",
-   "nui": [
-    "？"
-   ],
-   "chel": [
-    "lë́"
-   ]
-  },
-  "variants2": [
-   "やわらかい"
   ]
  },
  "kvyfálva": {
@@ -23921,7 +23680,9 @@
   ],
   "parts": "動詞",
   "meaning": [
-   "［ 能が ］［ 基を ］［ 与に ］伝える、伝達する。"
+   "［ 能が ］［ 基を ］［ 与に ］伝える、伝達する。",
+   "［ 基が ］［ 与に ］伝わる。",
+   "［ 能が ］［ 基を ］［ 与に ］知らせる、教える、報告する。"
   ],
   "pronunciation": [
    "/tʲe.mál.va/"
@@ -23929,7 +23690,7 @@
   "etymology": {
    "intro": [
     "単純語。",
-    "音象徴「 測る 」から。"
+    "形成の根拠は不明。"
    ],
    "changes": []
   },
@@ -23945,7 +23706,14 @@
   "variants2": [
    "つたえる",
    "でんたつする",
-   "けいりょうする"
+   "つたわる",
+   "しらせる",
+   "ほうこくする",
+   "おしえる",
+   "言う",
+   "いう",
+   "話す",
+   "はなす"
   ]
  },
  "njúlas": {
@@ -24120,52 +23888,6 @@
    "生殖器"
   ]
  },
- "*lë́las": {
-  "id": 800,
-  "safe": true,
-  "seii": [
-   "HL"
-  ],
-  "word": "lë́las",
-  "stem": "lë́",
-  "stem2": "lë",
-  "fix": "lë-",
-  "type": "ë 終了型",
-  "ruletype": "ë",
-  "tag": [
-   "ー"
-  ],
-  "parts": "名飾",
-  "meaning": [
-   "柔らかい。",
-   "軟らかい、しなやかな。"
-  ],
-  "pronunciation": [
-   "/lə́.las/"
-  ],
-  "etymology": {
-   "intro": [
-    "単純語。",
-    "音象徴「 右側の 」から。"
-   ],
-   "changes": []
-  },
-  "kanji": {
-   "title": "右",
-   "nui": [
-    "？"
-   ],
-   "chel": [
-    "?"
-   ]
-  },
-  "variants2": [
-   "みぎの",
-   "みぎがわの",
-   "みぎほうこうの",
-   ""
-  ]
- },
  "-áin": {
   "id": 818,
   "safe": true,
@@ -24234,7 +23956,7 @@
    "飾形",
    "はんぷくしょくけい",
    "しょくけい",
-   "ëmei"
+   "aomei"
   ]
  },
  "casnálva": {
@@ -24313,52 +24035,6 @@
   "variants2": [
    "ななめの",
    "かたむいた"
-  ]
- },
- "kefálva": {
-  "id": 822,
-  "safe": true,
-  "seii": [
-   "LHL"
-  ],
-  "word": "kefálva",
-  "stem": "kéf",
-  "stem2": "kef",
-  "fix": "kef-",
-  "type": "f 基本型",
-  "ruletype": "f",
-  "tag": [
-   "ー"
-  ],
-  "parts": "動詞",
-  "meaning": [
-   "［ 基が ］傾く。",
-   "［ 能が ］［ 基を ］傾ける。"
-  ],
-  "pronunciation": [
-   "/kʲe.fál.va/"
-  ],
-  "etymology": {
-   "intro": [
-    "合成語。",
-    "「 697 」+「 149 」が組み合わさった語。"
-   ],
-   "changes": []
-  },
-  "kanji": {
-   "title": "傾",
-   "nui": [
-    "？"
-   ],
-   "chel": [
-    "kéf"
-   ]
-  },
-  "variants2": [
-   "かたむく",
-   "かたむける",
-   "ななめる",
-   "斜める"
   ]
  },
  "qjálas": {
@@ -27828,37 +27504,6 @@
    "オー"
   ]
  },
- "ë́rh": {
-  "id": 1054,
-  "safe": true,
-  "seii": [
-   "H"
-  ],
-  "word": "ë́rh",
-  "fix": "ërh-",
-  "tag": [
-   "チェルスノー文字"
-  ],
-  "parts": "名象",
-  "type": "不変化型",
-  "ruletype": "not",
-  "meaning": [
-   "（ チェルスノー文字 ）ë"
-  ],
-  "pronunciation": [
-   "/ə́ʀ/"
-  ],
-  "etymology": {
-   "intro": [
-    "単純語。",
-    "「 ウー 」という音声。"
-   ],
-   "changes": []
-  },
-  "variants2": [
-   "ウー"
-  ]
- },
  "có": {
   "id": 1055,
   "safe": true,
@@ -27931,69 +27576,6 @@
    "ゼット",
    "ズィー",
    "ヅォー"
-  ]
- },
- "chë́": {
-  "id": 1057,
-  "safe": true,
-  "seii": [
-   "H"
-  ],
-  "word": "chë́",
-  "fix": "chë-",
-  "tag": [
-   "チェルスノー文字"
-  ],
-  "parts": "名象",
-  "type": "不変化型",
-  "ruletype": "not",
-  "meaning": [
-   "（ チェルスノー文字 ）Ch"
-  ],
-  "pronunciation": [
-   "/ʈ͡ʂə́/"
-  ],
-  "etymology": {
-   "intro": [
-    "単純語。",
-    "「 ʈ͡ʂ 」という音声。"
-   ],
-   "changes": []
-  },
-  "variants2": [
-   "チュー"
-  ]
- },
- "xhë́": {
-  "id": 1099,
-  "safe": true,
-  "seii": [
-   "H"
-  ],
-  "word": "xhë́",
-  "fix": "xhë-",
-  "tag": [
-   "チェルスノー文字"
-  ],
-  "parts": "名象",
-  "type": "不変化型",
-  "ruletype": "not",
-  "meaning": [
-   "（ チェルスノー文字 ）Xh"
-  ],
-  "pronunciation": [
-   "/ʐə́/"
-  ],
-  "etymology": {
-   "intro": [
-    "単純語。",
-    "「 ɖ͡ʐ 」という音声。"
-   ],
-   "changes": []
-  },
-  "variants2": [
-   "ジュー",
-   "ヂュー"
   ]
  },
  "áro": {
@@ -32279,42 +31861,6 @@
    "ひめる",
    "締める",
    "締まる"
-  ]
- },
- "blë": {
-  "id": 1226,
-  "safe": true,
-  "seii": [
-   "L"
-  ],
-  "word": "blë",
-  "tag": [
-   "離頭辞"
-  ],
-  "parts": "離辞",
-  "meaning": [
-   "〜のように",
-   "〜のような"
-  ],
-  "pronunciation": [
-   "/blə/"
-  ],
-  "etymology": {
-   "intro": [
-    "語素。",
-    "形成の根拠は不明。"
-   ],
-   "changes": []
-  },
-  "variants2": [
-   "ような",
-   "ように",
-   "のように",
-   "のような",
-   "様な",
-   "様に",
-   "の様に",
-   "の様な"
   ]
  },
  "zåbuerálva": {
@@ -47734,50 +47280,6 @@
    "changes": []
   }
  },
- "lës": {
-  "id": 1598,
-  "safe": true,
-  "seii": [
-   "L"
-  ],
-  "word": "lës",
-  "tag": [
-   "離頭辞"
-  ],
-  "parts": "離辞",
-  "type": "",
-  "meaning": [
-   "（ 与格を表す代辞 ）"
-  ],
-  "pronunciation": [
-   "/ləs/"
-  ],
-  "variants2": [
-   "まで",
-   "迄",
-   "よって",
-   "によって",
-   "へ",
-   "ために",
-   "のために",
-   "にとって",
-   "与格",
-   "原因格",
-   "因格",
-   "向格",
-   "es"
-  ],
-  "etymology": {
-   "intro": [
-    "変成体。",
-    "「 1597 」が訛った語。"
-   ],
-   "changes": []
-  },
-  "note3": [
-   "与格の説明については → 85"
-  ]
- },
  "lesakálva": {
   "id": 1599,
   "safe": true,
@@ -50822,7 +50324,8 @@
   "parts": "動詞",
   "type": "h 明音型",
   "meaning": [
-   "［ 能が ］［ 基を ］売る。"
+   "［ 能が ］［ 基を ］売る。",
+   "［ 基が ］売られる。"
   ],
   "pronunciation": [
    "/ka.vʲi.hʲál.va/"
@@ -62782,6 +62285,7 @@
   "parts": "動詞",
   "type": "n 複子音型",
   "meaning": [
+   "［ 基が ］温まる、暖まる。",
    "［ 能が ］［ 基を ］温める、暖める。"
   ],
   "pronunciation": [
@@ -67741,6 +67245,1575 @@
     "「 126 」+「 1651 」が組み合わさった語。"
    ],
    "changes": []
+  }
+ },
+ "cháoja": {
+  "id": 219,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "cháoja",
+  "stem": "cháoj",
+  "stem2": "chaoj",
+  "fix": "chaoja-",
+  "tag": [
+   "異星語"
+  ],
+  "parts": "名象",
+  "type": "j 基本型",
+  "ruletype": "j",
+  "meaning": [
+   "（ 地球の ）木。"
+  ],
+  "pronunciation": [
+   "/ʈ͡ʂʌ́.∅ʲa/"
+  ],
+  "etymology": {
+   "intro": [
+    "借用語。",
+    "英語「 tree 」から。"
+   ],
+   "changes": []
+  },
+  "variants2": [
+   "き",
+   "樹木",
+   "じゅもく"
+  ]
+ },
+ "laog": {
+  "id": 311,
+  "safe": true,
+  "seii": [
+   "L"
+  ],
+  "word": "laog",
+  "tag": [
+   "派生接頭辞"
+  ],
+  "parts": "派生接辞",
+  "meaning": [
+   "御〜。",
+   "大〜、超〜。"
+  ],
+  "pronunciation": [
+   "/lʌg/"
+  ],
+  "etymology": {
+   "intro": [
+    "変成体。",
+    "古智語「 e:5 」が訛った語。"
+   ],
+   "changes": []
+  }
+ },
+ "fao": {
+  "id": 317,
+  "safe": true,
+  "seii": [
+   "L"
+  ],
+  "word": "fao",
+  "tag": [
+   "派生接頭辞"
+  ],
+  "parts": "派生接辞",
+  "meaning": [
+   "奥〜、越えて〜。",
+   "反対〜、対面〜、向こう側〜。",
+   "もう一つの〜。"
+  ],
+  "pronunciation": [
+   "/fʌ/"
+  ],
+  "etymology": {
+   "intro": [
+    "変成体。",
+    "「 316 」が訛った語。"
+   ],
+   "changes": []
+  },
+  "note3": [
+   "奥に。奥へ。<br>",
+   "奥側。奥の。",
+   "〜を超えて。",
+   "隠れて。潜在的に。",
+   "反対に。〜に対する。",
+   "もう一つの。"
+  ],
+  "variants2": [
+   "こえて",
+   "超える",
+   "こえる",
+   "越える",
+   "おくの",
+   "向こうの",
+   "むこうがわの",
+   "たいめん",
+   "もうひとつの",
+   "はんたい",
+   "逆〜",
+   "ぎゃく〜"
+  ]
+ },
+ "aoleksálva": {
+  "id": 379,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "aoleksálva",
+  "stem": "aoleks",
+  "stem2": "aoleks",
+  "fix": "aoleks-",
+  "type": "s 基本型",
+  "ruletype": "s",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "meaning": [
+   "［ 基が ］［ 与に ］届く。",
+   "［ 基が ］［ 与に ］行き届く、行き渡る。",
+   "［ 基が ］［ 与に ］行き着く。",
+   "［ 能が ］［ 基を ］［ 与に ］届ける。"
+  ],
+  "pronunciation": [
+   "/fʌ.lʲek.sál.va/"
+  ],
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 317 」+「 163 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "届",
+   "nui": [
+    "？"
+   ],
+   "chel": [
+    "faoleks"
+   ]
+  },
+  "variants2": [
+   "とどく"
+  ]
+ },
+ "kuélas": {
+  "id": 697,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "kuélas",
+  "stem": "kué",
+  "stem2": "kue",
+  "fix": "kue-",
+  "type": "e 基本型",
+  "ruletype": "e",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名飾",
+  "meaning": [
+   "斜めの、傾いた。"
+  ],
+  "pronunciation": [
+   "/ké.las/"
+  ],
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 斜めの 」から。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "斜",
+   "nui": [
+    "？"
+   ],
+   "chel": [
+    "ké"
+   ]
+  },
+  "variants2": [
+   "ななめの",
+   "かたむいた"
+  ]
+ },
+ "láolas": {
+  "id": 774,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "láolas",
+  "stem": "láo",
+  "stem2": "lao",
+  "fix": "lao-",
+  "type": "ao 終了型",
+  "ruletype": "ao",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名飾",
+  "meaning": [
+   "柔らかい、軟らかい、しなやかな。"
+  ],
+  "pronunciation": [
+   "/lʌ́.las/"
+  ],
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 柔らかい 」から。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "柔",
+   "nui": [
+    "？"
+   ],
+   "chel": [
+    "láo"
+   ]
+  },
+  "variants2": [
+   "やわらかい"
+  ]
+ },
+ "*láolas": {
+  "id": 800,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "láolas",
+  "stem": "láo",
+  "stem2": "lao",
+  "fix": "lao-",
+  "type": "ao 終了型",
+  "ruletype": "ao",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名飾",
+  "meaning": [
+   "柔らかい。",
+   "軟らかい、しなやかな。"
+  ],
+  "pronunciation": [
+   "/lʌ́.las/"
+  ],
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 右側の 」から。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "右",
+   "nui": [
+    "？"
+   ],
+   "chel": [
+    "?"
+   ]
+  },
+  "variants2": [
+   "みぎの",
+   "みぎがわの",
+   "みぎほうこうの",
+   ""
+  ]
+ },
+ "kuefálva": {
+  "id": 822,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "kuefálva",
+  "stem": "kuéf",
+  "stem2": "kuef",
+  "fix": "kuef-",
+  "type": "f 基本型",
+  "ruletype": "f",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "meaning": [
+   "［ 基が ］傾く。",
+   "［ 能が ］［ 基を ］傾ける。"
+  ],
+  "pronunciation": [
+   "/ke.fál.va/"
+  ],
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 697 」+「 149 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "傾",
+   "nui": [
+    "？"
+   ],
+   "chel": [
+    "kéf"
+   ]
+  },
+  "variants2": [
+   "かたむく",
+   "かたむける",
+   "ななめる",
+   "斜める"
+  ]
+ },
+ "áorh": {
+  "id": 1054,
+  "safe": true,
+  "seii": [
+   "H"
+  ],
+  "word": "áorh",
+  "fix": "aorh-",
+  "tag": [
+   "チェルスノー文字"
+  ],
+  "parts": "名象",
+  "type": "不変化型",
+  "ruletype": "not",
+  "meaning": [
+   "（ チェルスノー文字 ）ao"
+  ],
+  "pronunciation": [
+   "/ʌ́ʀ/"
+  ],
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "「 ウー 」という音声。"
+   ],
+   "changes": []
+  },
+  "variants2": [
+   "ウー"
+  ]
+ },
+ "cháo": {
+  "id": 1057,
+  "safe": true,
+  "seii": [
+   "H"
+  ],
+  "word": "cháo",
+  "fix": "chao-",
+  "tag": [
+   "チェルスノー文字"
+  ],
+  "parts": "名象",
+  "type": "不変化型",
+  "ruletype": "not",
+  "meaning": [
+   "（ チェルスノー文字 ）Ch"
+  ],
+  "pronunciation": [
+   "/ʈ͡ʂʌ́/"
+  ],
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "「 ʈ͡ʂ 」という音声。"
+   ],
+   "changes": []
+  },
+  "variants2": [
+   "チュー"
+  ]
+ },
+ "xháo": {
+  "id": 1099,
+  "safe": true,
+  "seii": [
+   "H"
+  ],
+  "word": "xháo",
+  "fix": "xhao-",
+  "tag": [
+   "チェルスノー文字"
+  ],
+  "parts": "名象",
+  "type": "不変化型",
+  "ruletype": "not",
+  "meaning": [
+   "（ チェルスノー文字 ）Xh"
+  ],
+  "pronunciation": [
+   "/ʐʌ́/"
+  ],
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "「 ɖ͡ʐ 」という音声。"
+   ],
+   "changes": []
+  },
+  "variants2": [
+   "ジュー",
+   "ヂュー"
+  ]
+ },
+ "blao": {
+  "id": 1226,
+  "safe": true,
+  "seii": [
+   "L"
+  ],
+  "word": "blao",
+  "tag": [
+   "離頭辞"
+  ],
+  "parts": "離辞",
+  "meaning": [
+   "〜のように",
+   "〜のような"
+  ],
+  "pronunciation": [
+   "/blʌ/"
+  ],
+  "etymology": {
+   "intro": [
+    "語素。",
+    "形成の根拠は不明。"
+   ],
+   "changes": []
+  },
+  "variants2": [
+   "ような",
+   "ように",
+   "のように",
+   "のような",
+   "様な",
+   "様に",
+   "の様に",
+   "の様な"
+  ]
+ },
+ "laos": {
+  "id": 1598,
+  "safe": true,
+  "seii": [
+   "L"
+  ],
+  "word": "laos",
+  "tag": [
+   "離頭辞"
+  ],
+  "parts": "離辞",
+  "type": "",
+  "meaning": [
+   "（ 与格を表す代辞 ）"
+  ],
+  "pronunciation": [
+   "/lʌs/"
+  ],
+  "variants2": [
+   "まで",
+   "迄",
+   "よって",
+   "によって",
+   "へ",
+   "ために",
+   "のために",
+   "にとって",
+   "与格",
+   "原因格",
+   "因格",
+   "向格",
+   "es"
+  ],
+  "etymology": {
+   "intro": [
+    "変成体。",
+    "「 1597 」が訛った語。"
+   ],
+   "changes": []
+  },
+  "note3": [
+   "与格の説明については → 85"
+  ]
+ },
+ "ksáoka": {
+  "id": 1718,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "ksáoka",
+  "stem": "ksáok",
+  "stem2": "ksaok",
+  "fix": "ksaoka",
+  "tag": [
+   "身体部位"
+  ],
+  "parts": "名象",
+  "type": "k 基本型",
+  "meaning": [
+   "額、おでこ。"
+  ],
+  "pronunciation": [
+   "/ksʌ́.ka/"
+  ],
+  "variants2": [
+   "ひたい",
+   "でこ"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 平面の 」から。",
+    "「 2164 」などと同象徴。"
+   ],
+   "changes": []
+  }
+ },
+ "kónta": {
+  "id": 1721,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "kónta",
+  "stem": "kónt",
+  "stem2": "kont",
+  "fix": "kanta-",
+  "tag": [
+   "身体部位"
+  ],
+  "parts": "名象",
+  "type": "t 基本型",
+  "meaning": [
+   "肘。"
+  ],
+  "pronunciation": [
+   "/kón.ta/"
+  ],
+  "variants2": [
+   "ひじ"
+  ],
+  "ruletype": "t",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 」から。"
+   ],
+   "changes": []
+  }
+ },
+ "ksímhlas": {
+  "id": 1960,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "ksímhlas",
+  "stem": "ksím",
+  "stem2": "ksim",
+  "fix": "ksima-",
+  "tag": [
+   "形"
+  ],
+  "parts": "名象",
+  "type": "m 基本型",
+  "meaning": [
+   "四角い、四角形の、角ばった、カクカクした。"
+  ],
+  "pronunciation": [
+   "/ksʲívʲ.lʲas/"
+  ],
+  "variants2": [
+   "しかくい",
+   "しかくけいの",
+   "かくばった"
+  ],
+  "ruletype": "m",
+  "etymology": {
+   "intro": [
+    "変成語。",
+    "「 2164 」が訛った語。"
+   ],
+   "changes": []
+  }
+ },
+ "bárfhka": {
+  "id": 1989,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "bárfhka",
+  "stem": "bárfhk",
+  "stem2": "barfhk",
+  "fix": "barfhka-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名象",
+  "type": "k 基本型",
+  "meaning": [
+   "爆弾、爆発物。"
+  ],
+  "pronunciation": [
+   "/bárf.ka/"
+  ],
+  "variants2": [
+   "ばくだん",
+   "ばくはつする",
+   "ボム"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 2416 」+「 99 」が組み合わさった語。"
+   ],
+   "changes": []
+  }
+ },
+ "gnóka": {
+  "id": 2059,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "gnóka",
+  "stem": "gnók",
+  "stem2": "gnok",
+  "fix": "gnaka-",
+  "tag": [
+   "身体部位"
+  ],
+  "parts": "名象",
+  "type": "k 基本型",
+  "meaning": [
+   "つの、角。"
+  ],
+  "pronunciation": [
+   "/gnó.ka/"
+  ],
+  "variants2": [
+   "ホーン"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 」から。"
+   ],
+   "changes": []
+  }
+ },
+ "ksíma": {
+  "id": 2164,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "ksíma",
+  "stem": "ksím",
+  "stem2": "ksim",
+  "fix": "ksima-",
+  "tag": [
+   "形"
+  ],
+  "parts": "名象",
+  "type": "m 基本型",
+  "meaning": [
+   "長方形、矩形、四角形。"
+  ],
+  "pronunciation": [
+   "/ksʲí.mʲa/"
+  ],
+  "variants2": [
+   "ちょうほうけい",
+   "くけい",
+   "しかくけい",
+   "四角",
+   "しかく",
+   "スクエア"
+  ],
+  "ruletype": "m",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 平面の 」から。"
+   ],
+   "changes": []
+  }
+ },
+ "ksúlu": {
+  "id": 2302,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "ksúlu",
+  "stem": "ksúl",
+  "stem2": "ksul",
+  "fix": "ksalu-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名象",
+  "type": "u 基本型",
+  "meaning": [
+   "麺。"
+  ],
+  "pronunciation": [
+   "/ksú.lu/"
+  ],
+  "variants2": [
+   "めん"
+  ],
+  "ruletype": "w",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 平面の 」から。",
+    "「 1718 」「 2164 」などと同象徴。"
+   ],
+   "changes": []
+  }
+ },
+ "barfhálva": {
+  "id": 2416,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "barfhálva",
+  "stem": "bárfh",
+  "stem2": "barfh",
+  "fix": "barfh-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "f 基本型",
+  "meaning": [
+   "［ 基が ］爆発する、破裂する。",
+   "［ 能が ］［ 基を ］爆発させる。"
+  ],
+  "pronunciation": [
+   "/bar.fál.va/"
+  ],
+  "variants2": [
+   "ばくはつする",
+   "はれつする"
+  ],
+  "ruletype": "f",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "音象徴「 弾ける 」から。"
+   ],
+   "changes": []
+  }
+ },
+ "*plytálva": {
+  "id": 2589,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "*plytálva",
+  "stem": "plýt",
+  "stem2": "plyt",
+  "fix": "plyt-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "t 基本型",
+  "meaning": [
+   "（現在ではほぼ廃語）［ 能が ］［ 基を ］［ 与に ］（ 神のお告げを ）伝える、知らせる、報告する。"
+  ],
+  "pronunciation": [
+   "/plʲi.tál.va/"
+  ],
+  "variants2": [
+   "つたえる",
+   "でんたつする",
+   "伝達する",
+   "しらせる",
+   "ほうこくする",
+   "おしえる",
+   "言う",
+   "いう",
+   "話す",
+   "はなす"
+  ],
+  "ruletype": "t",
+  "etymology": {
+   "intro": [
+    "単純語。",
+    "形成の根拠は不明。"
+   ],
+   "changes": []
+  }
+ },
+ "plýtfa": {
+  "id": 2590,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "plýtfa",
+  "stem": "plýtf",
+  "stem2": "plytf",
+  "fix": "plytfa-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名象",
+  "type": "f 基本型",
+  "meaning": [
+   "祭り"
+  ],
+  "pronunciation": [
+   "/plʲít.fa/"
+  ],
+  "variants2": [
+   "まつり",
+   "フェスティバル"
+  ],
+  "ruletype": "f",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 2589 」+「 101 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "祭",
+   "chel": [
+    "plýtfa"
+   ]
+  }
+ },
+ "plycnálva": {
+  "id": 2591,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "plycnálva",
+  "stem": "plýcn",
+  "stem2": "plycn",
+  "fix": "plycna-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "n 複子音型",
+  "meaning": [
+   "［ 能が ］［ 基を ］祀る。"
+  ],
+  "pronunciation": [
+   "/plʲis.nál.va/"
+  ],
+  "variants2": [
+   "祭る",
+   "まつる"
+  ],
+  "ruletype": "na",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 2589 」+「 102 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "祀",
+   "chel": [
+    "plýcna"
+   ]
+  }
+ },
+ "mýinflas": {
+  "id": 2592,
+  "safe": true,
+  "seii": [
+   "HL"
+  ],
+  "word": "mýinflas",
+  "stem": "mýinf",
+  "stem2": "myinf",
+  "fix": "myinf-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "名飾",
+  "type": "f 明音型",
+  "meaning": [
+   "活動的な、元気な。"
+  ],
+  "pronunciation": [
+   "/mʲímʲ.fʲlʲas/"
+  ],
+  "variants2": [
+   "かつどうてきな",
+   "げんきな"
+  ],
+  "ruletype": "fj",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 2390 」+「 143 」が組み合わさった語。"
+   ],
+   "changes": []
+  }
+ },
+ "dakálva": {
+  "id": 2593,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "dakálva",
+  "stem": "dák",
+  "stem2": "dak",
+  "fix": "dak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］大きくする。"
+  ],
+  "pronunciation": [
+   "/da.kál.va/"
+  ],
+  "variants2": [
+   "おおきくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 280 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "大きくする",
+   "chel": []
+  }
+ },
+ "tykakálva": {
+  "id": 2594,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "tykakálva",
+  "stem": "týkak",
+  "stem2": "tykak",
+  "fix": "tykak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］小さくする。"
+  ],
+  "pronunciation": [
+   "/tʲi.ka.kál.va/"
+  ],
+  "variants2": [
+   "ちいさくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 239 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "小さくする",
+   "chel": []
+  }
+ },
+ "njalakálva": {
+  "id": 2595,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "njalakálva",
+  "stem": "njálak",
+  "stem2": "njalak",
+  "fix": "njalak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］長くする。"
+  ],
+  "pronunciation": [
+   "/nʲa.la.kál.va/"
+  ],
+  "variants2": [
+   "ながくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 596 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "長くする",
+   "chel": []
+  }
+ },
+ "tapakálva": {
+  "id": 2596,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "tapakálva",
+  "stem": "tápak",
+  "stem2": "tapak",
+  "fix": "tapak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］短くする。"
+  ],
+  "pronunciation": [
+   "/ta.pa.kál.va/"
+  ],
+  "variants2": [
+   "みじかくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 797 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "短くする",
+   "chel": []
+  }
+ },
+ "katakálva": {
+  "id": 2597,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "katakálva",
+  "stem": "kátak",
+  "stem2": "katak",
+  "fix": "katak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］固くする。"
+  ],
+  "pronunciation": [
+   "/ka.ta.kál.va/"
+  ],
+  "variants2": [
+   "かたくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 128 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "固くする",
+   "chel": []
+  }
+ },
+ "laokálva": {
+  "id": 2598,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "laokálva",
+  "stem": "láok",
+  "stem2": "laok",
+  "fix": "laok-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］柔らかくする。"
+  ],
+  "pronunciation": [
+   "/lʌ.kál.va/"
+  ],
+  "variants2": [
+   "やわらかくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 774 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "柔らかくする",
+   "chel": []
+  }
+ },
+ "ketakálva": {
+  "id": 2599,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "ketakálva",
+  "stem": "kétak",
+  "stem2": "ketak",
+  "fix": "ketak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］［ 与に ］近づける。"
+  ],
+  "pronunciation": [
+   "/kʲe.ta.kál.va/"
+  ],
+  "variants2": [
+   "ちかづける"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 1458 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "近づける",
+   "chel": []
+  }
+ },
+ "vytakálva": {
+  "id": 2600,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "vytakálva",
+  "stem": "výtak",
+  "stem2": "vytak",
+  "fix": "vytak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］早める。"
+  ],
+  "pronunciation": [
+   "/vʲi.ta.kál.va/"
+  ],
+  "variants2": [
+   "はやめる"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 709 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "早める",
+   "chel": []
+  }
+ },
+ "gnakálva": {
+  "id": 2601,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "gnakálva",
+  "stem": "gnák",
+  "stem2": "gnak",
+  "fix": "gnak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］遅らせる。"
+  ],
+  "pronunciation": [
+   "/gna.kál.va/"
+  ],
+  "variants2": [
+   "おくらせる"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 710 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "遅らせる",
+   "chel": []
+  }
+ },
+ "chjakálva": {
+  "id": 2602,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "chjakálva",
+  "stem": "chják",
+  "stem2": "chjak",
+  "fix": "chjak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］明るくする。"
+  ],
+  "pronunciation": [
+   "/ʈ͡ʂʲa.kál.va/"
+  ],
+  "variants2": [
+   "あかるくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 570 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "明るくする",
+   "chel": []
+  }
+ },
+ "luelakálva": {
+  "id": 2603,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "luelakálva",
+  "stem": "luö́lak",
+  "stem2": "luölak",
+  "fix": "luelak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］暗くする。"
+  ],
+  "pronunciation": [
+   "/le.la.kál.va/"
+  ],
+  "variants2": [
+   "くらくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 188 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "暗くする",
+   "chel": []
+  }
+ },
+ "gavakálva": {
+  "id": 2604,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "gavakálva",
+  "stem": "gávak",
+  "stem2": "gavak",
+  "fix": "gavak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］熱くする。"
+  ],
+  "pronunciation": [
+   "/ga.va.kál.va/"
+  ],
+  "variants2": [
+   "あつくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 752 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "熱くする",
+   "chel": []
+  }
+ },
+ "latakálva": {
+  "id": 2605,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "latakálva",
+  "stem": "látak",
+  "stem2": "latak",
+  "fix": "latak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］甘くする。"
+  ],
+  "pronunciation": [
+   "/la.ta.kál.va/"
+  ],
+  "variants2": [
+   "あまくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 182 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "甘くする",
+   "chel": []
+  }
+ },
+ "hvakálva": {
+  "id": 2606,
+  "safe": true,
+  "seii": [
+   "LHL"
+  ],
+  "word": "hvakálva",
+  "stem": "hvák",
+  "stem2": "hvak",
+  "fix": "hvak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］薄くする。"
+  ],
+  "pronunciation": [
+   "/hva.kál.va/"
+  ],
+  "variants2": [
+   "うすくする"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 1644 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "薄くする",
+   "chel": []
+  }
+ },
+ "salakálva": {
+  "id": 2607,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "salakálva",
+  "stem": "sólak",
+  "stem2": "solak",
+  "fix": "salak-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "k 基本型",
+  "meaning": [
+   "［ 能が ］［ 基を ］減らす、少なくする。"
+  ],
+  "pronunciation": [
+   "/sa.la.kál.va/"
+  ],
+  "variants2": [
+   "へらす"
+  ],
+  "ruletype": "k",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 1459 」+「 382 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "減らす",
+   "chel": []
+  }
+ },
+ "salefálva": {
+  "id": 2609,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "salefálva",
+  "stem": "soléf",
+  "stem2": "solef",
+  "fix": "salef-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "f 基本型",
+  "meaning": [
+   "［ 基が ］減る、少なくなる。"
+  ],
+  "pronunciation": [
+   "/sa.le.fál.va/"
+  ],
+  "variants2": [
+   "へる"
+  ],
+  "ruletype": "f",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 1459 」+「 149 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "減る",
+   "chel": []
+  }
+ },
+ "bafefálva": {
+  "id": 2610,
+  "safe": true,
+  "seii": [
+   "LLHL"
+  ],
+  "word": "bafefálva",
+  "stem": "baféf",
+  "stem2": "bafef",
+  "fix": "bafef-",
+  "tag": [
+   "ー"
+  ],
+  "parts": "動詞",
+  "type": "f 基本型",
+  "meaning": [
+   "［ 基が ］老いる、年を取る。"
+  ],
+  "pronunciation": [
+   "/ba.fe.fál.va/"
+  ],
+  "variants2": [
+   "おいる"
+  ],
+  "ruletype": "f",
+  "etymology": {
+   "intro": [
+    "合成語。",
+    "「 2328 」+「 149 」が組み合わさった語。"
+   ],
+   "changes": []
+  },
+  "kanji": {
+   "title": "老いる",
+   "chel": []
   }
  }
 }

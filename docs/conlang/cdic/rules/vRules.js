@@ -73,25 +73,25 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   halva = "hálva";
 
   // 母音の置き換え
-  stemVi = (stem ?? "").replace(/[áéóúö́ë́]/g, '$&i');
-  stem2Vi = (stem2 ?? "").replace(/(uö|[aeouöë])/g, '$&i');
+  stemVi = (stem ?? "").replace(/(áo|ao|[áéóúö́])/g, '$&i'); // 2026-12-05 ë→ao 改革：áo は uö と同様に二字一母音として i を後ろに付ける
+  stem2Vi = (stem2 ?? "").replace(/(uö|ao|[aeouö])/g, '$&i'); // 2026-12-05 ë→ao 改革：ao を uö と同様に単位として扱う
 
   // stem1
   stemui = (stem ?? "").replace(/[óú]/g, 'í');
   stemjui = (stem ?? "").replace('jú', 'í');
   stemoö = (stem ?? "").replace('ó', 'ö́');
-  stemeë = (stem ?? "").replace('é', 'ë́');
+  stemeao = (stem ?? "").replace('é', 'áo');
 
   // stem1 (acute removed, diaeresis/ring kept)
   stemD = (stem ?? "").replace(/á/g, "a").replace(/é/g, "e").replace(/í/g, "i").replace(/ó/g, "o").replace(/ú/g, "u").replace(/ý/g, "y").replace(/ǻ/g, "å").replace(/\u0301/g, "");
 
   // stem2
-  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöëáéóúö́ë́])/g, 'a');
-  stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöëáéóúö́ë́])/g, 'i');
+  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'a');
+  stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'i');
   stem2oö = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])o/g, 'ö');
-  stem2eë = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ë');
+  stem2eao = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ao');
   // ö→e (2026-11-27変更: 旧 ö→ue)。uö は u が残り ö→e で ue になる。変数名 stem2öue は旧称のまま。
-  stem2öue = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöëáéóúö́ë́])/g, 'e');
+  stem2öue = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   stem2jui = (stem2 ?? "").replace(/j[ou]/, 'y');
   stem2juiu = (stem2 ?? "").replace('ju', 'y');
   stem2q = (stem2 ?? "").replace(/^[mnq][iu]/, 'ũ');
