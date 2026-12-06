@@ -2046,6 +2046,7 @@ function performSearch() {
       .filter(tag => tag.length > 0);
 
     const tagResults = Object.keys(dictionary).filter(word => {
+      if (word.startsWith("*")) return false;
       const data = getEntry(word);
       if (!data.tag) return false;
       const tags = Array.isArray(data.tag)
@@ -2152,6 +2153,7 @@ function performSearch() {
 
     // variants1 検索
     const variantResults = Object.keys(dictionary).filter(word => {
+      if (word.startsWith("*")) return false;
       const data = getEntry(word);
       let matchVariants1 = false;
       if (data.variants1) {
@@ -2167,6 +2169,7 @@ function performSearch() {
 
     // タグ補助検索
     const tagResults = Object.keys(dictionary).filter(word => {
+      if (word.startsWith("*")) return false;
       const data = getEntry(word);
       let matchTag = false;
       if (data.tag) {
@@ -2246,6 +2249,7 @@ function performSearch() {
 
     // 縫言録検索
     const kanjiResults = Object.keys(dictionary).filter(word => {
+      if (word.startsWith("*")) return false;
       const d = getEntry(word);
       if (!d) return false;
 
