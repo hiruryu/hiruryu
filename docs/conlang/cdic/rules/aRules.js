@@ -7,7 +7,7 @@ function getConjARaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
   // 母音の置き換え
   stemVi = (stem ?? "").replace(/(áo|ao|[áéóúö́])/g, '$&i'); // 2026-12-05 ë→ao 改革：áo は uö と同様に二字一母音として i を後ろに付ける
-  stem2Vi = (stem2 ?? "").replace(/(uö|ao|[aeouö])/g, '$&i'); // 2026-12-05 ë→ao 改革：ao を uö と同様に単位として扱う
+  stem2Vi = (stem2 ?? "").replace(/(uö|ao|ua|[aeouö])/g, '$&i'); // 2026-12-06 弱化改革：ua も ao・uö と同様に二字一母音として扱う // 2026-12-05 ë→ao 改革：ao を uö と同様に単位として扱う
 
   // stem1
   stemui = (stem ?? "").replace(/[óú]/g, 'í');
@@ -15,7 +15,7 @@ function getConjARaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   stemeao = (stem ?? "").replace('é', 'áo');
 
   // stem2
-  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'a');
+  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua'); // 2026-12-06 弱化改革：弱化 o→ao、u→ua（どちらも /ʌ/）
   stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'i');
   stem2oö = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])o/g, 'ö');
   stem2eao = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ao');
@@ -1198,7 +1198,7 @@ function getConjARaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
     // s2/s3 は j を挿入（qja + ála → qjajála）、p2/p3 は語幹末母音を落とす（qja + árva → qjárva）。
     const s2v = /[aeiouöaoáéóú]$/.test(stem2ua) ? stem2ua + "j" + "ála" : s2;
     const s3v = /[aeiouöaoáéóú]$/.test(stem2ua) ? stem2ua + "j" + "óna" : s3;
-    const dropFinalV = (s) => (s.endsWith("ao") || s.endsWith("uö")) ? s.slice(0, -2) : s.slice(0, -1); // 2026-12-05: ao/uö は二字一母音として落とす
+    const dropFinalV = (s) => (s.endsWith("ao") || s.endsWith("uö") || s.endsWith("ua")) ? s.slice(0, -2) : s.slice(0, -1); // 2026-12-06: 弱化 ua も二字一母音として落とす // 2026-12-05: ao/uö は二字一母音として落とす
     const p2v = /[aeiouöaoáéóú]$/.test(stem2ua) ? dropFinalV(stem2ua) + "árva" : p2;
     const p3v = /[aeiouöaoáéóú]$/.test(stem2ua) ? dropFinalV(stem2ua) + "árma" : p3;
     return {

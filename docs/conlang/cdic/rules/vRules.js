@@ -74,7 +74,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
   // 母音の置き換え
   stemVi = (stem ?? "").replace(/(áo|ao|[áéóúö́])/g, '$&i'); // 2026-12-05 ë→ao 改革：áo は uö と同様に二字一母音として i を後ろに付ける
-  stem2Vi = (stem2 ?? "").replace(/(uö|ao|[aeouö])/g, '$&i'); // 2026-12-05 ë→ao 改革：ao を uö と同様に単位として扱う
+  stem2Vi = (stem2 ?? "").replace(/(uö|ao|ua|[aeouö])/g, '$&i'); // 2026-12-06 弱化改革：ua も ao・uö と同様に二字一母音として扱う // 2026-12-05 ë→ao 改革：ao を uö と同様に単位として扱う
 
   // stem1
   stemui = (stem ?? "").replace(/[óú]/g, 'í');
@@ -86,7 +86,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   stemD = (stem ?? "").replace(/á/g, "a").replace(/é/g, "e").replace(/í/g, "i").replace(/ó/g, "o").replace(/ú/g, "u").replace(/ý/g, "y").replace(/ǻ/g, "å").replace(/\u0301/g, "");
 
   // stem2
-  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'a');
+  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua'); // 2026-12-06 弱化改革：弱化 o→ao、u→ua（どちらも /ʌ/）
   stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'i');
   stem2oö = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])o/g, 'ö');
   stem2eao = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ao');
