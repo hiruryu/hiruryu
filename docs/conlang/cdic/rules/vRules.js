@@ -150,6 +150,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
   if (ruletype === "not") {
     return {};
+  } else if (ruletype === "fuet") {
+    // 完全不規則型（2026-12-09、738 ftálva）：形は Cdic.json の overrides で与える
+    return {};
     // p / b 基本形
   } else if (["p", "b"].includes(ruletype)) {
     return {
