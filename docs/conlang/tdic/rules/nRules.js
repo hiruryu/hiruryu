@@ -32,6 +32,7 @@
 //   なければ音節数で決める（1音節→その母音、2音節→第1音節、3音節以上→後ろから2番目）。
 //   長音も見出し語の母音ごとに維持する。接辞の母音にアクセントは付かない。
 //   分音符（ϊ、ϋ など）も見出し語の母音ごとに維持する。
+//   カロン（σ̌・ζ̌）は子音に付く記号なので、子音の番号で対応付けて全ての形で維持する。
 //   なお stem2（例：μαχιόλ の μαχιοτ）は現行の屈折では使わない（旧コードと同じ）。
 
 const TDIC_VOWELS = new Set(["α", "ε", "η", "ι", "ο", "υ", "ω"]);
@@ -39,6 +40,7 @@ const TDIC_DIPHTHONGS = new Set(["αι", "ει", "οι", "αυ", "ευ", "ου",
 const TDIC_ACUTE = "\u0301"; // 鋭アクセント
 const TDIC_CIRCUMFLEX = "\u0302"; // 長音
 const TDIC_DIAERESIS = "\u0308"; // 分音符（母音を分けて読む印）
+const TDIC_CARON = "\u030c"; // カロン（σ̌・ζ̌ の子音記号）
 
 // 格接辞（主格は -∅ なのでここにはない）。属格・呼格の母音は長音。
 const TDIC_CASE_SUFFIXES = [
@@ -99,7 +101,16 @@ function tdicWordFeatures(word, stem) {
     if (f.marks.has(TDIC_CIRCUMFLEX)) long.add(i);
     if (f.marks.has(TDIC_DIAERESIS)) diaeresis.add(i);
   });
-  return { stressed, long, diaeresis };
+  // カロン（σ̌・ζ̌）は子音に付く記号なので、子音の番号で対応付ける。
+  // stem は見出し語から記号を落としたものなので、子音の並びは見出し語と一致する。
+  const caron = new Set();
+  let ci = 0;
+  for (const g of groups) {
+    if (TDIC_VOWELS.has(g.base)) continue;
+    if (g.marks.has(TDIC_CARON)) caron.add(ci);
+    ci += 1;
+  }
+  return { stressed, long, diaeresis, caron };
 }
 
 // stem を音節（母音核）に分ける。各核は母音番号の配列。
@@ -135,23 +146,31 @@ function tdicSyllabify(stem, diaeresis) {
 // アクセントを置く母音の番号（stem の母音の中での順番）を決める。
 function tdicStressedVowel(word, stem) {
   const feats = tdicWordFeatures(word, stem);
-  if (feats && feats.stressed >= 0) return { stressed: feats.stressed, long: feats.long, diaeresis: feats.diaeresis };
+  if (feats && feats.stressed >= 0) return { stressed: feats.stressed, long: feats.long, diaeresis: feats.diaeresis, caron: feats.caron };
   const diaeresis = feats ? feats.diaeresis : new Set();
   const nuclei = tdicSyllabify(stem, diaeresis);
   const target = nuclei.length <= 2 ? 0 : nuclei.length - 2;
   const stressed = nuclei.length ? nuclei[target][0] : 0;
-  return { stressed, long: feats ? feats.long : new Set(), diaeresis };
+  return { stressed, long: feats ? feats.long : new Set(), diaeresis, caron: feats ? feats.caron : new Set() };
 }
 
 // 記号なしの綴りに分音符・長音（サーカムフレックス）・アクセント（鋭）を付ける。
 // stressed / long / diaeresis は stem の母音番号。接辞の母音には付かない。
 // 結合文字の順序は見出し語と同じ（分音符 → 長音 → 鋭アクセント）。
-function tdicApplyMarks(form, stemVowelCount, stressed, long, diaeresis) {
+function tdicApplyMarks(form, stemVowelCount, stressed, long, diaeresis, caron, stemConsonantCount) {
   const chars = [...String(form)];
   let v = 0;
+  let c = 0;
   let out = "";
   for (const ch of chars) {
     out += ch;
+    if (/[\u0300-\u036f]/.test(ch)) continue;
+    if (!TDIC_VOWELS.has(ch)) {
+      // 子音：stem の範囲内なら、見出し語でカロンが付いていた子音に付け直す。
+      if (caron && c < stemConsonantCount && caron.has(c)) out += TDIC_CARON;
+      c += 1;
+      continue;
+    }
     if (TDIC_VOWELS.has(ch)) {
       if (v < stemVowelCount) {
         if (diaeresis.has(v)) out += TDIC_DIAERESIS;
@@ -173,7 +192,8 @@ function getConjN(word, stem, _long_stem, stem2, type, ruletype) {
   // 語末の ς は語中では σ になる（stem に ς が残っていた場合の保険）。
   if (full.endsWith("ς")) full = full.slice(0, -1) + "σ";
 
-  const { stressed, long, diaeresis } = tdicStressedVowel(word || full, full);
+  const { stressed, long, diaeresis, caron } = tdicStressedVowel(word || full, full);
+  const stemConsonantCount = [...full].filter(c => !TDIC_VOWELS.has(c)).length;
   const stemVowels = [...full].filter(c => TDIC_VOWELS.has(c));
   const lastIsVowel = TDIC_VOWELS.has(full[full.length - 1]);
   // 母音終わりの語は末尾母音を落とす。ただしアクセントのある末尾母音は落とさない。
@@ -182,8 +202,8 @@ function getConjN(word, stem, _long_stem, stem2, type, ruletype) {
     : full;
   const baseVowelCount = [...base].filter(c => TDIC_VOWELS.has(c)).length;
 
-  const mark = (s) => tdicApplyMarks(s, baseVowelCount, stressed, long, diaeresis);
-  const markFull = (s) => tdicApplyMarks(s, stemVowels.length, stressed, long, diaeresis);
+  const mark = (s) => tdicApplyMarks(s, baseVowelCount, stressed, long, diaeresis, caron, stemConsonantCount);
+  const markFull = (s) => tdicApplyMarks(s, stemVowels.length, stressed, long, diaeresis, caron, stemConsonantCount);
 
   // 数・可視性の4形（主格）を作る
   let base4;
