@@ -2,17 +2,17 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   // 屈折接辞
   // 基本形
   // 完結相
-  nefx = "en";
+  nefx = "éin";
   pfx = "ól"; pfxj = "ö́l";
-  ffx = "íp"; ffxj = "ép"; fefx = "íhen"; fefxj = "éhen";
+  ffx = "íp"; ffxj = "ép"; fefx = "ihéin"; fefxj = "ehéin";
 
   pfx2 = "al";
   ffx2 = "ip";
 
   // 進行相
-  snfx = "ish"; snfxj = "ash"; snefx = "ishen"; snefxj = "shen";
+  snfx = "ish"; snfxj = "ash"; snefx = "ishéin"; snefxj = "shéin";
   spfx = "ishal"; spfxj = "shal";
-  sffx = "iship"; sffxj = "ship"; sfefx = "ishphen"; sfefxj = "shphen";
+  sffx = "iship"; sffxj = "ship"; sfefx = "ishphéin"; sfefxj = "shphéin";
   // sn の候補：通常は stemVi・stemui・stemoö の3つ。語幹が ói のようにアクセント母音＋i を含むと
   // i挿入形が ii・íi になって除外フィルタに落ち、ö形だけが残って語幹そのままの形が出ない
   // （例：laimhnálva は löimhnish だけになる）。その場合だけ語幹そのまま＋ish を候補に足す（2026-12-03、みゅら確認）。
@@ -34,9 +34,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   dffxq2 = "anaip";
 
   // 反復相
-  mnfx = "ym"; mnfxj = "eum"; mnefx = "men";
+  mnfx = "ym"; mnfxj = "eum"; mnefx = "méin";
   mpfx = "mal";
-  mffx = "imip"; mffxj = "emip"; mfefx = "mihen";
+  mffx = "imip"; mffxj = "emip"; mfefx = "mihéin";
 
   // 軟音形
   // 完結相
@@ -96,6 +96,37 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   stem2juiu = (stem2 ?? "").replace('ju', 'y');
   stem2q = (stem2 ?? "").replace(/^[mnq][iu]/, 'ũ');
 
+  // baseOverrides: 語幹バリアントを差し替えるよ（nRules と同じ仕組み、2026-12-09 追加）
+  // Cdic.json に "baseOverrides": {"stem2ua": "..."} と書くと、そのバリアントから
+  // 作られる形はすべて差し替えた基底から作り直されるよ。
+  stem2uai = "";
+  stem2sua = "";
+  if (baseOverrides) {
+    if (baseOverrides.stemVi != null) stemVi = baseOverrides.stemVi;
+    if (baseOverrides.stem2Vi != null) stem2Vi = baseOverrides.stem2Vi;
+    if (baseOverrides.stemui != null) stemui = baseOverrides.stemui;
+    if (baseOverrides.stemjui != null) stemjui = baseOverrides.stemjui;
+    if (baseOverrides.stemoö != null) stemoö = baseOverrides.stemoö;
+    if (baseOverrides.stemeao != null) stemeao = baseOverrides.stemeao;
+    if (baseOverrides.stemD != null) stemD = baseOverrides.stemD;
+    if (baseOverrides.stem2ua != null) stem2ua = baseOverrides.stem2ua;
+    if (baseOverrides.stem2ui != null) stem2ui = baseOverrides.stem2ui;
+    if (baseOverrides.stem2oö != null) stem2oö = baseOverrides.stem2oö;
+    if (baseOverrides.stem2eao != null) stem2eao = baseOverrides.stem2eao;
+    if (baseOverrides.stem2öue != null) stem2öue = baseOverrides.stem2öue;
+    if (baseOverrides.stem2jui != null) stem2jui = baseOverrides.stem2jui;
+    if (baseOverrides.stem2juiu != null) stem2juiu = baseOverrides.stem2juiu;
+    if (baseOverrides.stem2q != null) stem2q = baseOverrides.stem2q;
+    if (baseOverrides.stem2uai != null) stem2uai = baseOverrides.stem2uai;
+    if (baseOverrides.stem2sua != null) stem2sua = baseOverrides.stem2sua;
+  }
+
+  // 飾形用（2026-12-09、みゅら指定）：弱化した語幹に i 挿入した形と、末尾を落としてから弱化した形
+  // stem2uai = stem2ua に i 挿入（母音の変換規則を両方かける。例 nup → nuap → nuaip）
+  // stem2sua = stem2 の末尾1字を落としてから弱化（母音終了型の mne / mfe 用）
+  stem2uai = (stem2ua ?? "").replace(/(uö|ao|ua|[aeouö])/g, '$&i');
+  stem2sua = ((stem2 ?? "").slice(0, -1)).replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua');
+
   function uniqueForms(...forms) {
     const plain = [];
     const normal = [];
@@ -151,14 +182,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -166,9 +197,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + "h" + mnefx, stemui + "h" + mnefx, stemjui + "h" + mnefx).join("<br>"),
+      mne: uniqueForms(stem2uai + "h" + mnefx, stem2ui + "h" + mnefx, stem2jui + "h" + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + "h" + mfefx, stemui + "h" + mfefx, stemjui + "h" + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2uai + "h" + mfefx, stem2ui + "h" + mfefx, stem2jui + "h" + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -225,14 +256,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -240,9 +271,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + "h" + mnefx, stemui + "h" + mnefx, stemjui + "h" + mnefx).join("<br>"),
+      mne: uniqueForms(stem2uai + "h" + mnefx, stem2ui + "h" + mnefx, stem2jui + "h" + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + "h" + mfefx, stemui + "h" + mfefx, stemjui + "h" + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2uai + "h" + mfefx, stem2ui + "h" + mfefx, stem2jui + "h" + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -300,14 +331,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -315,9 +346,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + "h" + mnefx, stemui + "h" + mnefx, stemjui + "h" + mnefx).join("<br>"),
+      mne: uniqueForms(stem2uai + "h" + mnefx, stem2ui + "h" + mnefx, stem2jui + "h" + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + "h" + mfefx, stemui + "h" + mfefx, stemjui + "h" + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2uai + "h" + mfefx, stem2ui + "h" + mfefx, stem2jui + "h" + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -374,14 +405,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -389,9 +420,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + "h" + mnefx, stemui + "h" + mnefx, stemjui + "h" + mnefx).join("<br>"),
+      mne: uniqueForms(stem2uai + "h" + mnefx, stem2ui + "h" + mnefx, stem2jui + "h" + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + "h" + mfefx, stemui + "h" + mfefx, stemjui + "h" + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2uai + "h" + mfefx, stem2ui + "h" + mfefx, stem2jui + "h" + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -449,14 +480,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -464,9 +495,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -523,14 +554,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -538,9 +569,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -598,14 +629,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -613,9 +644,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -672,14 +703,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -687,9 +718,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -747,14 +778,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -762,9 +793,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -821,14 +852,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -836,9 +867,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -896,14 +927,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -911,9 +942,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -970,14 +1001,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -985,9 +1016,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -1044,14 +1075,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1059,9 +1090,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -1118,14 +1149,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1133,9 +1164,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -1193,14 +1224,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefxj, nz(stem2ui, fefxj), nz(stem2oö, fefxj), nz(stem2jui, fefxj)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemui + snefxj, stemjui + snefxj).join("<br>"),
+      sne: uniqueForms(stem2ui + snefxj, stem2jui + snefxj).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefxj, stemoö + sfefxj, stemjui + sfefxj).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefxj, stem2oö + sfefxj, stem2jui + sfefxj).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1208,9 +1239,9 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
       dfe: uniqueForms(stem2ua + dfefx, nz(stem2öue, dfefx), nz(stem2juiu, dfefx)).join("<br>"),
 
       // 反復相,
-      mne: uniqueForms(stem + mnefx, stemui + mnefx, stemjui + mnefx).join("<br>"),
+      mne: uniqueForms(stem2 + mnefx, stem2ui + mnefx, stem2jui + mnefx).join("<br>"),
 
-      mfe: uniqueForms(stem + mfefx, stemui + mfefx, stemjui + mfefx).join("<br>"),
+      mfe: uniqueForms(stem2 + mfefx, stem2ui + mfefx, stem2jui + mfefx).join("<br>"),
 
       // 具象形
       // 完結相
@@ -1276,14 +1307,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1292,15 +1323,15 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 反復相,
       mne: uniqueForms(
-        stem.slice(0, -1) + mnefx,
-        stemui.slice(0, -1) + mnefx,
-        stemjui.slice(0, -1) + mnefx,
+        stem2sua + mnefx,
+        stem2ui.slice(0, -1) + mnefx,
+        stem2jui.slice(0, -1) + mnefx,
       ).join("<br>"),
 
       mfe: uniqueForms(
-        stem.slice(0, -1) + mfefx,
-        stemui.slice(0, -1) + mfefx,
-        stemjui.slice(0, -1) + mfefx,
+        stem2sua + mfefx,
+        stem2ui.slice(0, -1) + mfefx,
+        stem2jui.slice(0, -1) + mfefx,
       ).join("<br>"),
 
       // 具象形
@@ -1366,14 +1397,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1382,15 +1413,15 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 反復相,
       mne: uniqueForms(
-        stem.slice(0, -1) + mnefx,
-        stemui.slice(0, -1) + mnefx,
-        stemjui.slice(0, -1) + mnefx,
+        stem2sua + mnefx,
+        stem2ui.slice(0, -1) + mnefx,
+        stem2jui.slice(0, -1) + mnefx,
       ).join("<br>"),
 
       mfe: uniqueForms(
-        stem.slice(0, -1) + mfefx,
-        stemui.slice(0, -1) + mfefx,
-        stemjui.slice(0, -1) + mfefx,
+        stem2sua + mfefx,
+        stem2ui.slice(0, -1) + mfefx,
+        stem2jui.slice(0, -1) + mfefx,
       ).join("<br>"),
 
       // 具象形
@@ -1455,14 +1486,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1471,15 +1502,15 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 反復相,
       mne: uniqueForms(
-        stem.slice(0, -1) + mnefx,
-        stemui.slice(0, -1) + mnefx,
-        stemjui.slice(0, -1) + mnefx,
+        stem2sua + mnefx,
+        stem2ui.slice(0, -1) + mnefx,
+        stem2jui.slice(0, -1) + mnefx,
       ).join("<br>"),
 
       mfe: uniqueForms(
-        stem.slice(0, -1) + mfefx,
-        stemui.slice(0, -1) + mfefx,
-        stemjui.slice(0, -1) + mfefx,
+        stem2sua + mfefx,
+        stem2ui.slice(0, -1) + mfefx,
+        stem2jui.slice(0, -1) + mfefx,
       ).join("<br>"),
 
       // 具象形
@@ -1537,14 +1568,14 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 飾形
       // 完結相
-      ne: uniqueForms(stemVi + nefx, stemui + nefx, stemjui + nefx).join("<br>"),
+      ne: uniqueForms(stem2uai + nefx, stem2ui + nefx, stem2jui + nefx).join("<br>"),
 
       fe: uniqueForms(stem2ua + fefx, nz(stem2ui, fefx), nz(stem2oö, fefx), nz(stem2jui, fefx)).join("<br>"),
 
       // 進行相
-      sne: uniqueForms(stemVi + snefx, stemui + snefx, stemjui + snefx).join("<br>"),
+      sne: uniqueForms(stem2uai + snefx, stem2ui + snefx, stem2jui + snefx).join("<br>"),
 
-      sfe: uniqueForms(stemui + sfefx, stemoö + sfefx, stemjui + sfefx).join("<br>"),
+      sfe: uniqueForms(stem2ui + sfefx, stem2oö + sfefx, stem2jui + sfefx).join("<br>"),
 
       // 完了相
       dne: uniqueForms(stem2ua + dnefx, nz(stem2öue, dnefx), nz(stem2juiu, dnefx)).join("<br>"),
@@ -1553,15 +1584,15 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
 
       // 反復相,
       mne: uniqueForms(
-        stem.slice(0, -1) + mnefx,
-        stemui.slice(0, -1) + mnefx,
-        stemjui.slice(0, -1) + mnefx,
+        stem2sua + mnefx,
+        stem2ui.slice(0, -1) + mnefx,
+        stem2jui.slice(0, -1) + mnefx,
       ).join("<br>"),
 
       mfe: uniqueForms(
-        stem.slice(0, -1) + mfefx,
-        stemui.slice(0, -1) + mfefx,
-        stemjui.slice(0, -1) + mfefx,
+        stem2sua + mfefx,
+        stem2ui.slice(0, -1) + mfefx,
+        stem2jui.slice(0, -1) + mfefx,
       ).join("<br>"),
 
       // 具象形

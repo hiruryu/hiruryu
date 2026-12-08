@@ -23,6 +23,25 @@ function getConjARaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   stem2öue = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   stem2jui = (stem2 ?? "").replace(/j[ou]/, 'y');
   stem2q = (stem2 ?? "").replace(/^[mnq][iu]/, 'ũ');
+
+  // baseOverrides: 語幹バリアントを差し替えるよ（nRules と同じ仕組み、2026-12-09 追加）
+  // Cdic.json に "baseOverrides": {"stem2ua": "..."} と書くと、そのバリアントから
+  // 作られる形はすべて差し替えた基底から作り直されるよ。
+  // s2 / s3 / p2 / p3 は stem2ua から作られるので、このブロックより後ろで計算するよ。
+  if (baseOverrides) {
+    if (baseOverrides.stemVi != null) stemVi = baseOverrides.stemVi;
+    if (baseOverrides.stem2Vi != null) stem2Vi = baseOverrides.stem2Vi;
+    if (baseOverrides.stemui != null) stemui = baseOverrides.stemui;
+    if (baseOverrides.stemoö != null) stemoö = baseOverrides.stemoö;
+    if (baseOverrides.stemeao != null) stemeao = baseOverrides.stemeao;
+    if (baseOverrides.stem2ua != null) stem2ua = baseOverrides.stem2ua;
+    if (baseOverrides.stem2ui != null) stem2ui = baseOverrides.stem2ui;
+    if (baseOverrides.stem2oö != null) stem2oö = baseOverrides.stem2oö;
+    if (baseOverrides.stem2eao != null) stem2eao = baseOverrides.stem2eao;
+    if (baseOverrides.stem2öue != null) stem2öue = baseOverrides.stem2öue;
+    if (baseOverrides.stem2jui != null) stem2jui = baseOverrides.stem2jui;
+    if (baseOverrides.stem2q != null) stem2q = baseOverrides.stem2q;
+  }
   s2 = stem2ua + "ála";
   s3 = stem2ua + "óna";
   p2 = stem2ua + "árva";
