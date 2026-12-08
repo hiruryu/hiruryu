@@ -45701,16 +45701,16 @@
    "changes": []
   }
  },
- "saldhrávlas": {
+ "saoldhrávlas": {
   "id": 1471,
   "safe": true,
   "seii": [
    "LHL"
   ],
-  "word": "saldhrávlas",
-  "stem": "saldhráv",
-  "stem2": "saldhrav",
-  "fix": "saldhrav-",
+  "word": "saoldhrávlas",
+  "stem": "saoldhráv",
+  "stem2": "saoldhrav",
+  "fix": "saoldhrav-",
   "tag": [
    "ー"
   ],
@@ -45720,7 +45720,7 @@
    "うるさい、騒がしい。"
   ],
   "pronunciation": [
-   "/sal.láv.las/"
+   "/sʌl.láv.las/"
   ],
   "variants2": [
    "煩い",
