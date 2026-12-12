@@ -984,6 +984,11 @@ a {
   margin: 7px 0 0 48px;
 }
 
+/* 例の中のリンクでは意味を表示しない */
+.meaning-examples .link-meaning {
+  display: none;
+}
+
 .meaning-example {
   margin: 18px 0;
 }
