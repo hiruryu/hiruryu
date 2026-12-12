@@ -1009,6 +1009,7 @@ a {
 .example-word {
   font-size: 19px;
   color: #554545;
+  font-weight: bolder;
 }
 
 .example-pron {
@@ -1019,9 +1020,10 @@ a {
 .example-gloss {
   margin-left: 20px;
   margin-top: 6px;
-  color: #aaaccc;
+  color: #666777;
   font-size: 15px;
   letter-spacing: 1px;
+  
 }
 
 
