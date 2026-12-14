@@ -738,7 +738,7 @@ function getEntry(word) {
   return dictionary[word];
 }
 
-// ID抽出関数（「 575 」のような裸の id だけ。n:575 など他辞書への参照は除く）
+// ID抽出関数（「 575 」は裸の id、「 n:575 」は接頭辞つきで別物として扱う）
 function extractEtymologyIDs(entry) {
   const ids = [];
   if (!entry.etymology || !entry.etymology.intro) return ids;
@@ -746,7 +746,7 @@ function extractEtymologyIDs(entry) {
     ? entry.etymology.intro
     : [entry.etymology.intro];
   texts.forEach(text => {
-    for (const m of String(text).matchAll(/[「｢]\s*(\d+)\s*[」｣]/g)) {
+    for (const m of String(text).matchAll(/[「｢]\s*([a-z]+:\d+|\d+)\s*[」｣]/g)) {
       ids.push(m[1]);
     }
   });
