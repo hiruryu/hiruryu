@@ -1011,7 +1011,7 @@ function showDetails(word) {
         const gerund = conjugations[`${baseKey}_gerund`];
         const conn = connective[baseKey];
         const tipLines = [];
-        if (gerund != null) tipLines.push(`動名詞形：${renderCell(gerund)}`);
+        if (gerund != null) tipLines.push(`具象形：${renderCell(gerund)}`);
         if (conn != null) {
           const connText = (Array.isArray(conn) ? conn : String(conn).split("<br>"))
             .map(v => `-${v}-`).join("<br>");
