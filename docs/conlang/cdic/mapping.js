@@ -999,43 +999,8 @@ function showDetails(word) {
     // 接続形（接頭辞・接尾辞とくっつくときの形）
     // cstem が指定された語だけ語幹を差し替えて生成し、無ければ通常形と同じ
     let connective = { ...conjugations };
-    if (data.cstem) {
-      connective = getConjV(
-        data.word,
-        data.cstem,
-        data.long_stem,
-        data.cstem,
-        data.stem3,
-        data.type,
-        data.ruletype,
-        null
-      ) || {};
-      if (Object.keys(connective).length === 0) {
-        // 不規則型（ftálva など）は接続語幹の末子音から型を決めて生成する
-        const tail = (data.cstem.match(/[bcdfghjklmnpqrstvwxz]+$/) || [""])[0];
-        for (let i = 0; i < tail.length && Object.keys(connective).length === 0; i++) {
-          connective = getConjV(
-            data.word,
-            data.cstem,
-            data.long_stem,
-            data.cstem,
-            data.stem3,
-            data.type,
-            tail.slice(i),
-            null
-          ) || {};
-        }
-      }
-      // アクセントが無い形は最初の母音に付ける（npish → npísh）
-      const accentMap = { a: "á", e: "é", i: "í", o: "ó", u: "ú", y: "ý", "ö": "ö\u0301", "å": "ǻ" };
-      for (const key in connective) {
-        if (typeof connective[key] === "string") {
-          connective[key] = connective[key].split("<br>").map(v =>
-            /[áéíóúýǻ]|ö\u0301/.test(v) ? v : v.replace(/[aeiouyöå]/, m => accentMap[m])
-          ).join("<br>");
-        }
-      }
-    }
+    const connForms = generateConnective(data, data.word);
+    if (connForms) connective = connForms;
     // 現在完結相は形が無い（ー）ので、接続形は stem1 をそのまま表示する
     if (connective.n === "ー" && data.stem) connective.n = data.stem;
     if (Object.keys(conjugations).length === 0) {
@@ -1973,6 +1938,29 @@ const inflectionRules = {
   副飾: getConjA
 };
 
+// 接続形の生成（cstem 指定語のみ。無ければ null）
+function generateConnective(data, word) {
+  if (!data.cstem) return null;
+  let conn = getConjV(word, data.cstem, data.long_stem, data.cstem, data.stem3, data.type, data.ruletype, null) || {};
+  if (Object.keys(conn).length === 0) {
+    // 不規則型（ftálva など）は接続語幹の末子音から型を決めて生成する
+    const tail = (data.cstem.match(/[bcdfghjklmnpqrstvwxz]+$/) || [""])[0];
+    for (let i = 0; i < tail.length && Object.keys(conn).length === 0; i++) {
+      conn = getConjV(word, data.cstem, data.long_stem, data.cstem, data.stem3, data.type, tail.slice(i), null) || {};
+    }
+  }
+  // アクセントが無い形は最初の母音に付ける（npish → npísh）
+  const accentMap = { a: "á", e: "é", i: "í", o: "ó", u: "ú", y: "ý", "ö": "ö\u0301", "å": "ǻ" };
+  for (const key in conn) {
+    if (typeof conn[key] === "string") {
+      conn[key] = conn[key].split("<br>").map(v =>
+        /[áéíóúýǻ]|ö\u0301/.test(v) ? v : v.replace(/[aeiouyöå]/, m => accentMap[m])
+      ).join("<br>");
+    }
+  }
+  return conn;
+}
+
 function generateInflections(word) {
   // 辞書データを取得するよ！
   const data = getEntry(word);
@@ -2010,8 +1998,34 @@ function generateInflections(word) {
     ) || {};
   }
 
+  // override も検索対象にする（ftálva の lasól など）
+  if (data.overrides && raw && typeof raw === "object" && !Array.isArray(raw)) {
+    raw = { ...raw };
+    for (const key in data.overrides) {
+      const val = data.overrides[key];
+      if (val === null) {
+        delete raw[key];
+      } else {
+        raw[key] = val;
+      }
+    }
+  }
+
   // 配列 or オブジェクトどちらでも扱えるよう統一
   const infls = Array.isArray(raw) ? raw : Object.values(raw);
+
+  // 接続形も検索対象にする（具象形の接続形は除く）
+  if (data.parts === "動詞") {
+    const conn = generateConnective(data, word);
+    if (conn) {
+      for (const [key, value] of Object.entries(conn)) {
+        if (key.endsWith("_gerund")) continue;
+        if (typeof value === "string") infls.push(...value.split("<br>"));
+      }
+    }
+    // 現在完結相の接続形は stem1
+    if (data.stem) infls.push(data.stem);
+  }
   return infls;
 }
 window.generateInflections = generateInflections;
