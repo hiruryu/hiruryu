@@ -998,7 +998,7 @@ function showDetails(word) {
     }
     // 接続形（接頭辞・接尾辞とくっつくときの形）
     // cstem が指定された語だけ語幹を差し替えて生成し、無ければ通常形と同じ
-    let connective = conjugations;
+    let connective = { ...conjugations };
     if (data.cstem) {
       connective = getConjV(
         data.word,
@@ -1036,6 +1036,8 @@ function showDetails(word) {
         }
       }
     }
+    // 現在完結相は形が無い（ー）ので、接続形は stem1 をそのまま表示する
+    if (connective.n === "ー" && data.stem) connective.n = data.stem;
     if (Object.keys(conjugations).length === 0) {
       tableHTML = `<tr><td colspan="4">この語には活用データがありません。</td></tr>`;
     } else {
