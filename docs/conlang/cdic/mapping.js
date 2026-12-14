@@ -996,19 +996,51 @@ function showDetails(word) {
         }
       }
     }
+    // 接続形（接頭辞・接尾辞とくっつくときの形）
+    // cstem が指定された語だけ語幹を差し替えて生成し、無ければ通常形と同じ
+    let connective = conjugations;
+    if (data.cstem) {
+      connective = getConjV(
+        data.word,
+        data.cstem,
+        data.long_stem,
+        data.cstem,
+        data.stem3,
+        data.type,
+        data.ruletype,
+        null
+      ) || {};
+      // アクセントが無い形は最初の母音に付ける（npish → npísh）
+      const accentMap = { a: "á", e: "é", i: "í", o: "ó", u: "ú", y: "ý", "ö": "ö\u0301", "å": "ǻ" };
+      for (const key in connective) {
+        if (typeof connective[key] === "string") {
+          connective[key] = connective[key].split("<br>").map(v =>
+            /[áéíóúýǻ]|ö\u0301/.test(v) ? v : v.replace(/[aeiouyöå]/, m => accentMap[m])
+          ).join("<br>");
+        }
+      }
+    }
     if (Object.keys(conjugations).length === 0) {
       tableHTML = `<tr><td colspan="4">この語には活用データがありません。</td></tr>`;
     } else {
       function makeCell(baseKey) {
         const base = conjugations[baseKey];
         const gerund = conjugations[`${baseKey}_gerund`];
+        const conn = connective[baseKey];
+        const tipLines = [];
+        if (gerund != null) tipLines.push(`動名詞形：${renderCell(gerund)}`);
+        if (conn != null) {
+          const connText = (Array.isArray(conn) ? conn : String(conn).split("<br>"))
+            .map(v => `-${v}-`).join("<br>");
+          tipLines.push(`接続形：${connText}`);
+        }
 
         return `
     <td class="con">
       <span class="con-hover">
         ${renderCell(base)}
-        ${gerund != null
-            ? `<span class="gerund-tooltip">動名詞形：${renderCell(gerund)}</span>`
+        ${tipLines.length
+            ? `<span class="gerund-tooltip">${tipLines.join("<br>")}</span>`
             : ""
           }
       </span>
