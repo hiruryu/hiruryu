@@ -1010,6 +1010,22 @@ function showDetails(word) {
         data.ruletype,
         null
       ) || {};
+      if (Object.keys(connective).length === 0) {
+        // 不規則型（ftálva など）は接続語幹の末子音から型を決めて生成する
+        const tail = (data.cstem.match(/[bcdfghjklmnpqrstvwxz]+$/) || [""])[0];
+        for (let i = 0; i < tail.length && Object.keys(connective).length === 0; i++) {
+          connective = getConjV(
+            data.word,
+            data.cstem,
+            data.long_stem,
+            data.cstem,
+            data.stem3,
+            data.type,
+            tail.slice(i),
+            null
+          ) || {};
+        }
+      }
       // アクセントが無い形は最初の母音に付ける（npish → npísh）
       const accentMap = { a: "á", e: "é", i: "í", o: "ó", u: "ú", y: "ý", "ö": "ö\u0301", "å": "ǻ" };
       for (const key in connective) {
