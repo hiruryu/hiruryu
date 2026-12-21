@@ -1319,16 +1319,21 @@ function getConjA(_word, stem, long_stem, stem2, stem3, _type, ruletype, baseOve
   for (const [k, v] of Object.entries(r)) {
     out[k] = typeof v === "string" ? v.replace(/tl/g, "ll").replace(/dl/g, "ll").replace(/lr/g, "ll").replace(/rl/g, "ll").replace(/mr/g, "mhr").replace(/ml/g, "mhl").replace(/qr/g, "qhr").replace(/ql/g, "qhl") : v;
   }
-  // 副飾形（2026-11-14、みゅら指定）。stem2＋接辞。
-  // p/b/t/d/k/g/m/q 型（明音型含む）は -ú と -hú の2形。母音終了型（a/e/i/o/u/ö/ao）は -vú。それ以外は -ú。
+  // 副飾形（2026-11-14、みゅら指定。2026-12-21に -ú→-úl へ変更）。stem2＋接辞。
+  // p/b/t/d/k/g/m/q 型（明音型含む）は -úl と -húl の2形。母音終了型（a/e/i/o/u/ö/ao/y）は -vúl。
+  // f/v/h 基本型は -uél（xóvlas→xovuél）、f/v 明音型は -él。それ以外は -úl。
   if (Object.keys(out).length > 0 && stem2 != null && stem2 !== "") {
     const s2 = stem2;
-    if (["p", "b", "t", "d", "k", "g", "m", "q", "pj", "bj", "tj", "dj", "kj", "gj", "mj", "qj"].includes(ruletype)) {
-      out.adv = s2 + "ú<br>" + s2 + "hú";
+    if (["f", "v", "h"].includes(ruletype)) {
+      out.adv = s2 + "uél";
+    } else if (["fj", "vj"].includes(ruletype)) {
+      out.adv = s2 + "él";
+    } else if (["p", "b", "t", "d", "k", "g", "m", "q", "pj", "bj", "tj", "dj", "kj", "gj", "mj", "qj"].includes(ruletype)) {
+      out.adv = s2 + "úl<br>" + s2 + "húl";
     } else if (["a", "e", "i", "o", "u", "ö", "ao", "y"].includes(ruletype)) {
-      out.adv = s2 + "vú";
+      out.adv = s2 + "vúl";
     } else {
-      out.adv = s2 + "ú";
+      out.adv = s2 + "úl";
     }
   }
   return out;
