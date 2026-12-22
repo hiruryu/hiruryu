@@ -1304,6 +1304,7 @@ function showDetails(word) {
     if (data.etymology.changes && data.etymology.changes.length > 0) {
       changesTable = `<table class="inner-table"><tbody>`;
       changesTable += data.etymology.changes.map(change => {
+        if (typeof change === "string") change = { form: change };
         const note = change.note ? " " + processH5Links(change.note) : "";
         return `<tr><td>${processH5Links(change.form)}<span class="marker-span">${note}</span></td></tr>`;
       }).join("");
@@ -1339,6 +1340,7 @@ function showDetails(word) {
         changesTable = '<table class="inner-table"><tbody>' +
           // 各変化を1行ずつ作成
           data.etymology.changes.map(change => {
+            if (typeof change === "string") change = { form: change };
             // 語形
             const formHtml = `<span class="change-form">${safeInline(renderMarkdown ? renderMarkdown(change.form) : (processH5Links ? processH5Links(change.form) : change.form))}</span>`;
             // 注釈
