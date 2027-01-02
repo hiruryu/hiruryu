@@ -86,7 +86,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   stemD = (stem ?? "").replace(/á/g, "a").replace(/é/g, "e").replace(/í/g, "i").replace(/ó/g, "o").replace(/ú/g, "u").replace(/ý/g, "y").replace(/ǻ/g, "å").replace(/\u0301/g, "");
 
   // stem2
-  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua'); // 2026-12-06 弱化改革：弱化 o→ao、u→ua（どちらも /ʌ/）
+  stem2ua = (stem2 ?? "").replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua'); // 2026-12-06 弱化改革：弱化 o→ao、u→ua（どちらも /ʌ/）
   stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'i');
   stem2oö = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])o/g, 'ö');
   stem2eao = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ao');
@@ -125,7 +125,7 @@ function getConjVRaw(_word, stem, long_stem, stem2, stem3, _type, ruletype, base
   // stem2uai = stem2ua に i 挿入（母音の変換規則を両方かける。例 nup → nuap → nuaip）
   // stem2sua = stem2 の末尾1字を落としてから弱化（母音終了型の mne / mfe 用）
   stem2uai = (stem2ua ?? "").replace(/(uö|ao|ua|[aeouö])/g, '$&i');
-  stem2sua = ((stem2 ?? "").slice(0, -1)).replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua');
+  stem2sua = ((stem2 ?? "").slice(0, -1)).replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua');
 
   function uniqueForms(...forms) {
     const plain = [];

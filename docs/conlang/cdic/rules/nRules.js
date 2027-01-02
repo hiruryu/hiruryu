@@ -122,7 +122,7 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
   stemeao = (stem ?? "").replace('é', 'áo');
 
   // stem2
-  stem2ua = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua'); // 2026-12-06 弱化改革：弱化 o→ao、u→ua（どちらも /ʌ/）
+  stem2ua = (stem2 ?? "").replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/(?<=[pbtdkgmnqfvszcxhrlj])([ou])(?![aeouöaoáéóúö́áo])/g, (m, c) => c === 'o' ? 'ao' : 'ua'); // 2026-12-06 弱化改革：弱化 o→ao、u→ua（どちらも /ʌ/）
   stem2ui = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])[ou](?![aeouöaoáéóúö́áo])/g, 'i');
   stem2oö = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])o/g, 'ö');
   stem2eao = (stem2 ?? "").replace(/(?<=[pbtdkgmnqfvszcxhrlj])e/g, 'ao');
@@ -144,10 +144,10 @@ function getConjNRaw(word, stem, long_stem, stem2, stem3, type, ruletype, baseOv
   stem2q = (stem2 ?? "").replace(/^[mnq][iu]/, 'ũ');
   // 呼格複数形用の弱化した複数基底（ó/ú → a）。接辞 ra/la/ga には o/u がないので全体の置換でよい。
   // 2026-12-05 ë→ao 改革：ao は二字一母音なので o/u→a 弱化の対象にしない（uö と同じ保護）
-  anpC2ua = anpC2.replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
-  anpCl2ua = anpCl2.replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
-  anpCq2ua = anpCq2.replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
-  anpCo2ua = anpCo2.replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
+  anpC2ua = anpC2.replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
+  anpCl2ua = anpCl2.replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
+  anpCq2ua = anpCq2.replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
+  anpCo2ua = anpCo2.replace(/ju(?![aeouöáéóúö́])/g, 'y').replace(/ao|ua|uö|[ou](?!ö)/g, (m) => (m === "ao" || m === "ua" || m === "uö") ? m : (m === "o" ? "ao" : "ua"));
   anpC2öue = anpC2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   anpCl2öue = anpCl2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
   anpCq2öue = anpCq2.replace(/(?<=[pbtdkgmnqfvszcxhrlju])[ö](?![aeouöaoáéóúö́áo])/g, 'e');
